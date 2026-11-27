@@ -1,0 +1,90 @@
+/* lists */
+
+.streamed-table__row.virtualised-list__item--selected,
+.virtualised-list__item--selected,
+.virtualised-list__item--selected:hover,
+.streamed-table__row.virtualised-list__item--selected:hover {
+    background-color: var(--data-tables-background-selected);
+}
+
+.vertical_list_item_separator > VirtualisedList > .unity-scroll-view--vertical > #View > .virtualised-list__item {
+    border-bottom-color: var(--global-border-color);
+}
+
+.news-button:hover,
+.message-button:hover {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+/* carousel dots */
+.sicarousel-progressbar {
+    background-color: var(--colours-alpha-light-16);
+}
+
+.sicarousel-progressbar-slider {
+    background-color: var(--brand-theme-primary);
+}
+
+/* honours: competition names were the same weight as the rows under them and the rows were 11px.
+   names as group headers, rows in body size with the labels secondary */
+#Comp .cell-primary-text {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+}
+
+#Winners, #RunnerUps, #ThirdPlaces, #RunnerUpsCount, #ThirdPlacesCount {
+    font-size: 13px;
+    color: var(--global-text-secondary);
+}
+
+#WinnerYears, #RunnerUpsYears, #ThirdPlaceYears, #WinnersCount {
+    font-size: 13px;
+}
+
+/* gold counts use the star fill colour, too light as text on white; the text-safe orange there */
+.trophy_gold_color-text,
+.squadplanner_data-point-ability-text-colour {
+    --colours-data-ratings-star-ability-orange: var(--apple-gold-text);
+}
+
+/* club profile: the club name was a 17 px heading next to a big badge, a large title instead */
+#ClubInfoNameText {
+    font-size: 22px;
+}
+
+/* kit name bars under the shirts: square slabs of the kit colour, capsules now */
+.kits-rectangle-without-color {
+    border-radius: 11px;
+    margin-top: 6px;
+}
+
+/* club profile facts (founded, region, stadium...): 11 px rows were tiny; 12 px still fits the fixed
+   label column ("season ticket holders") */
+#ClubInfoBlock .body-sm {
+    font-size: 12px;
+}
+
+/* responsibilities: the category title over the duties ("Staff") is as wide as its text; a fraction of a pixel
+   off in the measurement wrapped it to "Staf" / "f" in light. one line, never squeezed */
+#Selected > #Header > #HeaderText.heading-xl {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* club strip in match focus / preparation messages (founded / reputation / nickname): the reputation level is
+   a small orange wedge with nothing around it. a grey disc under it so it reads as a pie gauge, a bit larger */
+#club-reputation .unity-image {
+    width: 18px;
+    height: 18px;
+    background-color: var(--colours-alpha-light-12);
+    border-radius: 9px;
+}
+
+/* competition / player stats, the metric list on the left: each metric is a radio row with a 25 % white
+   outline (made for dark), nothing at all on white. a hairline under each row like a mac list */
+#CategoriesList SIRadioButton {
+    border-width: 0;
+    border-bottom-width: 1px;
+    border-color: var(--global-border-color);
+    border-radius: 0;
+}

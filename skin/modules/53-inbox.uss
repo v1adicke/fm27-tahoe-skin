@@ -1,0 +1,173 @@
+/* inbox: message tags become tinted capsules */
+
+.messages-tile-background {
+    background-color: var(--layout-modules-block-surface);
+    border-color: var(--layout-modules-block-border-colour);
+}
+
+.message-tag-default .message-tag-bg {
+    background-color: var(--colours-alpha-light-12);
+    border-radius: 9px;
+}
+
+.message-tag-default .message-tag-text {
+    color: var(--global-text-primary);
+}
+
+/* tinted capsules without an outline; text and fill per theme from the tag tokens */
+.message-tag-blue .message-tag-bg,
+.message-tag-navy .message-tag-bg {
+    background-color: var(--apple-tag-blue-bg);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 9px;
+}
+
+.message-tag-blue .message-tag-text,
+.message-tag-navy .message-tag-text {
+    color: var(--apple-tag-blue-text);
+}
+
+.message-tag-cyan .message-tag-bg {
+    background-color: var(--apple-tag-teal-bg);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 9px;
+}
+
+.message-tag-cyan .message-tag-text {
+    color: var(--apple-tag-teal-text);
+}
+
+.message-tag-green .message-tag-bg,
+.message-tag-induction .message-tag-bg {
+    background-color: var(--apple-tag-green-bg);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 9px;
+}
+
+.message-tag-green .message-tag-text,
+.message-tag-induction .message-tag-text {
+    color: var(--apple-tag-green-text);
+}
+
+.message-tag-magenta .message-tag-bg {
+    background-color: var(--apple-tag-pink-bg);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 9px;
+}
+
+.message-tag-magenta .message-tag-text {
+    color: var(--apple-tag-pink-text);
+}
+
+.message-tag-orange .message-tag-bg {
+    background-color: var(--apple-tag-orange-bg);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 9px;
+}
+
+.message-tag-orange .message-tag-text {
+    color: var(--apple-tag-orange-text);
+}
+
+.message-tag-purple .message-tag-bg {
+    background-color: var(--apple-tag-purple-bg);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 9px;
+}
+
+.message-tag-purple .message-tag-text {
+    color: var(--apple-tag-purple-text);
+}
+
+
+/* message rows had lime / orange / purple gradients by type. mail style: the row stays neutral,
+   the tag capsule says what it is; rows that need action get a faint lift */
+.speakto-induction-gradient,
+.speakto-advice-gradient {
+    --start-colour: rgba(255, 255, 255, 0);
+    --end-colour: rgba(255, 255, 255, 0);
+}
+
+.speakto-required-gradient,
+.messages-priority-gradient {
+    --start-colour: var(--colours-alpha-light-4);
+    --end-colour: var(--colours-alpha-light-4);
+}
+
+/* selected message: mail style rounded selection, unemphasized grey, no frame */
+.message-last-selected {
+    border-width: 0;
+    border-radius: 8px;
+    background-color: var(--data-tables-background-selected);
+}
+
+/* unread dot next to the time: white inline fill from the uxml, gone on the light theme.
+   a 3 px border covers the 6 px dot completely, in the label colour like mail's dot */
+#MessageHeaderFrame SIVisible > #icon {
+    border-width: 3px;
+    border-color: var(--global-text-primary);
+    border-radius: 3px;
+}
+
+/* message list: mail sized subjects (16px semibold was louder than the message itself) */
+.portal-messages-header-text {
+    font-size: 14px;
+}
+
+/* read messages: the headline took --global-lift-surface-strong (a 21 % fill colour) as text, nearly
+   invisible. mail keeps read messages in the label colour, just not bold */
+.message-not-last-selected .portal-messages-item-message-text-read,
+.message-last-selected .portal-messages-item-message-text-read {
+    --global-lift-surface-strong: var(--global-text-primary);
+}
+
+/* social reactions next to a news story: a 20 % black slab (literal, deeper sheet), now the quiet grouped
+   fill painted over it with the tinted solid image */
+.news-social-reactions-card {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--colours-ui-base);
+    -unity-background-scale-mode: stretch-to-fill;
+    border-radius: 10px;
+}
+
+/* "breaking news" and similar story tags: a yellow to orange gradient, now one calm orange */
+.news-story-block-border .sigradient.border-radius-global-border-small {
+    --start-colour: var(--apple-fill-orange);
+    --end-colour: var(--apple-fill-orange);
+}
+
+/* the message action bar had a 4 px black rule on top */
+.notificationmessagestatus {
+    border-top-width: 1px;
+    border-top-color: var(--global-border-color);
+}
+
+/* category tags of read messages: the game greys the whole tag list to 50 %, which turned the tinted tags
+   into mud (dark cyan on dark grey in the dark theme). read is already told by the headline weight */
+#Tags SIEnabled.unity-disabled {
+    opacity: 0.9;
+}
+
+/* "Must Respond" bar under a message: a 40 % raspberry band across the whole reading pane. a soft red tint,
+   the warning icon and the buttons carry it */
+.notificationmessagestatus-action-required-colour {
+    background-color: var(--colours-base-red-base-8);
+}
+
+/* message list headlines wrapped onto two or three lines next to their tag ("Set Code of / Conduct"): one
+   line with an ellipsis, like the subject line in mail */
+.portal-messages-header-text.portal-messages-item-message-text-unread,
+.portal-messages-header-text.portal-messages-item-message-text-read,
+.message-not-last-selected .portal-messages-item-message-text-read,
+.message-last-selected .portal-messages-item-message-text-read {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* the unread headline keeps the stock white-space: normal (its sheet sits deeper in the tree and wins), so
+   long ones still took two lines. the row around it shows one line; the cut falls between words */
+#SIStyleSetter_ReadUnread {
+    max-height: 20px;
+    overflow: hidden;
+}

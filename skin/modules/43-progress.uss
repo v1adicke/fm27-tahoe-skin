@@ -1,0 +1,255 @@
+/* progress bars and gauges */
+
+.left-right-progress-bar-track {
+    height: 6px;
+    border-radius: 3px;
+    background-color: var(--colours-alpha-light-12);
+}
+
+.left-right-progress-bar-child {
+    border-radius: 3px;
+    border-width: 0;
+}
+
+.progress-bar-track {
+    height: 6px;
+    border-radius: 3px;
+    background-color: var(--colours-alpha-light-12);
+}
+
+.progress-bar-value-red {
+    border-width: 0;
+    border-radius: 3px;
+}
+
+.siradialgauge {
+    --track-colour: var(--colours-alpha-light-16);
+    --current-colour: var(--interaction-global-color-feedback-positive);
+    --increasing-colour: var(--colours-base-green-soft);
+}
+
+.sigradient {
+    --start-colour: var(--colours-alpha-light-16);
+}
+
+/* the stock fill has a dark hairline (alpha-light-35) from a deeper sheet; that var is shared,
+   so it's cleared on the bar itself */
+.progress-bar-value {
+    --colours-alpha-light-35: rgba(0, 0, 0, 0);
+}
+
+/* effectiveness gauge (recruitment, squad planner): ten hairline ticks in a box read like a barcode.
+   now a discrete mac level indicator: rounded segments with gaps, no outer box */
+.te-gauge-24 {
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.te-gauge-24 .gauge-step {
+    width: 4px;
+    min-width: 4px;
+    max-width: 4px;
+    flex-shrink: 0;
+    height: 10px;
+    border-radius: 2px;
+    margin-left: 0;
+    margin-right: 2px;
+    align-self: center;
+}
+
+/* recruitment focus bar (top / standard / ongoing): orange, lime and a near black third in 1px outlined
+   blocks. apple colours, ongoing as a calm grey, no outlines; the legend rings use the same vars */
+.recruitment-focus-first-segment,
+.recruitment-focus-second-segment,
+.recruitment-focus-third-segment,
+.data_display-graphs-elements-data_badge-colour-orange-text_type-primary,
+.data_display-graphs-elements-data_badge-colour-lime-text_type-primary,
+.data_display-graphs-elements-data_badge-colour-white-text_type-primary {
+    --colours-data-ratings-star-ability-orange: var(--apple-state-2);
+    --colours-base-orange-soft: var(--apple-state-2);
+    --colours-base-lime-soft: var(--apple-cal-tactical-understanding-bar);
+    --global-surface-icon-standard: var(--apple-attr-pref-dot);
+    --colours-alpha-light-35: rgba(0, 0, 0, 0);
+}
+
+.segmented-bar-chart-segment {
+    height: 6px;
+    border-radius: 3px;
+}
+
+
+/* segmented radial gauges (reputation, intensity, complexity, coach workload): dark green on a dark grey
+   pie with dark lines. now like apple's segmented rings: a faint track, white gaps between the steps,
+   the level in a plain system colour */
+.sisegemntedradialgauge,
+.sisegemntedradialgauge-reputation {
+    --line-width: 1.5;
+    --line-colour: var(--layout-surfaces-cards-surface);
+    --empty-step-colour: var(--apple-level-track);
+}
+
+/* reputation pies: graphite steps (the stock lime / yellow levels read as good or bad, and a magnitude
+   isn't either) */
+.sisegemntedradialgauge.data_display-radial-stepper-5-small-level-4,
+.sisegemntedradialgauge.data_display-radial-stepper-5-medium-level-1,
+.sisegemntedradialgauge-reputation {
+    --current-colour: var(--apple-level-fill);
+}
+
+/* gauges the game draws with black separators (league pickers and some report rows): black lines made a
+   solid black ring at 16 px */
+.small-radial-gauge-black-lines .sisegemntedradialgauge {
+    --line-colour: var(--layout-surfaces-cards-surface);
+}
+
+.siradialgauge-siradialgauge-dark_green,
+.siradialgauge-siradialgauge-green {
+    --current-colour: var(--apple-fill-green);
+}
+
+.siradialgauge-siradialgauge-yellow {
+    --current-colour: var(--apple-fill-yellow);
+}
+
+.siradialgauge-siradialgauge-orange,
+.siradialgauge-siradialgauge-red_orange {
+    --current-colour: var(--apple-fill-orange);
+}
+
+.siradialgauge-siradialgauge-red {
+    --current-colour: var(--apple-fill-red);
+}
+
+.siradialgauge-siradialgauge-light_blue {
+    --current-colour: var(--apple-fill-teal);
+}
+
+.siradialgauge-siradialgauge-purple {
+    --current-colour: var(--apple-fill-purple);
+}
+
+/* tactic intensity / complexity / effectiveness (16 px, ten steps): the generic .siradialgauge colour above
+   beat the level classes, so every level was green, and ten 1 px spokes on a 16 px pie read as a propeller.
+   the level colour comes back (two classes beat the generic rule) and the steps join into one wedge on a
+   faint track: a plain pie progress like a mac download */
+/* intensity / complexity: the joined wedge on a 16 % track hid how many steps there are. back to separate
+   steps (gaps in the capsule colour), a firmer empty step, a size up */
+.sisegemntedradialgauge-tactical-effectiveness {
+    --line-width: 1.5;
+    --line-colour: var(--layout-surfaces-cards-surface);
+    --empty-step-colour: var(--colours-alpha-light-24);
+}
+
+.sisegemntedradialgauge-tactical-effectiveness.width-height-16px {
+    width: 20px;
+    height: 20px;
+}
+
+.siradialgauge.tactical-effectiveness-radial-1 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-1);
+}
+
+.siradialgauge.tactical-effectiveness-radial-2 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-2);
+}
+
+.siradialgauge.tactical-effectiveness-radial-3 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-3);
+}
+
+.siradialgauge.tactical-effectiveness-radial-4 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-4);
+}
+
+.siradialgauge.tactical-effectiveness-radial-5 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-5);
+}
+
+.siradialgauge.tactical-effectiveness-radial-6 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-6);
+}
+
+.siradialgauge.tactical-effectiveness-radial-7 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-7);
+}
+
+.siradialgauge.tactical-effectiveness-radial-8 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-8);
+}
+
+.siradialgauge.tactical-effectiveness-radial-9 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-9);
+}
+
+.siradialgauge.tactical-effectiveness-radial-10 {
+    --current-colour: var(--colours-data-linear-scale-strong-ondark-10);
+}
+
+/* tactic effectiveness (tactics header): eleven hairlines with the current one a 3 px tick in a grey that
+   matched the rest. rounded steps, the middle marked, the current step taller in its level colour
+   (red .. green, the tactical-effectiveness-N classes set it) */
+#te-gauge-stepper-large .gauge-step-large {
+    width: 3px;
+    min-width: 3px;
+    max-width: 3px;
+    height: 12px;
+    border-radius: 1.5px;
+    margin-right: 2px;
+    align-self: center;
+    background-color: var(--colours-alpha-light-24);
+}
+
+#te-gauge-stepper-large .gauge-step-large.gauge-step--middle {
+    background-color: var(--colours-alpha-light-48);
+}
+
+#te-gauge-stepper-large .gauge-step-large--selected {
+    width: 4px;
+    min-width: 4px;
+    max-width: 4px;
+    height: 20px;
+    border-radius: 2px;
+}
+
+/* the grey selected-step rule (31-inputs) beat the level colour */
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-1 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-1);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-2 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-2);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-3 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-3);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-4 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-4);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-5 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-5);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-6 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-6);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-7 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-7);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-8 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-8);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-9 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-9);
+}
+
+#te-gauge-stepper-large .stepper-step--selected.tactical-effectiveness-10 {
+    background-color: var(--colours-data-linear-scale-strong-ondark-10);
+}

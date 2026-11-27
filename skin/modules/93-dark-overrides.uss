@@ -1,0 +1,126 @@
+/* dark theme only: fixes that are specific to the dark palette, not a copy of the light overrides */
+
+/* news story headers (portal news tile, articles): the club tinted texture came back in dark while light
+   shows the plain club tint. same treatment, with a deeper veil so white titles keep their contrast */
+#DynamicBackgroundImage_Club {
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+}
+
+#ClubBackgroundOverlay.overlay-black-60 {
+    background-color: rgba(30, 30, 30, 0.55);
+}
+
+/* pitch name plates (tactics, team shape): literal black under the role pills, a hole in the graphite
+   pitch. the elevated group colour, like the light theme's white plate */
+.tactics-visualiser-player-bottom-border {
+    background-color: #3A3A3C;
+    border-right-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+}
+
+/* sunken strips (instructions header in tactics): black 65 %, a hole; a quiet inset instead */
+.sink_containment {
+    background-color: rgba(0, 0, 0, 0.22);
+}
+
+/* squad tactics tile: the pitch picture is white at full strength, a light grey slab on the dark tile.
+   dimmed to lines and a faint field, like the light theme's 30 % */
+.tactics-overview-pitch-290-4x4 {
+    --unity-image-tint-color: rgba(255, 255, 255, 0.45);
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0.45);
+}
+
+.tactics-overlay-bkg {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* ability stars, same set as light (tools/make_stars.py), darker empty and potential tones */
+.ability-max-potential-level-fullfilled-youth-false,
+.ability-max-potential-level-fullfilled-youth-true {
+    background-image: url("images/stars/dark-max-potential-level-fullfilled.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-none-youth-false,
+.ability-half-potential-level-none-youth-true {
+    background-image: url("images/stars/dark-half-potential-level-none.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-half-youth-false,
+.ability-half-potential-level-half-youth-true {
+    background-image: url("images/stars/dark-half-potential-level-half.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-full-youth-false,
+.ability-minimum-potential-level-full-youth-true {
+    background-image: url("images/stars/dark-minimum-potential-level-full.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-half-youth-false,
+.ability-minimum-potential-level-half-youth-true {
+    background-image: url("images/stars/dark-minimum-potential-level-half.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-none-youth-false,
+.ability-minimum-potential-level-none-youth-true {
+    background-image: url("images/stars/dark-minimum-potential-level-none.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* match control bar and pre-match panels: midnight navy -> graphite */
+:root {
+    --layout-ui-tiles-light-background: rgba(44, 44, 46, 0.94);
+}
+
+/* in-pane confirmation dialogs: the light rule gives them the grey inset, which is a 16 % black in dark, so
+   the card vanished into the dimmed backdrop. the opaque raised surface of a dark alert */
+.notifications--notifications-modal-dialog-default-default {
+    background-color: var(--apple-surface-elevated);
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+/* match control bar hover: --midnight, the window colour, read as a hole over the 3d view */
+.buttons-me-menu-controls-base--position-leading:hover,
+.buttons-me-menu-controls-base--position-middle:hover,
+.buttons-me-menu-controls-base--position-trailing:hover,
+.buttons-me-menu-controls-base:hover {
+    background-color: rgba(72, 72, 74, 0.96);
+}
+
+/* licensed team sheet: the names take the label colour (white here) on its white paper. a dark sheet */
+.me-team-sheet-body-licensed {
+    background-color: var(--layout-surfaces-cards-surface);
+}
+
+/* influence pyramids (team meetings, conversations, dynamics): purple artwork. the label colour like the
+   other concept glyphs, as in light */
+.game-concepts-highly-influential_large,
+.game-concepts-highly-influential_medium,
+.game-concepts-highly-influential_small,
+.game-concepts-influential_large,
+.game-concepts-influential_medium,
+.game-concepts-influential_small {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+.team-talk-header #tactic,
+#TacticsClosed #ButtonElements #tactic {
+    -unity-background-image-tint-color: #3A3A3C;
+}
+
+/* squad planner pitch: the dark green stock picture next to the graphite tactics pitch; the same shape in
+   graphite (tools/make_perspective_pitch.py), the black position tiles stay */
+.data_display-pitch_perspective-thematic {
+    background-image: url("images/pitch-perspective-dark.png");
+}

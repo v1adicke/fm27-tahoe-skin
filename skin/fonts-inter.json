@@ -1,0 +1,19 @@
+{
+  "comment": "release build (tools/build.py --fonts inter): each SF file the skin names, and the Inter file (fonts-inter/, SIL OFL) that takes its place. Inter has no narrow cut, so the SF Compact slots use the normal widths",
+  "dir": "fonts-inter",
+  "license": "LICENSE.txt",
+  "map": {
+    "SF-Pro-Text-Regular.ttf": "Inter-Regular.ttf",
+    "SF-Pro-Text-Medium.ttf": "Inter-Medium.ttf",
+    "SF-Pro-Text-Semibold.ttf": "Inter-SemiBold.ttf",
+    "SF-Pro-Text-Bold.ttf": "Inter-Bold.ttf",
+    "SF-Pro-Text-RegularItalic.ttf": "Inter-Italic.ttf",
+    "SF-Pro-Display-Regular.ttf": "InterDisplay-Regular.ttf",
+    "SF-Pro-Display-Semibold.ttf": "InterDisplay-SemiBold.ttf",
+    "SF-Pro-Display-Bold.ttf": "InterDisplay-Bold.ttf",
+    "SF-Compact-Text-Regular.ttf": "Inter-Regular.ttf",
+    "SF-Compact-Text-Semibold.ttf": "Inter-SemiBold.ttf",
+    "SF-Compact-Display-Semibold.ttf": "InterDisplay-SemiBold.ttf",
+    "SF-Compact-Display-Bold.ttf": "InterDisplay-Bold.ttf"
+  }
+}

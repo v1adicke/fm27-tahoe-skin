@@ -1,0 +1,225 @@
+/* buttons: filled primary, bordered secondary, plain icon buttons */
+
+/* primary is the graphite prominent fill in both themes: white text and icons */
+.buttons-button-primary-default .sitext,
+.buttons-button-primary-default .label-md,
+.buttons-button-primary-default .body-md,
+.buttons-button-primary-default .primary-text-colour,
+.buttons-button-primary-default .global-text-primary,
+.buttons-hero-toggle-buttons-active--border-radius-none .sitext,
+.buttons-hero-toggle-buttons-active--border-radius-left .sitext,
+.buttons-hero-toggle-buttons-active--border-radius-right .sitext {
+    color: var(--apple-on-prominent);
+}
+
+.buttons-button-primary-default .ui-concepts-tick_small,
+.buttons-button-primary-default .ui-concepts-chevron-down_small,
+.buttons-button-primary-default .ui-concepts-chevron-right_small,
+.buttons-button-primary-default .ui-concepts-person_small,
+.buttons-button-primary-default SIImage {
+    -unity-background-image-tint-color: var(--apple-on-prominent);
+}
+
+.buttons-button-primary-default {
+    border-radius: 8px;
+    border-width: 0;
+}
+
+.buttons-button-primary-default .sigradient {
+    border-radius: 8px;
+}
+
+/* the gradient layer on top ended in the old near-black primary */
+.buttons-button-primary-default .sigradient,
+.buttons-hero-toggle-buttons-active--border-radius-none .sigradient,
+.buttons-hero-toggle-buttons-active--border-radius-left .sigradient,
+.buttons-hero-toggle-buttons-active--border-radius-right .sigradient {
+    --start-colour: var(--apple-prominent);
+    --end-colour: var(--apple-prominent);
+}
+
+.buttons-button-primary-default:hover .sigradient {
+    --start-colour: var(--apple-prominent-hover);
+    --end-colour: var(--apple-prominent-hover);
+}
+
+.buttons-button-primary-default:hover:enabled .sigradient {
+    opacity: 0.85;
+}
+
+.buttons-button-primary-default:active:enabled .sigradient {
+    opacity: 0.7;
+}
+
+.buttons-button-secondary-default,
+.buttons-dropdown-secondary-default .si-dropdown__selection-field {
+    border-radius: 8px;
+    background-color: var(--theme-core-base-surface-base-default);
+    border-color: var(--buttons-secondary-border-default);
+}
+
+.buttons-button-secondary-default:hover:enabled,
+.buttons-dropdown-secondary-default .si-dropdown__selection-field:hover:enabled {
+    background-color: var(--theme-core-base-surface-base-hover);
+    border-color: var(--buttons-secondary-border-hover);
+}
+
+.buttons-button-secondary-default:active:enabled {
+    background-color: var(--theme-core-base-surface-base-pressed);
+}
+
+.buttons-button-base-default {
+    border-radius: 8px;
+}
+
+.buttons-button-base-default:hover:enabled {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+/* text-only buttons: no underline, just secondary text that brightens on hover */
+.buttons-button-tertiary-default {
+    border-bottom-width: 0;
+    color: var(--global-text-secondary);
+}
+
+.buttons-button-tertiary-default:hover:enabled {
+    color: var(--global-text-primary);
+}
+
+/* icon buttons in bars and tables */
+.buttons-controls-pc-default--active-false,
+.buttons-controls-pc-default--active-true {
+    border-radius: 6px;
+}
+
+.buttons-controls-pc-default--active-false:hover:enabled {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+.buttons-controls-pc-default--active-true {
+    background-color: var(--theme-core-base-surface-base-default);
+}
+
+/* continue button: the main call to action, filled like the primary button */
+.continue-button {
+    border-color: var(--continue-button-standard-border);
+    border-radius: 8px;
+}
+
+.continue-button .sitext,
+.continue-button .label-md,
+.continue-button .body-md {
+    color: var(--global-text-primary-alt);
+}
+
+.continue-button .ui-concepts-chevron-right_small,
+.continue-button SIImage {
+    -unity-background-image-tint-color: var(--global-text-primary-alt);
+}
+
+/* single toggle buttons (Compare, info...) when off: a filled mac button, no 2 px outline */
+.buttons-button-single-toggle-default--toggle-false {
+    border-width: 0;
+    background-color: var(--theme-core-base-surface-base-default);
+}
+
+.buttons-button-single-toggle-default--toggle-false:hover {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+/* ---- tahoe: push buttons and pop-up buttons are capsules (radius = half of the 32 px height;
+   unity turns radii bigger than the box into ellipses, so no 999px) */
+.buttons-button-base-default,
+.buttons-button-base-soft,
+.buttons-button-base-dark,
+.buttons-button-primary-default,
+.buttons-button-secondary-default,
+.buttons-button-tertiary-default,
+.buttons-button-compare-player,
+.buttons-button-single-toggle-default--toggle-false,
+.buttons-button-toggle-icon-active-false,
+.buttons-button-toggle-icon-active-true,
+.buttons-quick-action-primary,
+.si-dropdown__selection-field {
+    border-radius: 16px;
+}
+
+.buttons-hybrid-split-button-left,
+.buttons-hybrid-split-button-left-no-background {
+    border-radius: 16px 0 0 16px;
+}
+
+.buttons-hybrid-split-button-right,
+.buttons-hybrid-split-button-right-no-background {
+    border-radius: 0 16px 16px 0;
+}
+
+/* action buttons with a leading icon (discuss contract with agent...): the icon touched the label */
+#GenericActionButtonDataWidget #IconVisible {
+    margin-right: 6px;
+}
+
+/* disabled primary buttons: white text on the pale grey fill was unreadable; label text dimmed by the
+   disabled opacity instead, like a mac push button */
+.unity-disabled .buttons-button-primary-default,
+.buttons-button-primary-default:disabled {
+    background-color: var(--colours-alpha-light-12);
+}
+
+.unity-disabled .buttons-button-primary-default .sitext,
+.buttons-button-primary-default:disabled .sitext {
+    color: var(--global-text-primary);
+}
+
+.unity-disabled .buttons-button-primary-default SIImage,
+.buttons-button-primary-default:disabled SIImage {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+.unity-disabled .buttons-button-primary-default .sigradient,
+.buttons-button-primary-default:disabled .sigradient {
+    opacity: 0;
+}
+
+/* the "begin career" / must respond state paints a pink-to-purple layer under the continue button */
+#continue-button-background,
+#continue-button > .sigradient {
+    opacity: 0;
+}
+
+/* pop-up buttons (make board request, place advert, filters...): a deeper sheet gives them a 6 px box through
+   --buttons-global-radius-small, so the var is set on the button and its field picks it up. regular ones
+   are 31 px high, the small icon ones 24 px */
+.buttons-dropdown-base-regular {
+    --buttons-global-radius-small: 15px;
+}
+
+.buttons-dropdown-icon-base-default,
+.buttons-dropdown-icon-base-small {
+    --buttons-global-radius-small: 12px;
+}
+
+/* the "tactics" call to action in the squad toolbar: a literal dark teal box with a neon outline (deeper
+   sheet), painted over with the graphite prominent fill like every other primary button */
+.buttons-button-primary-tactics {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-prominent);
+    -unity-background-scale-mode: stretch-to-fill;
+    border-width: 0;
+    border-radius: 16px;
+}
+
+.buttons-button-primary-tactics .sitext,
+.buttons-button-primary-tactics .label-md {
+    color: var(--apple-on-prominent);
+}
+
+.buttons-button-primary-tactics SIImage,
+.buttons-button-primary-tactics .unity-image {
+    -unity-background-image-tint-color: var(--apple-on-prominent);
+}
+
+.buttons-button-primary-tactics .buttons-button-base-default {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}

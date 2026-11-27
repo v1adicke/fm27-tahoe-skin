@@ -1,0 +1,158 @@
+/* club profile / club info: stadium photo card (as on fm24's club profile). with a stadium pack in the
+   graphics folder the companion (StadiumPhoto.cs) builds the card: the photo, the stadium's name and city
+   over the top, capacity / surface / condition / year built over the bottom, on its black fades. the game's
+   own name row and those four rows are hidden then (.apple-stadium-shown). club profile: the card stands
+   right of the kits and key people (.apple-stadium-card--side, its height set by the companion); club info:
+   it opens the stadium section (.apple-stadium-card--inline). no photo = no card, nothing changes */
+
+.apple-stadium-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #000000;
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.apple-stadium-card--side {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 44%;
+    height: 300px;
+}
+
+/* club info: the stadium section shares the bottom row with finance; the card takes the place of the game's
+   name row and four hidden rows, pitch dimensions stay under it */
+.apple-stadium-card--inline {
+    height: 196px;
+    margin-bottom: 8px;
+    flex-shrink: 0;
+}
+
+/* kits and key people make room for the side card; league history keeps the full width below */
+#RHS.apple-stadium-rhs > #KitsFrame,
+#RHS.apple-stadium-rhs > #HorizontalDivider1,
+#RHS.apple-stadium-rhs > #KeyPeopleFrame {
+    margin-right: 46%;
+}
+
+#RHS.apple-stadium-rhs > #HorizontalDivider2 {
+    margin-top: 20px;
+}
+
+.apple-stadium-shown #data_display-cell-standard-regular-3,
+.apple-stadium-shown > .height-32px,
+.apple-stadium-shown #capacity-frame,
+.apple-stadium-shown #surface-frame,
+.apple-stadium-shown #stadium-condition-frame,
+.apple-stadium-shown #year-built-frame {
+    display: none;
+}
+
+.apple-stadium-shade-top {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 120px;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.apple-stadium-shade-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 128px;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* name and city, centred over the top */
+.apple-stadium-caption {
+    position: absolute;
+    top: 16px;
+    left: 20px;
+    right: 20px;
+    align-items: center;
+}
+
+.apple-stadium-title {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: #FFFFFF;
+    font-size: 19px;
+    -unity-font-definition: var(--apple-font-display-semibold);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.apple-stadium-subtitle {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-text-align: middle-center;
+    margin-top: 2px;
+}
+
+/* facts: one row of cells over the bottom, label over value, a hairline between cells */
+.apple-stadium-strip {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+    flex-direction: row;
+}
+
+.apple-stadium-cell {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    align-items: center;
+    padding: 0 6px;
+    border-left-width: 1px;
+    border-left-color: rgba(255, 255, 255, 0.2);
+}
+
+.apple-stadium-cell--first {
+    border-left-width: 0;
+}
+
+.apple-stadium-cell--empty {
+    display: none;
+}
+
+.apple-stadium-cell-label {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 11px;
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+    margin: 0 0 2px 0;
+    padding: 0;
+}
+
+.apple-stadium-cell-value {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: #FFFFFF;
+    font-size: 15px;
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* club info: the stadium and finance lists were 17 px rows, the zebra stripes touching the text */
+#MainTeamStadiumDetailsFrame > .siscrollview > VisualElement,
+#finances-view > .siscrollview > VisualElement {
+    min-height: 26px;
+}

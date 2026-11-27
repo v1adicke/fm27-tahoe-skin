@@ -1,0 +1,445 @@
+/* match screens */
+
+.neutral-text-colour {
+    color: var(--global-text-primary);
+}
+
+.match-event-owngoal-text-colour {
+    color: var(--global-text-secondary);
+}
+
+.match-event-redcard-text-colour {
+    color: var(--colours-base-red-soft);
+}
+
+.match_disabled_not_live {
+    background-color: var(--colours-brand-foundation-midnight-base-80);
+}
+
+.match_disabled_not_live_background {
+    border-color: var(--global-border-color);
+    background-color: var(--colours-alpha-light-20);
+}
+
+/* pre-match team news (27.1): the opposition news and staff advice panels are midnight slabs (#232735) with
+   the dark title colour on them. card surface like everywhere else */
+#OppositionTeamChanges > BindingRemapper > BlockElement > TemplateContainer > BindingExpect,
+#StaffAdvice > BindingRemapper > BlockElement > TemplateContainer > BindingExpect,
+#DisplayMatchSquad > BindingRemapper > BlockElement > TemplateContainer > BindingExpect {
+    background-color: var(--layout-surfaces-cards-surface);
+    border-color: var(--apple-separator);
+}
+
+/* the "licensed" team sheet is a white paper with black names; our neutral black is the light text colour,
+   so the names went white on white. its header was a twilight bar */
+.me-team-sheet-body-licensed .text-neutral-black {
+    color: var(--global-text-primary);
+}
+
+.me-team-sheet-licensed-default {
+    border-color: var(--apple-separator);
+}
+
+.me-team-sheet-licensed-default #upper-frame {
+    background-color: var(--colours-alpha-light-8);
+}
+
+.me-team-sheet-licensed-default #upper-frame .sitext {
+    color: var(--global-text-primary);
+}
+
+/* match scoreboard (27.1): its midnight slots are inline literals; the companion turns them white in the
+   template's inline sheet (InlineSheets), so the score and clock keep the label colour */
+
+/* player names over the heads in the 3d view: a 44 % black capsule with our dark text on it */
+#PlayerBillboards-container .sitext {
+    color: #FFFFFF;
+}
+
+/* match squad strip (27.1): every player cell had a 39 % navy wash over the grey base, white kits vanished.
+   white cells on the grey strip */
+.player-info-property-1-overview-mode {
+    background-color: var(--layout-surfaces-cards-surface);
+}
+
+/* goal popup: the assist / own goal strip under the scorer was midnight with our dark text. the rows paint
+   their own light fill over whatever the parent has */
+#BindingExpect_GoalScoredPopup #SameTeam,
+#BindingExpect_GoalScoredPopup #OppositeTeam,
+#BindingExpect_GoalScoredPopup #Flex {
+    background-color: var(--apple-inset);
+}
+
+#BindingExpect_GoalScoredPopup #SameTeam .sitext,
+#BindingExpect_GoalScoredPopup #OppositeTeam .sitext,
+#BindingExpect_GoalScoredPopup #Flex .sitext {
+    color: var(--global-text-primary);
+}
+
+/* the team news panels and the team sheet header take their midnight / twilight from inline styles that use
+   these vars, so the vars are redefined on the panels */
+#OppositionTeamChanges,
+#StaffAdvice,
+#DisplayMatchSquad {
+    --colours-brand-foundation-midnight-100: var(--layout-surfaces-cards-surface);
+    --colours-brand-fm25-midnight-60: var(--layout-surfaces-cards-surface);
+    --colours-brand-foundation-midnight-soft: var(--layout-surfaces-cards-surface);
+    --colours-brand-foundation-twinight: var(--colours-alpha-light-8);
+    --colours-brand-foundation-twinight-base: var(--colours-alpha-light-8);
+}
+
+/* team talk / half time header: the Tactics button keeps a teal fill set from code (#126658, the tactics
+   feature colour). the plain capsule of the other header buttons */
+.team-talk-header #tactic,
+#TacticsClosed #ButtonElements #tactic {
+    background-image: url("images/solid.png");
+    /* opaque: the code-set teal shows through a translucent tint */
+    -unity-background-image-tint-color: #E5E5EA;
+    -unity-background-scale-mode: stretch-to-fill;
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.team-talk-header #tactic .sitext,
+#TacticsClosed #ButtonElements #tactic .sitext {
+    color: var(--global-text-primary);
+}
+
+/* match report: the highlights control ("Goals" with play) floated in the middle of the right half of its
+   own strip under the tabs. right aligned with the cards below, like a toolbar control */
+.fm-tool-header-large #TitleHeader > DynamicItem SIVisible {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.fm-tool-header-large #TitleHeader {
+    padding-right: 70px;
+}
+
+/* scoreboard: the companion leaves its navy / lavender broadcast graphics alone (team names share the navy
+   value), so the score and the clock are white on their navy slots in both themes */
+#time-bar .sitext,
+#TimeBlock .sitext {
+    color: #FFFFFF;
+}
+
+/* squad strip: the cell list sat on an 8 % lavender layer, and the subs list is wider than its two cells,
+   with square cells in a rounded block (stray corners). neutral, clipped */
+.squad-overview-block #ListContainer {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+#SubsPlayersList {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* match loading card ("the teams are warming up"): the stock neon backdrop. the desktop wallpaper like the
+   other loading screens */
+#MatchLoadingScreen .menu-tile-background {
+    visibility: hidden;
+}
+
+#MatchLoadingScreen {
+    background-color: var(--colours-ui-deep);
+    background-image: var(--apple-wallpaper);
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+/* team talk "Assistant Advice" tag: a white gradient chip that took the label colour as text */
+.speakto-button-interaction-button-tag-advice-gradient {
+    --start-colour: var(--colours-alpha-light-12);
+    --end-colour: var(--colours-alpha-light-12);
+}
+
+/* fixture header in team / scouting reports (TeamReport_FixtureHeader): the competition colour layers
+   (FixtureBackground: black base, colour, gradient) under a grey-to-black gradient, with label colour text on
+   top, so the team names vanished in the dark half. all of it goes; the header is a plain soft grey plate
+   with rounded top corners, like the other card headers */
+#TeamReport_FixtureHeader .calendar-fixture-card,
+#TeamReport_FixtureHeader > SIGradient {
+    display: none;
+}
+
+#TeamReport_FixtureHeader {
+    background-color: var(--colours-ui-soft);
+    border-radius: 10px;
+}
+
+/* match dialog (FixtureInfoDialog): the game's modal for one fixture, opened by the companion after an instant
+   result (ResultCard.cs) and by the game from fixture lists. a sheet that fits its content in the middle of
+   the screen instead of a full height column, a flat header (no competition colour wash), a real segmented
+   control for Key Events / Player Ratings and the lists using the sheet's width */
+/* a sheet over the screen, not a near solid wall (floating blocks use the modal surface as their backdrop) */
+#FixtureInfoDialog .floating-block-background {
+    background-color: var(--apple-sheet-scrim);
+}
+
+/* the floating card's scroll view is what keeps the sheet at 400 px; wider, so club names stay on one line */
+#FixtureInfoDialog #BaseCardTemplateImpl {
+    justify-content: center;
+}
+
+#FixtureInfoDialog #BaseCardTemplateImpl > .siscrollview {
+    flex-grow: 0;
+    flex-shrink: 1;
+    min-width: 490px;
+    max-height: 100%;
+}
+
+/* the event lists' own scroll views: the rows start at the top of their column */
+#FixtureInfoDialog #KeyEvents .unity-scroll-view__content-container {
+    justify-content: flex-start;
+}
+
+#FixtureInfoDialog .siscrollview > .notifications-modal-large-default-default {
+    flex-grow: 0;
+    min-width: 480px;
+    min-height: 380px;
+    background-color: var(--apple-sheet-surface);
+    margin-top: 24px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+}
+
+#FixtureInfoDialog #Header > #Background {
+    display: none;
+}
+
+#FixtureInfoDialog #Header > #Content {
+    padding-top: 22px;
+    padding-bottom: 18px;
+}
+
+#FixtureInfoDialog #Header #HomeTeam .heading-md,
+#FixtureInfoDialog #Header #AwayTeam .heading-md {
+    font-size: 15px;
+    -unity-font-definition: var(--apple-font-text-semibold);
+}
+
+#FixtureInfoDialog #Header .heading-xxl {
+    font-size: 34px;
+    -unity-font-definition: var(--apple-font-display-semibold);
+}
+
+#FixtureInfoDialog #AfterMatchVisible,
+#FixtureInfoDialog #BeforeMatchVisible {
+    align-self: stretch;
+}
+
+#FixtureInfoDialog #TabButtons {
+    align-self: center;
+    margin: 14px 0 10px 0;
+    padding: 2px;
+    border-radius: 8px;
+    background-color: var(--colours-alpha-light-8);
+}
+
+#FixtureInfoDialog #TabButtons > VisualElement {
+    margin: 0;
+}
+
+#FixtureInfoDialog #TabButtons .buttongroup__button {
+    height: 26px;
+    min-width: 128px;
+    margin: 0;
+    padding: 0 12px;
+    border-width: 0;
+    border-radius: 6px;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+#FixtureInfoDialog #TabButtons .buttongroup__button--active {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-segment-selected);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+#FixtureInfoDialog #TabButtons .buttongroup__button .sitext {
+    margin: 0;
+    font-size: 13px;
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-text-align: middle-center;
+    color: var(--global-text-primary);
+}
+
+#FixtureInfoDialog #TabButtons .buttongroup__button--active .sitext {
+    -unity-font-definition: var(--apple-font-text-semibold);
+}
+
+#FixtureInfoDialog #TabsContent {
+    padding: 0 16px;
+}
+
+/* key events: home scorers right aligned in the left half, away left aligned in the right half */
+#FixtureInfoDialog #TabsContent > #KeyEvents > VisualElement {
+    flex-grow: 1;
+}
+
+#FixtureInfoDialog #TabsContent > #KeyEvents > VisualElement > BindingVariables {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+/* the event lists take their whole half: the list sets its own width (inline) from its first rows and then cut
+   longer names ("L. Vuškov...") and dropped minutes; a minimum width wins over that */
+#FixtureInfoDialog #KeyEvents .streamed-list-view {
+    align-self: stretch;
+    min-width: 100%;
+}
+
+#FixtureInfoDialog #KeyEvents .streamed-list-view > VirtualisedList,
+#FixtureInfoDialog #KeyEvents .streamed-list-view .virtualised-list__scroll-view,
+#FixtureInfoDialog #KeyEvents .streamed-list-view .virtualised-list__view,
+#FixtureInfoDialog #KeyEvents .streamed-list-view .virtualised-list__item {
+    min-width: 100%;
+}
+
+/* the result card (ResultCard.cs puts .apple-result-card on the dialog after an instant result): fm24's result
+   panel in the sheet's style. one wide sheet, the teams in one line around the score, key events and match stats
+   on the left, player ratings on the right, no tabs */
+#FixtureInfoDialog.apple-result-card #BaseCardTemplateImpl > .siscrollview {
+    min-width: 940px;
+}
+
+#FixtureInfoDialog.apple-result-card .siscrollview > .notifications-modal-large-default-default {
+    min-width: 920px;
+    min-height: 0;
+    padding-bottom: 20px;
+}
+
+.apple-result-card #Header > #Content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.apple-result-card #Header #HomeTeam,
+.apple-result-card #Header #AwayTeam {
+    width: 330px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.apple-result-card #Header #HomeTeam {
+    flex-direction: row-reverse;
+}
+
+.apple-result-card #Header #AwayTeam {
+    flex-direction: row;
+}
+
+.apple-result-card #Header #HomeTeam .heading-md,
+.apple-result-card #Header #AwayTeam .heading-md {
+    font-size: 19px;
+    -unity-font-definition: var(--apple-font-display-semibold);
+}
+
+.apple-result-card #Header .heading-xxl {
+    font-size: 40px;
+    margin-left: 18px;
+    margin-right: 18px;
+}
+
+.apple-result-card #TabButtons {
+    display: none;
+}
+
+.apple-result-card #TabsContent {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 18px 0 0 0;
+}
+
+.apple-result-card #TabsContent > #KeyEvents,
+.apple-result-card #TabsContent > #PlayerRatings {
+    width: 50%;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0 22px;
+}
+
+.apple-result-card #TabsContent > #PlayerRatings {
+    border-left-width: 1px;
+    border-left-color: var(--colours-alpha-light-12);
+}
+
+.apple-result-section {
+    margin: 0 0 10px 0;
+    padding: 0;
+    font-size: 12px;
+    -unity-font-definition: var(--apple-font-text-semibold);
+    color: var(--global-text-secondary);
+    -unity-text-align: middle-left;
+}
+
+.apple-result-stats {
+    margin-top: 22px;
+}
+
+.apple-result-stat {
+    margin-bottom: 12px;
+}
+
+.apple-result-stat-top {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.apple-result-stat-raw {
+    display: none;
+}
+
+.apple-result-stat-value {
+    width: 64px;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    -unity-font-definition: var(--apple-font-text-semibold);
+    color: var(--global-text-primary);
+    -unity-text-align: middle-left;
+}
+
+.apple-result-stat-value--away {
+    -unity-text-align: middle-right;
+}
+
+.apple-result-stat-label {
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    -unity-font-definition: var(--apple-font-text-regular);
+    color: var(--global-text-secondary);
+    -unity-text-align: middle-center;
+}
+
+.apple-result-stat-bar {
+    flex-direction: row;
+    height: 6px;
+}
+
+.apple-result-stat-fill {
+    height: 6px;
+    border-radius: 3px;
+    background-color: var(--apple-level-track);
+}
+
+.apple-result-stat-fill--home {
+    margin-right: 2px;
+}
+
+.apple-result-stat-fill--away {
+    margin-left: 2px;
+}
+
+.apple-result-stat-fill--lead {
+    background-color: var(--apple-level-fill);
+}
+
+/* match scoreboard: the clock sits on the stock dark box in both themes, but took the theme's label colour
+   (dark grey on navy in light). white like the score next to it */
+.fm-scoreboard #time {
+    color: rgba(255, 255, 255, 0.92);
+}

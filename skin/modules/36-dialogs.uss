@@ -1,0 +1,190 @@
+/* dialogs and modal sheets */
+
+.notifications--notifications-modal-dialog-default-default,
+.notifications-modal-dialog-default-default,
+.notifications-modal-large-default-default,
+.notifications-modal-dialog-online-default,
+.notifications-modal-dialog-background,
+.notifications-modal-dialog-save-game-compat {
+    background-image: none;
+    background-color: var(--layout-surfaces-modal-surface);
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+}
+
+.figma-base-card-modal-surface .figma-base-card-template-inner-frame {
+    background-image: none;
+    background-color: var(--layout-surfaces-modal-surface);
+    border-radius: 16px;
+}
+
+/* dim behind popups */
+.sipopup-container,
+.sipopup-container.sipopup-container--dimmed {
+    background-color: var(--midnight-alpha-65);
+}
+
+/* tutorial tips: the purple gradient and dot texture are layers under the content, so they go
+   and the popup itself becomes a plain mac popover */
+.base-component-tutorial-background,
+.tutorial-background {
+    opacity: 0;
+}
+
+.base-component-tutorial-popup {
+    background-color: var(--apple-popover);
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+    border-radius: 16px;
+}
+
+/* menu tile art inside the modal (globe, accessibility figure): stock tints it red; keep it a faint glyph */
+.menu-tile-background {
+    -unity-background-image-tint-color: var(--colours-alpha-light-8);
+    --unity-image-tint-color: var(--colours-alpha-light-8);
+}
+
+/* the highlight layer dimmed the whole window to 48 % whenever a menu or popover opened. mac menus don't
+   dim anything, so only a faint veil is left (tutorial spotlights still read); the spotlight frame
+   was teal, now graphite */
+.highlighting {
+    color: var(--apple-scrim);
+}
+
+.highlighting-frame {
+    border-color: var(--apple-prominent);
+    border-width: 2px;
+}
+
+/* tile popovers (advice, responsibilities ...) drew a square-cornered card with its own border inside the
+   rounded popover: one panel only, and the popover edge a little firmer since there's no shadow */
+.control_bar_popup_dialog_container {
+    border-width: 0;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+FocusContentContainer.floating-element {
+    border-color: var(--colours-alpha-light-16);
+}
+
+/* global search was a navy field and navy results on a 80 % navy veil, also in light. spotlight instead:
+   an elevated field and results panel, a faint veil. the midnight vars are redefined only in here */
+.global-search-card-container {
+    --midnight: var(--apple-surface-elevated);
+    --midnight-alpha-80: var(--apple-scrim);
+}
+
+.global-search-card-container .unity-base-text-field__input {
+    background-color: var(--apple-surface-elevated);
+    border-width: 1px;
+    border-color: var(--colours-alpha-light-16);
+    border-radius: 12px;
+    color: var(--global-text-primary);
+    font-size: 20px;
+    padding-left: 14px;
+}
+
+.global-search-quick-results-panel {
+    border-color: var(--colours-alpha-light-16);
+}
+
+/* tutorial popover: fixed 310px (deeper stock sheet) for an artwork that's gone, so the text sat at the
+   bottom under an empty band. the empty hide container leaves the flow and the text is centred; the
+   title was secondary grey in a light weight */
+#HideTutorialContainer {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+#NonPhoneTutorialPopup {
+    justify-content: center;
+}
+
+.base-component-tutorial-texts > .modal-text-primary {
+    color: var(--global-text-primary);
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    font-size: 17px;
+}
+
+#NonPhoneTutorialPopup > #Content {
+    margin-top: 18px;
+}
+
+/* conversations (speak to, introductions): the side panel was a near black navy block, also in light, with
+   our dark text on it. the var is shared with .black and friends, so it's redefined on the panel only */
+.speakto-content,
+.interaction-_interaction-hub-base-default {
+    --colours-speak-to-background-dark: var(--apple-surface-elevated);
+    --colours-speak-to-background-default: var(--apple-surface-elevated);
+    --colours-brand-foundation-midnight-60: var(--colours-alpha-light-8);
+    background-color: var(--apple-surface-elevated);
+}
+
+/* the replies were saturated blue bubbles: graphite like the prominent buttons, white text */
+.speech-background-type-reply {
+    background-color: var(--apple-prominent);
+}
+
+.speech-background-type-reply .sitext,
+.speech-background-type-reply .unity-label {
+    color: var(--apple-on-prominent);
+}
+
+/* "skip introduction" / exit buttons: a grey box, now a bordered capsule like the other secondary buttons */
+.speakto-button-interaction-button-exit-property-1-default {
+    border-radius: 20px;
+    background-color: var(--theme-core-base-surface-base-default);
+    border-color: var(--buttons-secondary-border-default);
+}
+
+.speakto-button-interaction-button-exit-property-1-default:hover {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+/* what's new (27.1): a photo under a navy veil and a tint gradient made it a grey glass sheet, and the pink
+   titles came out as faded grey. a plain modal sheet: white surface, inset rows, titles in the label colour */
+.whatsnew-panel {
+    background-color: var(--layout-surfaces-modal-surface);
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: var(--apple-separator);
+}
+
+.whatsnew-panel #BGImage {
+    -unity-background-image-tint-color: rgba(0, 0, 0, 0);
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+}
+
+.whatsnew-background-overlay {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.whatsnew-panel #TintGradient {
+    display: none;
+}
+
+.whatsnew-panel-title-colour {
+    color: var(--global-text-primary);
+}
+
+.whatsnew-row-item {
+    background-color: var(--apple-inset);
+    border-radius: 12px;
+}
+
+.whatsnew-row-item #Image {
+    border-radius: 8px;
+}
+
+/* confirmation dialogs inside a pane (use suggested team, delegate...) open without a dimmed backdrop, so a
+   white card with an 8 % edge vanished into the white message. the grey window colour of a mac alert and
+   a firmer edge */
+.notifications--notifications-modal-dialog-default-default {
+    background-color: var(--apple-inset);
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0.18);
+}

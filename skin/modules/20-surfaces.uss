@@ -1,0 +1,163 @@
+/* backgrounds, dividers, old SI tiles, modal sheets */
+
+/* Dividers: 1 px hairline in the separator colour (stock: alpha-light-20). ~220 + ~170 uses. */
+.layout-divider-solid-horizontal,
+.layout-layout-divider-solid-horizontal,
+.layout-divider-solid-vertical {
+    background-color: var(--global-border-color);
+}
+
+/* Legacy SI tile: literal dark grey + white text in SIStyles -> card tokens, 14 px radius, hairline. */
+.sitile {
+    background-color: var(--layout-modules-tiles-background);
+    color: var(--global-text-primary);
+    border-radius: var(--layout-modules-tiles-border-radius);
+    border-width: 1px;
+    border-color: var(--layout-modules-tiles-border-color);
+}
+
+.siblock {
+    color: var(--global-text-primary);
+}
+
+/* Modal sheets paint a texture image (asset) behind dialogs -> flat glass surface. */
+.modal-sheet-background,
+.meeting-tiles--background-active {
+    background-image: none;
+    background-color: var(--layout-surfaces-modal-surface);
+}
+
+/* entity page header: hairline under it, and a veil over the club gradient (its content sits inside the gradient) */
+.entity-background-header {
+    border-bottom-color: var(--global-border-color);
+    /* opaque base: in the player card popup the header was see-through and the page showed behind it */
+    background-color: var(--colours-ui-base);
+}
+
+#PlayerReportHeaderGradient > #PlayerReportHeaderSetter {
+    background-color: var(--apple-entity-header-veil);
+}
+
+/* in-game wallpaper (purple lines image) -> plain window background */
+#GameWorldBackground {
+    background-color: var(--colours-ui-deep);
+}
+
+/* code sets display inline, so hide it this way */
+#GameWorldBackground #background_image {
+    visibility: hidden;
+    opacity: 0;
+}
+
+/* report / card pages (player, club, staff) paint a club tinted texture image over the whole card;
+   the element has the page as children, so its image goes transparent and a plain window fill replaces it */
+#Card-frame {
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+    background-color: var(--colours-ui-deep);
+}
+
+/* "opaque" blocks (training calendar...) were black 90 %: same group fill as every other block */
+.border-color-layout-modules-block-border-colour-opaque {
+    background-color: var(--layout-surfaces-cards-surface);
+}
+
+/* club coloured divider lines (message header, toolbar): a hairline with a trace of the club colour */
+#TeamDividerColourSetter > TemplateContainer {
+    opacity: 0.3;
+}
+
+/* start and loading screens: a soft desktop wallpaper behind glass instead of the purple texture and
+   the 3d locker room (start) and the neon picture (loading, it's an image inside the sheet, drawn over
+   the sheet colour) */
+.startScreen_background_texuture {
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+    background-color: var(--colours-ui-deep);
+    background-image: var(--apple-wallpaper);
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+#ManagerRenderTexture {
+    visibility: hidden;
+}
+
+#LoadGameLoadingScreen .menu-tile-background {
+    visibility: hidden;
+}
+
+#LoadGameLoadingScreen .modal-sheet-background {
+    background-color: var(--colours-ui-deep);
+    background-image: var(--apple-wallpaper);
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+/* the card carried its own picture of the neon scene, which made it a dull grey */
+#LoadGameLoadingScreen #ProcessingPanel {
+    background-image: none;
+    background-color: var(--apple-glass-card);
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+    border-radius: 16px;
+}
+
+/* fm27 wordmark is white art: label colour so it shows on the light wallpaper */
+.ui-concepts-fm27-shorthand-workmark {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+/* tile footer bars painted brand purple (new career cards...): neutral group strip */
+.global-footers-tile-bottom-bar-template.base-purple-80 {
+    background-color: var(--colours-alpha-light-8);
+}
+
+/* start screen cards (start new game, load game, online) were outlines only: glass cards on the wallpaper */
+.surfaces-card-tile-border.startscreenVar {
+    background-color: var(--apple-glass-card);
+    border-color: var(--apple-glass-border);
+}
+
+/* the tile's base under it had a grey fill at radius 8 that showed at the corners of the 12px card, and the
+   recent career picture had square corners: same radius, clipped */
+.layout-tile-base-container.startscreenVar {
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* marketing banner (video guides): the image element ignores border-radius, so the button clips it */
+#ClickableBannerButton {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* modal cards (preferences etc.): a grey texture image was painted over the white surface, and the
+   tiles inside carried their neon menu art */
+.figma-base-card-modal-surface.figma-base-card-template-inner-frame,
+.figma-base-card-modal-surface .figma-base-card-template-inner-frame {
+    background-image: none;
+}
+
+.figma-base-card-modal-surface .menu-tile-background {
+    display: none;
+}
+
+/* new game pages (team selection, game setup) sit on a navy "midnight" root; some panels resolve the
+   var from a stock :root, so it's set on the element itself */
+.midnight {
+    --midnight: var(--apple-window-midnight);
+}
+
+/* game setup's root has the navy as an inline colour: a tinted solid image paints over it */
+.midnight.tile-title-color-permanent {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-window-midnight);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* new career intro ("Begin Career"): the changing room artwork went black behind the news card, the
+   same wallpaper as the start and loading screens instead */
+SIImage#ChangingRoom.menu-tile-background {
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+    background-color: var(--colours-ui-deep);
+    background-image: var(--apple-wallpaper);
+    -unity-background-scale-mode: scale-and-crop;
+}

@@ -1,0 +1,20 @@
+/* tooltips */
+
+.sitooltip,
+.sitext-tooltip {
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+    background-color: var(--layout-surfaces-modal-surface);
+}
+
+.sitext-tooltip-text {
+    color: var(--global-text-primary);
+}
+
+/* "more info" buttons are secondary, like the info buttons in mac lists */
+.ui-concepts-more-info_small,
+.ui-concepts-more-info_medium,
+.ui-concepts-more-info_large {
+    -unity-background-image-tint-color: var(--global-text-secondary);
+}

@@ -1,0 +1,213 @@
+/* cards and tiles */
+
+.figma-base-card-template-inner-frame,
+.figma-base-tool-standard-template-inner-frame--no-custom-background {
+    border-radius: var(--layout-modules-tiles-border-radius);
+    border-width: 0;
+    border-color: var(--layout-modules-tiles-border-color);
+}
+
+/* Nested blocks inside a card: concentric radius (14 - 4 = 10). */
+.figma-base-card-template-inner-frame .siblock-border {
+    border-radius: 10px;
+}
+
+.tile-default-background {
+    background-color: var(--layout-modules-tiles-background);
+}
+
+/* the click layer of a tile covers the tile and showed as a lighter ring around the content:
+   clear at rest, a light fill only on hover */
+.layout-tile-interaction-button-background,
+.layout-tile-interaction-none {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.layout-tile-interaction-button-background:hover {
+    background-color: var(--colours-alpha-light-4);
+}
+
+.background-color-global-lift-surface-soft {
+    background-color: var(--colours-alpha-light-4);
+}
+
+.background-color-global-lift-surface-base {
+    background-color: var(--colours-alpha-light-8);
+}
+
+/* Tile title bar text (TileTitleBar #TitleText.text-title): Title 3 weight, label colour. */
+.text-title {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    color: var(--global-text-primary);
+    letter-spacing: -0.23px;
+}
+
+/* Card title header: hairline under the header row. */
+#TitleHeader {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--global-border-color);
+}
+
+/* Legacy SI cells. */
+.sicell {
+    background-color: var(--layout-modules-cell-surface-default);
+    border-radius: 10px;
+}
+
+.sicell:hover {
+    background-color: var(--layout-modules-cell-surface-hover);
+}
+
+/* section and tile titles: the top of the hierarchy inside a window, bold label colour a step above
+   the content (they were small grey headers, and message subjects outweighed them) */
+.tile-title-color.thematic-sm,
+.title-link-primary-text.thematic-sm,
+.headingportal_messages > .thematic-sm {
+    font-size: 15px;
+    -unity-font-definition: var(--apple-font-text-bold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.2px;
+    color: var(--global-text-primary);
+}
+
+/* tiles draw their outline with an absolute overlay (#ThemeBorderInside), stock alpha 35 % */
+.theme-border-base-default-aa {
+    border-color: var(--apple-tile-edge);
+    border-radius: var(--layout-modules-tiles-border-radius);
+}
+
+/* "No tactic set" band over the tile pitch: quiet frosted strip, not a black band */
+.tactics-overlay-bkg {
+    background-color: var(--colours-alpha-light-8);
+}
+
+/* icon plates in tiles (advice, meetings...): app-icon like rounded square */
+.badge-icon-regular-lift {
+    border-radius: 10px;
+    background-color: var(--colours-alpha-light-8);
+}
+
+.control_bar_button {
+    border-radius: var(--layout-modules-tiles-border-radius);
+}
+
+/* section titles that link somewhere (First Team, Scout Reports...): plain header like a mac sidebar
+   section, the underline only shows on hover */
+.title-link-button {
+    border-bottom-color: rgba(0, 0, 0, 0);
+}
+
+.title-link-button:hover {
+    border-bottom-color: var(--global-text-secondary);
+}
+
+.title-link-button:hover .title-link-primary-text {
+    color: var(--global-text-secondary);
+}
+
+/* tactics tile: three buttons share 288px and every label got cut, tighter padding and 12px */
+#TileHeaderElements .embedded-button {
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+#TileHeaderElements .embedded-button .sitext {
+    font-size: 12px;
+    letter-spacing: 0;
+}
+
+/* horizontal action tiles (advice, team meeting, responsibilities, budgets...): one type pattern. the title
+   is the label colour in semibold; the line under it is always secondary, both its parts, whatever template
+   it came from (global-text-primary on one, secondary-text-colour that resolved white on another).
+   an unavailable action (team meeting) looks like its neighbours: unity's 50 % on the whole tile goes and
+   the icon keeps full contrast (a dimmed plate read as a different icon); it just doesn't respond */
+#action-name-large-text {
+    color: var(--global-text-primary);
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    font-size: 13px;
+}
+
+#action-secondary-text,
+#action-secondary-extra-text {
+    color: var(--global-text-secondary);
+    font-size: 13px;
+}
+
+#item-enabled.unity-disabled {
+    opacity: 1;
+}
+
+/* corners: every layer of a card has to share the card radius, otherwise its fill pokes out past the
+   rounded outline (control bar outline was 6px, the hover/click layer 8px, the no-tactic strip square,
+   and the club gradient in the control bar has no radius at all, so the bar clips its children) */
+.control_bar_wrapper_border,
+.layout-tile-interaction-button {
+    border-radius: var(--layout-modules-tiles-border-radius);
+}
+
+.control_bar_button {
+    overflow: hidden;
+}
+
+.tactics-overlay-bkg {
+    border-bottom-left-radius: var(--layout-modules-tiles-border-radius);
+    border-bottom-right-radius: var(--layout-modules-tiles-border-radius);
+}
+
+/* budget tiles: the big amount sometimes wrapped on the first layout ("$15.41M / p/a") and ran over the
+   label under it; it's one line by design */
+#AvailableValueText,
+#AvailableFrame .heading-xl {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* tiles had no fill of their own (only an outline), so the profile's bottom row read grey on grey under
+   the white attribute card. one surface for every group box, like the grouped boxes in system settings.
+   the border layer is the first child, so it paints behind the tile content */
+.surfaces-card-tile-border {
+    background-color: var(--layout-modules-tiles-background);
+    border-color: var(--layout-modules-block-border-colour);
+}
+
+.layout-tile-interaction-button:hover > .surfaces-card-tile-border {
+    background-color: var(--apple-tile-hover);
+}
+
+/* budget tiles: labels step back so the amounts lead (label and value were the same black) */
+#SpendingText,
+#AvailableText {
+    color: var(--global-text-secondary);
+}
+
+/* the small square tiles are ~150px wide: a 15px bold title ran into the chevron there */
+#tile-square-2x2 .tile-title-color.thematic-sm,
+#tile-square-2x2 .title-link-primary-text.thematic-sm {
+    font-size: 13px;
+    letter-spacing: -0.1px;
+}
+
+/* start screen artwork tiles (shuffle draft, national team): the group surface above covered the artwork */
+.startnewcareer_custom_bg_tile .surfaces-card-tile-border,
+.startnewcareer_custom_bg_tile .layout-tile-interaction-button:hover > .surfaces-card-tile-border {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* the expand glyph in the corner of action tiles was a heavy black mark: secondary like an accessory */
+.control-bar-action-button .ui-concepts-maximise_small {
+    -unity-background-image-tint-color: var(--global-text-secondary);
+}
+
+/* buttons sitting on the tactics tile pitch (set pieces, pens, opposition): a 20 % black box on the pitch,
+   now a small elevated capsule */
+.embedded-button {
+    background-color: var(--apple-surface-elevated);
+    border-color: var(--global-border-color);
+    border-radius: 12px;
+}
+
+.embedded-button:hover:enabled {
+    background-color: var(--theme-core-base-surface-base-hover);
+}

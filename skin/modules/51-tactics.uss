@@ -1,0 +1,272 @@
+/* tactics: panels around the pitch go grey, the pitch itself stays green */
+
+.tactics-collapsable-pitch-container,
+.tactics-collapsable-pitch-container-with-darker-header,
+.tactics-pitch-visualiser-property-1-ip-oop,
+.tactics-subs-block {
+    background-color: var(--colours-ui-soft);
+    border-color: var(--global-border-color);
+}
+
+.tactics-collapsable-pitch-header {
+    background-color: var(--colours-ui-strong);
+    border-color: var(--global-border-color);
+}
+
+.tactics-pitch-block,
+.tactics-collapsable-pitch-border {
+    border-color: var(--global-border-color);
+}
+
+.tactics-statusicon .scaling-icons-condition-level-injured-size-small-16px {
+    background-color: var(--colours-ui-soft);
+}
+
+.tactics-row-highlight-highlighted {
+    background-color: var(--data-tables-background-selected);
+}
+
+/* unavailable / ineligible rows: 20 % red read as a pink slab across the table on white; 8 %, the tag
+   in the row says why */
+.tactics-row-highlight-sent-off,
+.tactics-row-highlight-unavailable,
+.tactics-subs-block-cell-unavailable {
+    background-color: var(--colours-base-red-base-8);
+}
+
+/* 27.1 pitch plates of unavailable / slightly injured players: near black red and brown literals, heavy on
+   the light pitch. the same soft red as the unavailable rows, and a soft orange for the minor injuries */
+.tactics-unavailable-player {
+    background-color: var(--colours-base-red-base-20);
+}
+
+.tactics-minor-injury-player {
+    background-color: var(--colours-base-orange-base-16);
+}
+
+/* tactical tweaks: cyan accent -> mono accent, pills -> system colours */
+.tactical-tweak-player-row__active-count,
+.tactical-tweak-row--active .tactical-tweak-row__title {
+    color: var(--brand-theme-accent);
+}
+
+.tactical-tweak-row--active .tactical-tweak-row__icon-badge {
+    border-color: var(--brand-theme-accent);
+}
+
+.tactical-tweak-row--active .tactical-tweak-row__indicator {
+    background-color: var(--brand-theme-accent);
+}
+
+.tactical-tweaks-tab--active-true {
+    border-bottom-color: var(--brand-theme-accent);
+}
+
+.tactical-tweak-row__title,
+.tactical-tweak-player-row__name {
+    color: var(--global-text-primary);
+}
+
+.tactical-tweak-row--disabled .tactical-tweak-row__title {
+    color: var(--apple-text-tertiary);
+}
+
+.tactical-tweak-row__icon-badge {
+    background-color: var(--colours-alpha-dark-65);
+}
+
+.tactical-tweak-row__instruct-pill {
+    background-color: var(--colours-base-green-base);
+}
+
+.tactical-tweak-row__stop-pill {
+    background-color: var(--colours-base-red-base);
+}
+
+.tactical-tweak-row__instructing-pill,
+.tactical-tweak-row__cancel-button {
+    background-color: var(--colours-alpha-light-12);
+}
+
+.tactical-tweaks-badge,
+.tactical-tweaks-tab__badge {
+    background-color: var(--colours-alpha-light-16);
+    color: var(--global-text-primary);
+}
+
+.tactical-tweak-row__pill-label {
+    color: #FFFFFF;
+}
+
+/* small position pitches (player profile, squad depth): graphite like the tile pitch, not teal */
+.pitch-small,
+.pitch-positions-background {
+    background-color: var(--pitch-tile-default-background);
+}
+
+/* tactics side panels: same borderless group as everything else */
+.layout-block-tactics {
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.list-item-radio-button-style {
+    border-radius: 10px;
+}
+
+/* position suitability pitch (player profile): the green sprite is set by code, so it goes transparent and
+   a graphite pitch with drawn lines replaces it */
+.data_display-positions-suitability-default-type-thematic-orientation-landscape-200px,
+.data_display-positions-suitability-default-type-thematic-orientation-landscape-no-image {
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+    background-color: var(--pitch-tile-default-background);
+    background-image: url("images/mini-pitch.png");
+    -unity-background-image-tint-color: var(--apple-pitch-lines);
+    border-radius: 8px;
+}
+
+/* tactic style list: the line between the radio and the text goes */
+#containment-options #layout-divider-solid-vertical {
+    visibility: hidden;
+}
+
+/* micro pitch in the role pickers (scout cards, profile): a literal teal fill from a deeper stock sheet,
+   so a tinted solid image is painted over it, graphite like the other pitches */
+.player_position_dropdown .micro-pitch-parent {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--pitch-tile-default-background);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* formation thumbnails (tactic wizard, tactic list): literal teal pitch with a teal border in a deeper
+   sheet. a tinted solid image paints the graphite pitch over it; the border goes through a hairline */
+.tactics-visualiser-pitch-preview {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-pitch-preview);
+    -unity-background-scale-mode: stretch-to-fill;
+    border-width: 1px;
+    border-color: var(--global-border-color);
+}
+
+/* pitch cards: the role ability stars sit on a near black strip; same light card as the name plate */
+.tactics-visualiser-player-role-ability.background-black {
+    --colours-speak-to-background-dark: var(--apple-surface-elevated);
+}
+
+/* small portrait pitch (recruitment focuses, scout cards): a dark green pitch picture from a deeper sheet.
+   a transparent tint hides the picture, a plain pitch fill with a hairline takes its place */
+.data_display-positions-suitability-medium-small-default-type-thematic-orientation-portrait {
+    -unity-background-image-tint-color: rgba(0, 0, 0, 0);
+    background-color: var(--pitch-tile-default-background);
+    border-width: 1px;
+    border-color: var(--global-border-color);
+    border-radius: 6px;
+}
+
+/* instruction tiles: long titles ("passing directness", "attacking transition") were cut and only
+   scrolled on hover. the title wraps inside its scroller instead */
+#TacticalPlannerTool #auto-scroller .unity-scroll-view__content-container,
+#PlayerInstructionsCard #auto-scroller .unity-scroll-view__content-container {
+    flex-shrink: 1;
+    width: 100%;
+}
+
+#TacticalPlannerTool #auto-scroller .sitext,
+#PlayerInstructionsCard #auto-scroller .sitext {
+    white-space: normal;
+    font-size: 13.5px;
+    letter-spacing: -0.25px;
+}
+
+/* the player instructions sheet puts a padlock in the tile's top right corner, over the title */
+#PlayerInstructionsCard .tile-title-frame {
+    padding-right: 26px;
+}
+
+/* team instructions: "selected" next to the phase title is a label (SIText) that wears the primary button
+   class, so it came out as a heavy graphite call to action with dark text in light. it marks the section
+   in view: the same capsule as the "select" buttons below, a firmer quiet fill, semibold label colour */
+#SelectedOption.buttons-button-primary-default {
+    height: 32px;
+    border-radius: 16px;
+    border-width: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    background-color: var(--apple-selected-pill);
+    color: var(--global-text-primary);
+    font-size: 13px;
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    -unity-text-align: middle-center;
+}
+
+/* set piece bar, agent feedback card, transfer offer status: a club colour gradient band across the whole
+   card (lilac for brighton). a plain card, the club is named right there */
+.border-color-layout-modules-block-border-colour > .sigradient {
+    display: none;
+}
+
+/* routine picker value was white */
+.set-piece-picker {
+    color: var(--global-text-primary);
+}
+
+/* suggested lineup (team selection advice): the name strip of each plate was tactics green 50 (#1D5217)
+   with dark text on it. the card surface, like the plates on the tactics pitch */
+.suggested-lineup-selected-player-background {
+    background-color: var(--layout-surfaces-cards-surface);
+}
+
+.suggested-lineup-selected-player-background-top {
+    background-color: var(--colours-alpha-light-8);
+}
+
+/* suggested lineup rows: every changed player got the loan manager's green at 16 %, a green slab in dark.
+   a faint grey (usually every row is a change, a selected-row grey made one solid block) */
+.suggested-lineup-selected-player-background-row {
+    background-color: var(--colours-alpha-light-4);
+}
+
+/* collapse button of the pitch panel («): a grey disc that read as a stray control. a plain toolbar glyph,
+   the fill only on hover */
+.tactics-collapsable-pitch-container .buttons-button-base-default.button-size-medium {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+.tactics-collapsable-pitch-container .buttons-button-base-default.button-size-medium:hover {
+    background-color: var(--core-controls-surface-pc-hover);
+}
+
+.tactics-collapsable-pitch-header-collapse-button {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    border-radius: 8px;
+}
+
+/* season preview, media dream eleven in the wide layout (2k, small information display): the green match
+   pitch with label colour names; the grey tactics pitch instead */
+.frame-states-property-1-season_preview-property-2-dream-eleven-property-3-max-res .match-pitch-grass-colour {
+    background-color: var(--colours-tactics-base-50);
+}
+
+
+/* team selection table, ip / oop role pop-ups (PlayerPickedRoleCell): the position colour sits on a wrapper with
+   the stock 6 px / 2 px corners under the split button, which is a 16 px capsule here (30-buttons), so square
+   colour corners stuck out around the capsule. the wrappers take the capsule's corners */
+.border-radius-leading-small.tactics-visualiser-player-position-type-gk-colour,
+.border-radius-leading-small.tactics-visualiser-player-position-type-defenders-colour,
+.border-radius-leading-small.tactics-visualiser-player-position-type-defensive-midfield-colour,
+.border-radius-leading-small.tactics-visualiser-player-position-type-midfield-colour,
+.border-radius-leading-small.tactics-visualiser-player-position-type-attacking-midfield-colour,
+.border-radius-leading-small.tactics-visualiser-player-position-type-striker-colour {
+    border-radius: 16px 0 0 16px;
+}
+
+.border-radius-trailing-extra-small.tactics-visualiser-player-position-type-gk-colour,
+.border-radius-trailing-extra-small.tactics-visualiser-player-position-type-defenders-colour,
+.border-radius-trailing-extra-small.tactics-visualiser-player-position-type-defensive-midfield-colour,
+.border-radius-trailing-extra-small.tactics-visualiser-player-position-type-midfield-colour,
+.border-radius-trailing-extra-small.tactics-visualiser-player-position-type-attacking-midfield-colour,
+.border-radius-trailing-extra-small.tactics-visualiser-player-position-type-striker-colour {
+    border-radius: 0 16px 16px 0;
+}

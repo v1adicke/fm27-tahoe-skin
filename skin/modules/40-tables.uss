@@ -1,0 +1,150 @@
+/* tables */
+
+.streamed-table__header {
+    color: var(--global-text-secondary);
+    -unity-font-style-and-weight: normal;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--global-border-color);
+}
+
+.streamed-table__header .unity-button:hover:enabled {
+    background-color: var(--theme-core-base-surface-base-hover);
+    border-radius: 6px;
+}
+
+.streamed-table__cell {
+    border-left-width: 0;
+    border-right-width: 0;
+}
+
+/* selected cell in cell-selector tables: no lilac */
+.streamed-table-cell-selector .cell--selected {
+    background-color: var(--data-tables-background-selected);
+    color: var(--global-text-primary);
+    border-color: var(--colours-alpha-light-35);
+}
+
+.reorder-indicator-left,
+.reorder-indicator-right {
+    border-color: var(--brand-theme-accent);
+}
+
+/* attribute rows: key / preferred roles were teal, blue, pink, purple. monochrome fills only, like a
+   mac list highlight: key the stronger tint, preferred the lighter one, no coloured edge bar */
+.attributes-row-number-key,
+.attributes-row-number-key-oop {
+    background-color: var(--apple-attr-key);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-left-width: 0;
+}
+
+.attributes-row-number-key-no-border {
+    background-color: var(--apple-attr-key);
+}
+
+.attributes-row-number-preference,
+.attributes-row-number-preference-oop {
+    background-color: var(--apple-attr-pref);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-left-width: 0;
+}
+
+.attributes-row-number-preference-no-border {
+    background-color: var(--apple-attr-pref);
+}
+
+/* zebra stripes under the attribute lists made the preferable tint disappear: no stripes there
+   (the stripe rule is in a deeper sheet, so its var is cleared on the frames) */
+#IsGoalkeeper,
+#TechnicalFrame,
+#MentalsFrame,
+#PhysicalFrame,
+#SetPiecesFrame {
+    --data-tables-background-odd: rgba(0, 0, 0, 0);
+}
+
+/* the legend under the attributes (key / preferable). 27.1 draws it as a small swatch of the row highlight
+   (fill + thick left edge, teal / blue / pink / purple): same fill and edge as our rows, plus a hairline so
+   the faint preferable fill still reads as a shape */
+.attributes-key-swatch.attributes-key-key,
+.attributes-key-swatch.attributes-key-key-oop {
+    background-color: var(--apple-attr-key);
+    border-left-width: 3px;
+    border-left-color: var(--apple-attr-key-edge);
+}
+
+.attributes-key-swatch.attributes-key-preferable,
+.attributes-key-swatch.attributes-key-preferable-oop {
+    background-color: var(--apple-attr-pref);
+    border-width: 1px;
+    border-color: var(--colours-alpha-light-12);
+}
+
+/* 27.0 legend: tinted dots */
+.game-concepts-data-vis-key-solid_small.attributes-key-key,
+.game-concepts-data-vis-key-solid_small.attributes-key-key-oop {
+    -unity-background-image-tint-color: var(--apple-attr-key-dot);
+}
+
+.game-concepts-data-vis-key-solid_small.attributes-key-preferable,
+.game-concepts-data-vis-key-solid_small.attributes-key-preferable-oop {
+    -unity-background-image-tint-color: var(--apple-attr-pref-dot);
+}
+
+/* attribute group titles (Technical, Mental ...): a finder sidebar style section title, semibold
+   label colour (secondary was too weak next to the values), no rule under it */
+.secondary-text-colour.condensed-xs-regular.align-self-start.margin-left-global-gap-regular {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    font-size: 13px;
+    color: var(--global-text-primary);
+    margin-top: 10px;
+    margin-bottom: 4px;
+    margin-left: 12px;
+}
+
+.layout-layout-divider-solid-horizontal.margin-bottom-2 {
+    display: none;
+}
+
+/* plain attribute rows keep a clear 2px edge too, so names sat 2px off the highlighted ones */
+.attributes-row-number {
+    border-left-width: 0;
+}
+
+/* in-row pop-up buttons (picked position): no outline at rest, like a pop-up in a mac table view,
+   the chevron says it's a menu. hover brings the field back */
+.streamed-table__cell .embedded-button-misc {
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.streamed-table__cell .embedded-button-misc:hover {
+    border-color: var(--colours-alpha-light-12);
+    background-color: var(--colours-alpha-light-4);
+}
+
+/* same group titles in the other attribute tables (individual training, attribute tiles) */
+#TechnicalFrame > .body-md-strong.secondary-text-colour,
+#MentalsFrame > .body-md-strong.secondary-text-colour,
+#PhysicalFrame > .body-md-strong.secondary-text-colour,
+#SetPiecesFrame > .body-md-strong.secondary-text-colour,
+#Goalkeeping > .body-md-strong.secondary-text-colour,
+#GKTechnical > .body-md-strong.secondary-text-colour,
+#GK_Rating > .body-md-strong.secondary-text-colour {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    font-size: 12px;
+    color: var(--global-text-secondary);
+}
+
+/* the key / preferable legend under the attributes: 11 px secondary was hard to find, label colour 12 px */
+#KeyFrame .sitext,
+#PreferredFrame .sitext,
+#FocusFrame .sitext {
+    color: var(--global-text-primary);
+    font-size: 12px;
+}
+
+/* 27.1 marks your team's row in league tables with a purple tint: the grey of a selected row instead */
+.league-table-row-user-team {
+    background-color: var(--data-tables-background-selected);
+}

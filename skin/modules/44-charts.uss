@@ -1,0 +1,165 @@
+/* charts: colours come from the tokens, this only quiets grids and labels */
+
+.data_display-graphs-data_points {
+    color: var(--global-text-secondary);
+}
+
+/* finance line charts: the y labels sit left of the plot and hung outside the card */
+.silinechart.fm-finance-graph-overal,
+.silinechart.fm-budget-chart {
+    padding-left: 56px;
+}
+
+/* projections show negative values in brackets, a bit wider; income/expenditure dates ran into the table */
+.silinechart.fm-finance-graph-projections {
+    padding-left: 68px;
+}
+
+.silinechart.fm-finance-graph-income,
+.silinechart.fm-finance-graph-expenditures {
+    padding-left: 60px;
+    margin-bottom: 16px;
+}
+
+/* the point marker on the white finance line was blue */
+.fm-finance-graph-overal .data_display-graphs-data_points-medium-circle,
+.fm-budget-chart .data_display-graphs-data_points-medium-circle {
+    background-color: var(--global-text-primary);
+    border-color: var(--colours-alpha-dark-20);
+}
+
+/* line chart axes: hairlines like swift charts instead of 4px bright bars */
+.silinechart,
+.silinechart.fm-recruitment-chart,
+.silinechart.fm-finance-graph-overal,
+.silinechart.fm-budget-chart,
+.silinechart.fm-budget-graph,
+.silinechart.fm-finance-graph-projections,
+.silinechart.fm-finance-graph-income,
+.silinechart.fm-finance-graph-expenditures {
+    --axis-width: 1;
+    --axis-colour: var(--colours-alpha-light-24);
+}
+
+/* league history: one label per season didn't fit at 12px, the PL/CH labels sat on the card edge,
+   and the line was hardcoded white (gone in light) */
+.silinechart.fm-league-history-chart {
+    --axis-font-size: 10;
+    padding-left: 28px;
+    --line-colour: var(--colours-alpha-light-40);
+    --line-colour-1: var(--colours-alpha-light-40);
+    --axis-label-colour: var(--global-text-secondary);
+}
+
+/* squad form column: no grey cell behind the mini bars and no outline on them */
+.embedded-button-misc.player-form-cell,
+.embedded-button-misc.team-form-cell {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.embedded-button-misc.player-form-cell .data_display-graphs-bar_chart-bar,
+.embedded-button-misc.team-form-cell .data_display-graphs-bar_chart-bar {
+    border-width: 0;
+    border-radius: 2px;
+}
+
+/* form bars (last five matches): full colour. the game fills them with the see-through rating capsule
+   surfaces, which looked faded on bars 7 px wide */
+.form_bar_range_0_to_59 {
+    background-color: var(--apple-form-0-6);
+}
+
+.form_bar_range_60_to_70 {
+    background-color: var(--apple-form-6-7);
+}
+
+.form_bar_range_70_to_80 {
+    background-color: var(--apple-form-7-8);
+}
+
+.form_bar_range_80_to_90 {
+    background-color: var(--apple-form-8-9);
+}
+
+.form_bar_range_90_to_100 {
+    background-color: var(--apple-form-9-10);
+}
+
+.form_bar_range_none {
+    background-color: var(--apple-form-none);
+}
+
+
+/* finance charts: the area under the line was a heavy grey slab; a faint tint like stocks.app */
+.silinechart.fm-finance-chart,
+.silinechart.fm-finance-graph-overal,
+.silinechart.fm-finance-graph-projections,
+.silinechart.fm-finance-graph-income,
+.silinechart.fm-finance-graph-expenditures {
+    --fill-colour: var(--colours-alpha-light-8);
+}
+
+/* projections: eight y labels stacked on 76px and overlapped, give the plot room */
+.silinechart.fm-finance-graph-projections {
+    height: 128px;
+    min-height: 128px;
+}
+
+/* supporter mix pie and its legend: full strength system colours in big slices were garish, softer ones */
+.supporters-core { color: var(--apple-chart-mint); }
+.supporters-family { color: var(--apple-chart-blue); }
+.supporters-fair-weather { color: var(--apple-chart-pink); }
+.supporters-corporate { color: var(--apple-chart-purple); }
+.supporters-casual { color: var(--apple-chart-green); }
+.supporters-hardcore { color: var(--apple-chart-orange); }
+
+.chart-category-indicator-supporters-core { background-color: var(--apple-chart-mint); border-radius: 3px; }
+.chart-category-indicator-supporters-family { background-color: var(--apple-chart-blue); border-radius: 3px; }
+.chart-category-indicator-supporters-fair-weather { background-color: var(--apple-chart-pink); border-radius: 3px; }
+.chart-category-indicator-supporters-corporate { background-color: var(--apple-chart-purple); border-radius: 3px; }
+.chart-category-indicator-supporters-casual { background-color: var(--apple-chart-green); border-radius: 3px; }
+.chart-category-indicator-supporters-hardcore { background-color: var(--apple-chart-orange); border-radius: 3px; }
+
+/* the pie itself reads --chart-colour-n from a deeper sheet, set on the same element: the base vars
+   behind them are redefined here instead */
+.pie-chart-supporter-profile-colours {
+    --colours-base-green-soft: var(--apple-chart-mint);
+    --colours-base-blue-soft: var(--apple-chart-blue);
+    --colours-base-pink-soft: var(--apple-chart-pink);
+    --colours-base-purple-strong: var(--apple-chart-purple);
+    --colours-base-green-base: var(--apple-chart-green);
+    --colours-base-orange-strong: var(--apple-chart-orange);
+}
+
+/* finance charts: the date labels sat on the axis and ran into each other. smaller axis text and room
+   under the plot for them */
+.silinechart.fm-finance-graph-overal,
+.silinechart.fm-finance-graph-projections,
+.silinechart.fm-finance-graph-income,
+.silinechart.fm-finance-graph-expenditures,
+.silinechart.fm-budget-chart {
+    --axis-font-size: 10;
+    --axis-label-colour: var(--global-text-secondary);
+    padding-bottom: 14px;
+}
+
+/* match charts (27.1): axes were drawn in a 60 % near-white (xg story) or the light alpha scale, gone on the
+   white card; the chart well a faint grey with outlined blocks */
+.sixgchart,
+.si-match-momentum-chart {
+    --axis-colour: var(--apple-chart-axis);
+}
+
+.si-match-momentum-chart {
+    --momentum-block-outline-colour: rgba(0, 0, 0, 0);
+}
+
+.graph_datavis_accent_background {
+    background-color: var(--colours-alpha-light-4);
+}
+
+/* role half of the rating pill on the match formation widgets: its fill comes from code (companion maps
+   it to grey in light); the abbreviation in the label colour */
+#PositionContainer .tactics-pitch-role-abbreviation {
+    color: var(--global-text-primary);
+}

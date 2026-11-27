@@ -1,0 +1,239 @@
+/* SF Pro / SF Compact instead of the stock fonts. One file = one weight, so weights are set per class. */
+
+/* everything inherits SF from the document root, classes below only change weight/size */
+.unity-ui-document__root {
+    -unity-font-definition: var(--apple-font-text-regular);
+}
+
+/* legacy SI text classes sit on almost every text, so they go first and the size classes win */
+.sitext,
+.silabel {
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-font-style-and-weight: normal;
+}
+
+.sitextmedium {
+    -unity-font-definition: var(--apple-font-text-medium);
+    -unity-font-style-and-weight: normal;
+}
+
+/* ---- Body — SF Pro Text Regular (14 px ≈ 6 000 uses, 13 px, 12 px ≈ 4 700, 10 px) */
+.body-md,
+.body-md-regular,
+.body-regular-14px-regular,
+.body-regular-13px-regular,
+.label-md,
+.label-regular,
+.button-regular,
+.messages-rg {
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.15px;
+}
+
+.body-sm,
+.body-sm-regular,
+.body-regular-12px-regular,
+.body-small-12px-regular,
+.label-sm,
+.label-small {
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0;
+}
+
+.body-xs,
+.body-xs-regular {
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0.12px;
+}
+
+.body-large-16px-regular {
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.31px;
+}
+
+/* ---- Body emphasized — SF Pro Text Semibold (Apple's "emphasized" body is Semibold, not Bold) */
+.body-md-strong,
+.body-regular-14px-bold {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.15px;
+}
+
+.body-sm-strong,
+.body-regular-12px-bold,
+.body-small-12px-bold {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0;
+}
+
+.body-xs-strong,
+.body-xsmall-10px-bold {
+    -unity-font-definition: var(--apple-font-text-medium);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0.12px;
+}
+
+.body-large-16px-bold {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.31px;
+}
+
+/* ---- Headings — Text Semibold below 20 px, Display Bold from 22 px */
+.heading-sm,
+.heading-xsmall-14px {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.15px;
+}
+
+.heading-md,
+.heading-small-16px {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.31px;
+}
+
+.heading-lg,
+.heading-regular-18px {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.44px;
+}
+
+.heading-xl {
+    -unity-font-definition: var(--apple-font-display-bold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.26px;
+}
+
+.heading-xxl {
+    -unity-font-definition: var(--apple-font-display-bold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0.4px;
+}
+
+/* ---- Thematic (stock FM Universe: big numbers, scores, screen titles) — SF Pro Display Semibold ≥ 20 px */
+.thematic-xs,
+.thematic-sm,
+.thematic-xs-regular,
+.thematic-sm-regular {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.15px;
+}
+
+.thematic-md,
+.thematic-md-regular {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.31px;
+}
+
+.thematic-lg,
+.thematic-xl,
+.thematic-xxl,
+.thematic-lg-regular,
+.thematic-xl-regular,
+.thematic-xxl-regular {
+    -unity-font-definition: var(--apple-font-display-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.45px;
+}
+
+.fm-universe-extra-small-13px,
+.fm-universe-small-14px,
+.fm-universe-small-16px,
+.fm-universe-small-16px-no-wrap,
+.fm-universe-small-center-10px,
+.fm-universe-small-center-12px,
+.fm-universe-small-center-14px,
+.fm-universe-regular-18px {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.2px;
+}
+
+.fm-universe-20px,
+.fm-universe-large-22px,
+.fm-universe-large-24px,
+.fm-universe-large-26px,
+.fm-universe-center-24px,
+.fm-universe-xlarge-30px,
+.fm-universe-center-32px,
+.fm-universe-40px,
+.fm-universe-56px,
+.fm-universe-64px,
+.fm-universe-132px,
+.fm-universe-240px,
+.fm-title-text {
+    -unity-font-definition: var(--apple-font-display-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0.2px;
+}
+
+/* ---- Condensed (stock ABC Social Condensed: dense labels, table headers) — SF Compact Text */
+.condensed-xs-regular,
+.condensed-sm-regular,
+.condensed-md-regular,
+.condensed-lg-regular,
+.player-event-sm {
+    -unity-font-definition: var(--apple-font-compact-regular);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0;
+}
+
+.condensed-sm-strong,
+.condensed-md-strong {
+    -unity-font-definition: var(--apple-font-compact-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0;
+}
+
+/* ---- Tables: header = Semibold secondary label, no uppercase (StreamedObjectListStyles / TableStyles) */
+.streamed-table__header {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: 0;
+}
+
+/* tifo text is the generic tile text (happiness, fitness, form values): headline semibold, rest regular */
+.tifo-h,
+.tifo-pb {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.2px;
+}
+
+.tifo-hp,
+.tifo-p,
+.tifo-ph,
+.tifo-ph-alt,
+.tifo-ph-m {
+    -unity-font-definition: var(--apple-font-text-regular);
+    -unity-font-style-and-weight: normal;
+}
+
+.title {
+    -unity-font-definition: var(--apple-font-display-semibold);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.45px;
+}
+
+/* table column headers: mac list header, 11 px semibold in the secondary colour */
+.table-header-xs {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    font-size: 11px;
+    letter-spacing: 0.06px;
+}
+
+/* fm's pink "highlight" text (wizard and page titles) is emphasis, so primary label, not grey */
+.tifo-text-brand-highlight-pink {
+    color: var(--global-text-primary);
+}

@@ -1,0 +1,161 @@
+/* checkboxes and switches */
+
+.sicheckbox,
+.sicheckboxgroupparent {
+    border-color: var(--theme-core-secondary-border-default);
+    border-radius: 4px;
+}
+
+.sicheckbox > .unity-toggle__input:checked > .unity-toggle__checkmark,
+.sicheckbox > .unity-toggle__input:checked:hover > .unity-toggle__checkmark {
+    background-color: var(--brand-theme-primary);
+    -unity-background-image-tint-color: var(--global-text-primary-alt);
+    border-radius: 3px;
+}
+
+/* mac switch with the graphite accent: grey track when on */
+.inputs-switch-toggle-large-default-switch-true--type-default,
+.inputs-switch-toggle-default-switch-true {
+    background-color: var(--apple-switch-on);
+    border-color: var(--apple-switch-on);
+    border-radius: 10px;
+}
+
+.inputs-switch-toggle-default-switch-false,
+.inputs-switch-toggle-default-switch-table {
+    background-color: var(--colours-alpha-light-16);
+    border-color: var(--colours-alpha-light-16);
+    border-radius: 10px;
+}
+
+/* table row checkboxes: thin mac checkbox instead of a thick white square */
+.streamed-table__checkbox {
+    border-width: 1px;
+    border-color: var(--colours-alpha-light-35);
+    border-radius: 4px;
+    background-color: var(--colours-alpha-light-8);
+}
+
+/* switch knob: plain white round knob, no glyph (the checkbox rule above tints a tick into it) */
+.inputs-switch-toggle-large-default-switch-true--type-default .unity-toggle__checkmark,
+.inputs-switch-toggle-large-default-switch-false--type-default .unity-toggle__checkmark,
+.inputs-switch-toggle-default-switch-true .unity-toggle__checkmark,
+.inputs-switch-toggle-default-switch-false .unity-toggle__checkmark {
+    background-image: none;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+}
+
+/* knob sits right when on */
+.inputs-switch-toggle-large-default-switch-true--type-default .unity-toggle__input,
+.inputs-switch-toggle-default-switch-true .unity-toggle__input {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+/* the inner field drew a white ring around the track */
+.inputs-switch-toggle-large-default-switch-true--type-default .unity-toggle__input,
+.inputs-switch-toggle-default-switch-true .unity-toggle__input {
+    border-color: rgba(0, 0, 0, 0);
+}
+
+/* the large switch is 28px tall: full capsule */
+.inputs-switch-toggle-large-default-switch-true--type-default,
+.inputs-switch-toggle-large-default-switch-false--type-default,
+.inputs-switch-toggle-large-default-switch-true--type-default .unity-toggle__input,
+.inputs-switch-toggle-large-default-switch-false--type-default .unity-toggle__input {
+    border-radius: 14px;
+}
+
+/* switches that report :checked got the checkbox look (black square knob with a tick, black ring) from
+   the checkbox rule above; same selectors with the switch class win back the knob */
+.inputs-switch-toggle-large-default-switch-true--type-default > .unity-toggle__input:checked > .unity-toggle__checkmark,
+.inputs-switch-toggle-large-default-switch-true--type-default > .unity-toggle__input:checked:hover > .unity-toggle__checkmark,
+.inputs-switch-toggle-default-switch-true > .unity-toggle__input:checked > .unity-toggle__checkmark,
+.inputs-switch-toggle-default-switch-true > .unity-toggle__input:checked:hover > .unity-toggle__checkmark {
+    background-image: none;
+    background-color: #FFFFFF;
+    border-width: 0;
+    border-radius: 12px;
+}
+
+.inputs-switch-toggle-large-default-switch-true--type-default > .unity-toggle__input:checked,
+.inputs-switch-toggle-default-switch-true > .unity-toggle__input:checked {
+    border-color: rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* the stock knob colour comes from a deeper sheet through --core-controls-icon-default and, when checked,
+   --communication-feedback-information (both used elsewhere too, so not changed globally); redefined on the switch itself, the knob inherits it */
+.inputs-switch-toggle-large-default-switch-true--type-default,
+.inputs-switch-toggle-large-default-switch-false--type-default,
+.inputs-switch-toggle-default-switch-true,
+.inputs-switch-toggle-default-switch-false,
+.inputs-switch-toggle-default-switch-table {
+    --core-controls-icon-default: #FFFFFF;
+    --communication-feedback-information: #FFFFFF;
+}
+
+/* the small "switch-false" variant (preferences sounds etc.) paints its checked ring and knob with
+   --communication-feedback-positive (green) and its rings with --colours-base-neutral-white (black on light),
+   all from a deeper sheet: vars redefined on the switch, and again on the knob so it stays white */
+.inputs-switch-toggle-default-switch-false {
+    --colours-base-neutral-white: rgba(0, 0, 0, 0);
+}
+
+.inputs-switch-toggle-default-switch-false:checked {
+    --communication-feedback-positive: var(--apple-switch-on);
+    --colours-alpha-light-8: var(--apple-switch-on);
+    --colours-alpha-light-16: var(--apple-switch-on);
+}
+
+.inputs-switch-toggle-default-switch-false .unity-toggle__checkmark {
+    --communication-feedback-positive: #FFFFFF;
+    --colours-base-neutral-white: var(--colours-alpha-light-12);
+}
+
+/* radio buttons: mac style thin ring; checked is a graphite disc with a white dot in the middle
+   (the stock dot sat off centre because of the padding-top in unity's default sheet) */
+.unity-radio-button__checkmark-background {
+    border-width: 1px;
+    border-color: var(--apple-radio-border);
+    background-color: var(--apple-radio-fill);
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+/* in vertical/horizontal radio groups the ring comes from a deeper sheet (2px, --colours-base-neutral-white,
+   black on light): its vars are redefined on the input, grey ring, graphite disc when checked */
+.unity-radio-button__input {
+    --colours-base-neutral-white: var(--apple-radio-border);
+}
+
+/* the group marks the picked one with a class, not :checked */
+.unity-radio-button:checked .unity-radio-button__input,
+.unity-radio-button-group__child-active .unity-radio-button__input {
+    --colours-base-neutral-white: var(--apple-prominent);
+    --colours-alpha-transparent-0: var(--apple-prominent);
+}
+
+.unity-radio-button:checked .unity-radio-button__checkmark,
+.unity-radio-button-group__child-active .unity-radio-button__checkmark {
+    --colours-base-neutral-white: #FFFFFF;
+}
+
+/* selected tactical style card: teal outline from a deeper sheet, its var redefined on the group */
+.tactics-radio-buttons {
+    --colours-base-teal-strong: var(--apple-prominent);
+}
+
+/* checked row checkbox was a black square with a dark tick: graphite box, white tick */
+.streamed-table__checkbox:checked:enabled .unity-toggle__checkmark,
+.streamed-table__checkbox:checked:hover:enabled .unity-toggle__checkmark {
+    background-color: var(--apple-prominent);
+    -unity-background-image-tint-color: var(--apple-on-prominent);
+    border-radius: 3px;
+}
+
+.streamed-table__checkbox:checked:enabled {
+    border-color: var(--apple-prominent);
+}

@@ -1,0 +1,82 @@
+/* text fields and search boxes */
+
+.bindableeditbox,
+.inputs-text-field-default-default-validation-default .bindableeditbox {
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: var(--global-border-color);
+    background-color: var(--colours-ui-soft);
+    color: var(--global-text-primary);
+}
+
+.bindableeditbox:hover,
+.inputs-text-field-default-default-validation-default .bindableeditbox:hover {
+    color: var(--global-text-primary);
+    border-color: var(--theme-core-secondary-border-default);
+}
+
+.bindableeditbox:focus,
+.inputs-text-field-default-default-validation-default .bindableeditbox:focus {
+    border-color: var(--accessibility-focus);
+    border-width: 2px;
+}
+
+.unity-text-field__input {
+    background-color: var(--colours-ui-soft);
+    border-color: var(--global-border-color);
+    border-radius: 6px;
+    color: var(--global-text-primary);
+}
+
+/* step indicators (dots/bars under wizards) */
+.stepper-step {
+    background-color: var(--colours-alpha-light-20);
+    border-radius: 4px;
+}
+
+/* (a black step was heavy next to the faint ones: a mid grey level, like a mac level indicator) */
+.stepper-step--selected {
+    background-color: var(--colours-base-grey-base);
+    border-radius: 4px;
+}
+
+/* steppers that carry a meaning keep it (the rule above beat their colour classes) */
+.stepper-step--selected.injury-severity-stepper-major-colour {
+    background-color: var(--apple-fill-red);
+}
+
+.stepper-step--selected.injury-severity-stepper-moderate-colour {
+    background-color: var(--apple-fill-orange);
+}
+
+.stepper-step--selected.injury-severity-stepper-minor-colour {
+    background-color: var(--apple-fill-yellow);
+}
+
+/* text selection follows the graphite accent, like macos with graphite (was unity blue) */
+.unity-base-text-field__input {
+    --unity-selection-color: var(--apple-text-selection);
+}
+
+/* number stepper (asking price, budgets): the - and + buttons looked different (one filled, one bare)
+   and the field had a 4px corner. one soft fill for both buttons, disabled just dims, 8px everywhere */
+.si-combobox__button {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--colours-alpha-light-8);
+    -unity-background-scale-mode: stretch-to-fill;
+    border-width: 0;
+    border-radius: 8px;
+}
+
+.si-combobox__button:hover:enabled {
+    -unity-background-image-tint-color: var(--colours-alpha-light-12);
+}
+
+.si-combobox__button:disabled {
+    opacity: 0.4;
+}
+
+.si-combobox__selection-field {
+    border-width: 1px;
+    border-radius: 8px;
+}

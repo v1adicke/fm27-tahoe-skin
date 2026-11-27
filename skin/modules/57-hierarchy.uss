@@ -1,0 +1,225 @@
+/* hierarchy pass: window / card / inset / value levels on the dense screens (profile, finances...) */
+
+/* ---- player profile: attribute columns as inset groups, values first */
+#Outfielder > VisualElement,
+#Goalkeeper > VisualElement {
+    background-color: var(--apple-inset);
+    border-radius: 10px;
+    padding-bottom: 6px;
+}
+
+/* attribute numbers: semibold and a size up from the names, right aligned in their column */
+.attributes-row-number #badge-text {
+    font-size: 15px;
+    -unity-font-definition: var(--apple-font-text-bold);
+    -unity-font-style-and-weight: normal;
+    -unity-text-align: middle-right;
+}
+
+.attributes-row-number .data_display-string-thematic-accent {
+    align-items: flex-end;
+}
+
+.attributes-row-number .cell-primary-text {
+    font-size: 13px;
+}
+
+/* key rows get a graphite edge besides the firmer fill, so key and preferable differ in shape too.
+   every row reserves the 3 px so the names stay in one line */
+.attributes-row-number,
+.attributes-row-number-preference,
+.attributes-row-number-preference-oop {
+    border-left-width: 3px;
+    border-left-color: rgba(0, 0, 0, 0);
+}
+
+.attributes-row-number-key,
+.attributes-row-number-key-oop,
+.attributes-row-number-key-no-border {
+    border-left-width: 3px;
+    border-left-color: var(--apple-attr-key-edge);
+}
+
+/* profile header stays at the stock 188 px: the tile grid below has fixed row heights, so a shorter header
+   only moved the empty band to the bottom of the window (tried at 156 px) */
+
+/* profile status tiles: the detail line ("needs match practice") was cut at one line in a 124 px tile with
+   room for two */
+#tile-square-2x2 .tifo-p.content-ellipsis {
+    white-space: normal;
+}
+
+/* "no data available yet" in the form tile was set like a value (15 px semibold): an honest empty state,
+   secondary text */
+#NoMatches .tifo-h {
+    font-size: 13px;
+    -unity-font-definition: var(--apple-font-text-regular);
+    color: var(--global-text-secondary);
+}
+
+/* season stats before the first match: one line at the top of a wide empty tile, now a centred empty
+   state */
+#tile-square-8x2-season #tile-templates-2x2-template-2 > BindableSwitchElement {
+    justify-content: center;
+    align-items: center;
+}
+
+#tile-square-8x2-season .tifo-hp {
+    color: var(--global-text-secondary);
+    -unity-text-align: middle-center;
+    flex-grow: 1;
+}
+
+/* ---- finances: readable axes and table heads, values before labels */
+#frames-transfer-budget-graphs .silinechart {
+    --axis-font-size: 11;
+    --axis-label-colour: var(--global-text-secondary);
+}
+
+#frames-transfer-budget-graphs .data-display-data_display-table-heading-default-default .sitext {
+    font-size: 11px;
+    color: var(--global-text-secondary);
+}
+
+/* income / expenditure / projection lines: one weight, the fill a hint under it */
+#frames-transfer-budget-graphs .silinechart.fm-finance-graph-projections,
+#frames-transfer-budget-graphs .silinechart.fm-finance-graph-overal {
+    --line-width: 2;
+    --line-colour: var(--global-text-primary);
+    --fill-colour: var(--colours-alpha-light-8);
+}
+
+/* section values (overall balance, projection, income, expenditure) read first */
+#OveralValue {
+    font-size: 24px;
+}
+
+/* overall balance at the start of a career is one value (four equal labels, no line): less height; the
+   projection gets it, its eight labels were crammed into 76 px */
+#OveralChart {
+    min-height: 104px;
+    height: 104px;
+    flex-grow: 0;
+}
+
+#ProjectionChart {
+    min-height: 150px;
+}
+
+/* ---- squad table */
+/* position slots above the table (gk, dr, dcr...): near black keys with grey 2 px rims. now quiet slots:
+   a faint fill when empty, a soft teal tag when a first team player is picked */
+.tactic-position-overview-widget-item {
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 6px;
+}
+
+.tactic-position-overview-widget-item__unfilled {
+    background-color: var(--colours-alpha-light-8);
+}
+
+.tactic-position-overview-widget-item:hover {
+    border-color: var(--colours-alpha-light-24);
+}
+
+.tactic-position-overview-widget-item__first-team > .tactic-position-overview-widget-item__filled {
+    background-color: var(--apple-tag-teal-bg);
+}
+
+/* effectiveness: ten even segments, the filled ones a firm grey, the level marker the label colour */
+.te-gauge-24 .gauge-step {
+    background-color: var(--colours-alpha-light-12);
+}
+
+.te-gauge-24 .gauge-step--projected {
+    width: 4px;
+    min-width: 4px;
+    max-width: 4px;
+    height: 10px;
+    border-radius: 2px;
+    margin-right: 2px;
+    align-self: center;
+    background-color: var(--colours-base-grey-base);
+}
+
+.te-gauge-24 .gauge-step--selected {
+    width: 4px;
+    min-width: 4px;
+    max-width: 4px;
+    height: 12px;
+    border-radius: 2px;
+    margin-right: 2px;
+    align-self: center;
+    background-color: var(--global-text-primary);
+}
+
+/* ---- identity surfaces (companion, IdentitySurfaces): the big club / competition / nation backgrounds are a
+   flat surface computed from the entity colours. the veils that used to calm the raw gradient go, but only
+   on layers the companion marked; with the feature off the old look stays as it was */
+#PlayerReportHeaderGradient.apple-identity > #PlayerReportHeaderSetter {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.apple-identity-host > #ClubBackgroundOverlay.overlay-black-60,
+.apple-identity-host > #CompBackgroundOverlay.overlay-black-60,
+.apple-identity-host > #NationBackgroundOverlay.overlay-black-60 {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* a hairline where the surface meets the page (the person header already has one on its container) */
+.ios-site-header .apple-identity--header,
+.apple-identity--media {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--global-border-color);
+}
+
+/* fixture cards in a competition header, and the match / transfer cards on the news home, transfer hub and
+   competitions hub headers (club colour wash): a 4 % white plate vanished on the light surface */
+.apple-identity .greyed-out-background,
+#SiteHeaderDynamicItem .greyed-out-background {
+    background-color: var(--apple-identity-card);
+    border-width: 1px;
+    border-color: var(--apple-identity-card-border);
+}
+
+/* ---- actions on a person header (player, staff): the context menu button wears the primary class and came
+   out as a solid graphite slab with white text on the soft header. here it is a quiet secondary control: a
+   translucent plate with a hairline, label colour text and icons; its gradient layer goes */
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default {
+    background-color: var(--apple-header-control);
+    border-width: 1px;
+    border-color: var(--apple-header-control-border);
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default:hover {
+    background-color: var(--apple-header-control-hover);
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default:active {
+    background-color: var(--apple-header-control-pressed);
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default > .sigradient {
+    --start-colour: rgba(0, 0, 0, 0);
+    --end-colour: rgba(0, 0, 0, 0);
+    opacity: 0;
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default .sitext {
+    color: var(--global-text-primary);
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default .ui-concepts-person_small,
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default .ui-concepts-chevron-down_small {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default:disabled .sitext {
+    color: var(--apple-text-tertiary);
+}
+
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default:disabled .ui-concepts-person_small,
+.entity-background-header .plugin-context-menu-bindings.buttons-button-primary-default:disabled .ui-concepts-chevron-down_small {
+    -unity-background-image-tint-color: var(--apple-text-tertiary);
+}

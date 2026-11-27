@@ -1,0 +1,32 @@
+/* preferences and manager creation */
+
+.manager-creation-accessory-selection-container {
+    border-color: var(--global-border-color);
+    background-color: var(--colours-ui-soft);
+}
+
+.manager-creation-eye-patch-selection-container {
+    border-color: var(--global-border-color);
+}
+
+.manager-creation-bottom-bar-phone {
+    background-color: var(--apple-glass-surface);
+}
+
+.manager-creation-popups-background {
+    background-color: var(--midnight-alpha-65);
+}
+
+.manager-creation-screen-slider .sislider--dragger {
+    background-color: #FFFFFF;
+    border-color: var(--colours-alpha-dark-20);
+}
+
+.manager-creation-screen-slider .sislider--tracker {
+    background-color: var(--colours-alpha-light-12);
+    border-color: var(--colours-alpha-transparent-0);
+}
+
+.manager-preset-button-active-toggle .unity-toggle__input:checked > .unity-toggle__checkmark {
+    border-color: var(--brand-theme-accent);
+}

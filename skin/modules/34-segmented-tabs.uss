@@ -1,0 +1,197 @@
+/* tabs and segmented controls */
+
+/* selected tab: no underline (the capsule is drawn on the label further down) */
+.tabgroup__tab--active,
+.buttongroup__button--active {
+    border-bottom-width: 0;
+    color: var(--global-text-primary);
+}
+
+.tabgroup > .tabgroup__tabs .tabgroup__tab {
+    color: var(--global-text-secondary);
+}
+
+.tabgroup > .tabgroup__tabs .tabgroup__tab:hover {
+    color: var(--global-text-primary);
+}
+
+/* segmented rows: pill track, selected segment lifted */
+.segmented-button-group,
+.segmented-button-group-colorless {
+    background-color: var(--colours-alpha-light-8);
+    border-radius: 8px;
+    padding: 2px;
+}
+
+.buttons-segmented-button-row-active,
+.buttons-segmented-button-row-active-regular-placement-leading,
+.buttons-segmented-button-row-active-regular-placement-middle,
+.buttons-segmented-button-row-active-regular-placement-trailing {
+    background-color: var(--apple-surface-elevated);
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+}
+
+.buttons-segmented-button-row-inactive {
+    background-color: var(--colours-alpha-transparent-0);
+    border-radius: 6px;
+}
+
+/* ---- mac segmented control: one grey track, borderless segments, the selected one is a pill */
+.buttongroup.SegmentedButtonRow {
+    background-color: var(--colours-alpha-light-8);
+    border-radius: 9px;
+    padding: 2px;
+}
+
+.buttongroup.SegmentedButtonRow .buttongroup__button {
+    border-width: 0;
+    border-radius: 7px;
+    margin: 0;
+}
+
+.buttongroup.SegmentedButtonRow .buttongroup__button--active {
+    background-color: var(--buttons-toggle-active-primary-surface);
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+}
+
+/* the selected label kept the inactive tab grey (the button also carries the --active-false tab class) */
+.buttongroup.SegmentedButtonRow .buttongroup__button--active .sitext {
+    color: var(--global-text-primary);
+}
+
+/* ---- standalone segmented buttons (preferences...): they sit side by side, so the segments themselves
+   form the grey track; the selected one is the grey pill */
+.buttons-segmented-button-row-inactive-default-placement-leading,
+.buttons-segmented-button-row-inactive-default-placement-middle,
+.buttons-segmented-button-row-inactive-default-placement-trailing,
+.buttons-segmented-button-row-inactive-regular-placement-leading,
+.buttons-segmented-button-row-inactive-regular-placement-middle,
+.buttons-segmented-button-row-inactive-regular-placement-trailing,
+.buttons-segmented-button-row-inactive-small-placement-leading,
+.buttons-segmented-button-row-inactive-small-placement-middle,
+.buttons-segmented-button-row-inactive-small-placement-trailing {
+    background-color: var(--colours-alpha-light-8);
+    border-width: 0;
+    border-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.buttons-segmented-button-row-active-default-placement-leading,
+.buttons-segmented-button-row-active-default-placement-middle,
+.buttons-segmented-button-row-active-default-placement-trailing,
+.buttons-segmented-button-row-active-regular-placement-leading,
+.buttons-segmented-button-row-active-regular-placement-middle,
+.buttons-segmented-button-row-active-regular-placement-trailing,
+.buttons-segmented-button-row-active-small-placement-leading,
+.buttons-segmented-button-row-active-small-placement-middle,
+.buttons-segmented-button-row-active-small-placement-trailing,
+.buttons-segmented-button-row-active-past-selected-placement-leading,
+.buttons-segmented-button-row-active-past-selected-placement-middle,
+.buttons-segmented-button-row-active-past-selected-placement-trailing {
+    background-color: var(--buttons-toggle-active-primary-surface);
+    /* a ring in the track colour: on a white card the white segment otherwise has no track around it */
+    border-width: 2px;
+    border-color: var(--colours-alpha-light-8);
+    border-radius: 8px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.buttons-segmented-button-row-inactive-default-placement-leading,
+.buttons-segmented-button-row-inactive-regular-placement-leading,
+.buttons-segmented-button-row-inactive-small-placement-leading {
+    border-radius: 8px 0 0 8px;
+}
+
+.buttons-segmented-button-row-inactive-default-placement-trailing,
+.buttons-segmented-button-row-inactive-regular-placement-trailing,
+.buttons-segmented-button-row-inactive-small-placement-trailing {
+    border-radius: 0 8px 8px 0;
+}
+
+/* page tab rows (staff overview, board vision ...): underlined text tabs read like a web page. same look as
+   the secondary navigation: plain labels, the selected one sits in a grey capsule. the button itself is
+   styled by a deeper stock sheet (literal transparent fill), so the underline goes through its var and
+   the capsule is drawn on the label */
+.navigation-tab-default-default--active-true {
+    --colours-base-neutral-white: rgba(0, 0, 0, 0);
+}
+
+.navigation-tab-default-default--active-false > #navigation-tab-title-text {
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.navigation-tab-default-default--active-false:hover > #navigation-tab-title-text {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+.navigation-tab-default-default--active-true > #navigation-tab-title-text {
+    background-color: var(--apple-selected-pill);
+}
+
+/* a segmented control is as wide as its segments; left aligned rows stretched the track to the column */
+.buttongroup.SegmentedButtonRow.justify-content-start {
+    align-self: flex-start;
+}
+
+/* small segmented rows (preferences: information display, text scaling): the picked segment was plain
+   white on a white card and read like a gap. lifted pill with the hairline, like the regular rows */
+.buttons-segmented-button-row-active-small-placement-leading,
+.buttons-segmented-button-row-active-small-placement-middle,
+.buttons-segmented-button-row-active-small-placement-trailing {
+    background-color: var(--apple-surface-elevated);
+    border-width: 1px;
+    border-color: var(--colours-alpha-light-16);
+    border-radius: 7px;
+}
+
+/* tabbed grid pages (preferences, staff ...) mark the active tab with buttongroup__button--active only */
+.buttongroup.Default .buttongroup__button--active {
+    --colours-base-neutral-white: rgba(0, 0, 0, 0);
+}
+
+.buttongroup.Default .buttongroup__button > #navigation-tab-title-text {
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.buttongroup.Default .buttongroup__button--active > #navigation-tab-title-text {
+    background-color: var(--apple-selected-pill);
+}
+
+/* pitch panel tabs (Combined / In Possession / Out of Possession / Both): separate outlined buttons with
+   the selected one a slightly lighter box. one grey track, borderless segments, the selected one a pill */
+.tactics-collapsable-pitch-header-button-group {
+    background-color: var(--colours-alpha-light-8);
+    border-radius: 9px;
+    padding: 2px;
+    height: 32px;
+    align-items: center;
+}
+
+.tactics-collapsable-pitch-header-button-group .buttongroup__button {
+    border-width: 0;
+    border-radius: 7px;
+    height: 28px;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.tactics-collapsable-pitch-header-button-group .buttongroup__button--active {
+    background-color: var(--buttons-toggle-active-primary-surface);
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+}
+
+.tactics-collapsable-pitch-header-button-group .buttongroup__button .sitext {
+    color: var(--global-text-secondary);
+}
+
+.tactics-collapsable-pitch-header-button-group .buttongroup__button--active .sitext {
+    color: var(--global-text-primary);
+}

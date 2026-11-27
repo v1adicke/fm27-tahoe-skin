@@ -1,0 +1,9 @@
+dist/
+release/
+fonts/
+skin/tokens/generated/
+__pycache__/
+companion/**/bin/
+companion/**/obj/
+.venv/
+tools/local.env

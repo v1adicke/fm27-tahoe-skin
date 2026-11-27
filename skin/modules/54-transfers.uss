@@ -1,0 +1,94 @@
+/* transfers, contracts, club vision */
+
+.transfer-news-property-1-closed {
+    background-color: var(--colours-base-red-base-20);
+}
+
+.transfer-news-property-1-open {
+    background-color: var(--colours-base-green-base-20);
+}
+
+.transfer-news-property-1-restriet {
+    background-color: var(--colours-base-yellow-base-16);
+}
+
+/* the window banner on top of the transfer window report runs edge to edge: its 6 px corners poked out of
+   the card's 12 px ones. the card's radius on top (less the hairline), square below */
+.frame-states-transfer-window_report-large-template-filled .transfer-news-property-1-closed,
+.frame-states-transfer-window_report-large-template-filled .transfer-news-property-1-open,
+.frame-states-transfer-window_report-large-template-filled .transfer-news-property-1-restriet {
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-width: 0;
+}
+
+.transfer-budget-banner-over-budget {
+    background-color: var(--colours-base-orange-base-35);
+}
+
+.transfer-loan-offer-footer-frame-cost-invalid {
+    background-color: var(--colours-base-red-base-16);
+}
+
+.transfer-offer-tabgroup {
+    background-color: var(--colours-alpha-light-4);
+}
+
+.transfer-activity-offer-status-confirmation {
+    color: var(--colours-base-orange-soft);
+    -unity-background-image-tint-color: var(--colours-base-orange-soft);
+}
+
+.transfer-activity-offer-status-rejected {
+    color: var(--colours-base-red-soft);
+    -unity-background-image-tint-color: var(--colours-base-red-soft);
+}
+
+.transfer-activity-offer-status-contract {
+    color: var(--colours-base-teal-soft);
+    -unity-background-image-tint-color: var(--colours-base-teal-soft);
+}
+
+.transfer-activity-offer-status-join-or-leave {
+    color: var(--colours-base-lime-soft);
+    -unity-background-image-tint-color: var(--colours-base-lime-soft);
+}
+
+.club-vision-background-colour-default {
+    background-color: var(--colours-alpha-light-8);
+}
+
+.club-vision-background-colour-negative {
+    background-color: var(--colours-base-red-base-16);
+}
+
+.club-vision-background-colour-slightly-negative {
+    background-color: var(--colours-base-orange-base-16);
+}
+
+.club-vision-background-colour-neutral {
+    background-color: var(--colours-base-yellow-base-16);
+}
+
+.club-vision-background-colour-slightly-positive {
+    background-color: var(--colours-base-lime-base-16);
+}
+
+.club-vision-background-colour-positive {
+    background-color: var(--colours-base-green-base-16);
+}
+
+.club-vision-background-colour-progress {
+    background-color: var(--colours-base-blue-base-16);
+}
+
+.club-vision-objective-progress-container {
+    border-color: var(--global-border-color);
+}
+
+/* contract tab: the payroll share was purple text next to a graphite bar */
+.body-md-strong.colours-base-purple-soft {
+    color: var(--global-text-primary);
+}

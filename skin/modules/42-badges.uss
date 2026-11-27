@@ -1,0 +1,322 @@
+/* badges, chips, filter tags */
+
+.badge-string-thematic-default,
+.badge-string-thematic-default-size-small-status-positive,
+.badge-string-thematic-default-size-small-status-negative,
+.badge-string-thematic-default-size-small-status-neutral,
+.badge-string-thematic-default-size-small-status-strong-neutral,
+.badge-string-thematic-default-size-medium-status-strong-neutral,
+.badge-string-thematic-default-size-large-status-strong-neutral {
+    border-radius: 9px;
+}
+
+/* tinted capsules: colour at 16 %, text in the same hue */
+.badge-string-thematic-default-size-small-status-positive {
+    background-color: var(--colours-base-green-base-16);
+}
+
+.badge-string-thematic-default-size-small-status-positive-text {
+    color: var(--colours-base-green-strong);
+}
+
+.badge-string-thematic-default-size-small-status-negative {
+    background-color: var(--colours-base-red-base-16);
+}
+
+.badge-string-thematic-default-size-small-status-negative-text {
+    color: var(--colours-base-red-strong);
+}
+
+.badge-string-thematic-default-size-small-status-neutral {
+    background-color: var(--colours-alpha-light-12);
+}
+
+.badge-string-thematic-default-size-small-status-neutral-text {
+    color: var(--global-text-primary);
+}
+
+.badge-string-thematic-default-size-small-status-strong-neutral,
+.badge-string-thematic-default-size-medium-status-strong-neutral,
+.badge-string-thematic-default-size-large-status-strong-neutral {
+    background-color: var(--colours-alpha-light-16);
+}
+
+.badge-string-thematic-default-orange-strong {
+    background-color: var(--colours-base-orange-base-16);
+}
+
+.badge-string-thematic-default-orange-strong-text {
+    color: var(--colours-base-orange-strong);
+}
+
+.badge-string-thematic-default-blue-soft {
+    background-color: var(--colours-base-blue-base-16);
+}
+
+.badge-string-thematic-default-blue-soft-text {
+    color: var(--colours-base-blue-strong);
+}
+
+.badge-string-thematic-default-cyan-soft {
+    background-color: var(--colours-base-cyan-base-16);
+}
+
+.badge-string-thematic-default-cyan-soft-text {
+    color: var(--colours-base-cyan-strong);
+}
+
+/* filter chips: selected = primary fill */
+.filter-tags-property {
+    border-radius: 12px;
+    background-color: var(--colours-alpha-light-8);
+}
+
+.filter-tags-property:active,
+.filter-tags-property-selected,
+.tab-button-segmented-selected {
+    background-color: var(--brand-theme-primary);
+}
+
+.filter-tags-property-selected .sitext,
+.filter-tags-property-selected .body-sm,
+.filter-tags-property-selected .label-sm {
+    color: var(--global-text-primary-alt);
+}
+
+/* attribute badge keeps its game colours, just a softer shape */
+.data_display-string-thematic-accent.min-width-28px {
+    border-radius: 6px;
+}
+
+/* player status flags (Hol, Wnt, Inj...) in the squad table: tinted rounded tags instead of solid blocks with black text */
+.player-status {
+    border-radius: 6px;
+}
+
+/* the inner outline layer had a 12px radius, so the 5px fill stuck out at the corners; a tinted tag
+   doesn't need an outline at all */
+.player-status #ThemeBorderInside {
+    border-width: 0;
+}
+
+.player-status .item-text {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    font-size: 11px;
+    -unity-text-align: middle-center;
+}
+
+.player-status.cannot-play-high, .player-status.cannot-play, .player-status.sub-off, .player-status.sub-on-off,
+.player-status.two-yellows, .player-status.red-card, .player-status.cannot-play-low {
+    background-color: var(--colours-base-red-base-16);
+}
+
+.player-status.cannot-play-high .item-text, .player-status.cannot-play .item-text, .player-status.sub-off .item-text,
+.player-status.sub-on-off .item-text, .player-status.two-yellows .item-text, .player-status.red-card .item-text,
+.player-status.cannot-play-low .item-text {
+    color: var(--colours-base-red-soft);
+}
+
+.player-status.restricted-low, .player-status.shouldnt-play, .player-status.shouldnt-play-low {
+    background-color: var(--colours-base-orange-base-16);
+}
+
+.player-status.restricted-low .item-text, .player-status.shouldnt-play .item-text, .player-status.shouldnt-play-low .item-text {
+    color: var(--colours-base-orange-soft);
+}
+
+.player-status.warning {
+    background-color: var(--colours-base-yellow-base-16);
+}
+
+.player-status.warning .item-text {
+    color: var(--colours-base-yellow-soft);
+}
+
+.player-status.advisory-low {
+    background-color: var(--colours-base-green-base-16);
+}
+
+.player-status.advisory-low .item-text {
+    color: var(--colours-base-green-soft);
+}
+
+.player-status.advisory, .player-status.sub-on, .player-status.man-of-the-match, .player-status.can-play {
+    background-color: var(--colours-base-teal-base-16);
+}
+
+.player-status.advisory .item-text, .player-status.sub-on .item-text, .player-status.man-of-the-match .item-text,
+.player-status.can-play .item-text {
+    color: var(--colours-base-teal-soft);
+}
+
+.player-status.homegrown-club, .player-status.homegrown-nation, .player-status.homegrown-club-or-nation {
+    background-color: var(--colours-base-blue-base-16);
+}
+
+.player-status.homegrown-club .item-text, .player-status.homegrown-nation .item-text,
+.player-status.homegrown-club-or-nation .item-text {
+    color: var(--colours-base-blue-soft);
+}
+
+.player-status.restricted, .player-status.advisory-high {
+    background-color: var(--colours-alpha-light-16);
+}
+
+.player-status.restricted .item-text, .player-status.advisory-high .item-text {
+    color: var(--global-text-primary);
+}
+
+/* badge system (facilities, ratings...): tinted fill only, the coloured outline goes */
+.badges-border-color-base, .badges-border-color-base-soft, .badges-border-color-blue-soft, .badges-border-color-cyan-soft,
+.badges-border-color-green-soft, .badges-border-color-lime-soft, .badges-border-color-orange-soft,
+.badges-border-color-purple-soft, .badges-border-color-red-soft, .badges-border-color-teal-soft,
+.badges-border-color-yellow-soft {
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.data_display-string-thematic-accent {
+    border-radius: 5px;
+}
+
+/* second status next to the tag (the cyan bar): slim rounded marker without the dark outline */
+.player-status-preview {
+    width: 4px;
+    height: 14px;
+    border-width: 0;
+    border-radius: 2px;
+    padding: 0;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    opacity: 0.7;
+}
+
+/* some pills keep the uxml default rating-9 class next to the real one (6.00 showed in the 9+ colour) */
+.data_display-average_rating-default-default-rating-9.data_display-average_rating-default-default-rating-less-than-6 {
+    background-color: var(--data-average-rating-surface-0-6);
+}
+
+.data_display-average_rating-default-default-rating-9.data_display-average_rating-default-default-rating-6 {
+    background-color: var(--data-average-rating-surface-6-7);
+}
+
+.data_display-average_rating-default-default-rating-9.data_display-average_rating-default-default-rating-7 {
+    background-color: var(--data-average-rating-surface-7-8);
+}
+
+.data_display-average_rating-default-default-rating-9.data_display-average_rating-default-default-rating-8 {
+    background-color: var(--data-average-rating-surface-8-9);
+}
+
+/* "no rating" capsule (av rating, last match): faint slot with a tertiary dash. the template's dash label is
+   white inline (no uss beats it), so it goes and the capsule draws its own dash. kept off the shared
+   not-available token, the form pills use that one too */
+.data_display-average_rating-default-default-rating-null {
+    background-color: var(--apple-rating-null);
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--interaction-global-text-disabled);
+    background-size: 8px 2px;
+    background-position-x: center;
+    background-position-y: center;
+    background-repeat: no-repeat;
+}
+
+.data_display-average_rating-default-default-rating-null > .unity-label {
+    display: none;
+}
+
+/* wage chip (contract, profile): fm's purple money colour turned magenta; a neutral chip like the rest */
+#wage {
+    color: var(--global-text-primary);
+}
+
+/* coaching adjective tags: literal neon text on a pale fill in a deeper stock sheet. the text child takes
+   the readable colour, an opaque tinted image covers the fill */
+.coaching-rating-unsuited .sitext {
+    color: var(--status-coaching-adjective-ratings-unsuited-text);
+}
+
+.coaching-rating-unsuited {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-unsuited-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-good .sitext {
+    color: var(--status-coaching-adjective-ratings-good-text);
+}
+
+.coaching-rating-good {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-good-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-very-good .sitext {
+    color: var(--status-coaching-adjective-ratings-very-good-text);
+}
+
+.coaching-rating-very-good {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-very-good-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-outstanding .sitext {
+    color: var(--status-coaching-adjective-ratings-outstanding-text);
+}
+
+.coaching-rating-outstanding {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-outstanding-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-elite .sitext {
+    color: var(--status-coaching-adjective-ratings-elite-text);
+}
+
+.coaching-rating-elite {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-elite-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-average .sitext {
+    color: var(--status-coaching-adjective-ratings-average-text);
+}
+
+.coaching-rating-average {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-average-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-competent .sitext {
+    color: var(--status-coaching-adjective-ratings-competent-text);
+}
+
+.coaching-rating-competent {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-competent-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.coaching-rating-reasonable .sitext {
+    color: var(--status-coaching-adjective-ratings-reasonable-text);
+}
+
+.coaching-rating-reasonable {
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-coaching-reasonable-fill);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* "thematic accent" badges (set piece wizard "In Progress"...) were purple text on a purple tint */
+.data_display-string-thematic-accent.badges-background-color-purple-soft {
+    background-color: var(--colours-alpha-light-12);
+}
+
+.data_display-string-thematic-accent.badges-background-color-purple-soft .sitext {
+    color: var(--global-text-primary);
+}

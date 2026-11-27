@@ -1,0 +1,314 @@
+/* calendar */
+
+.calendar-day-current .calendar-day-text {
+    color: var(--global-text-primary);
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+}
+
+.calendar-day-passed .calendar-day-text {
+    color: var(--apple-text-tertiary);
+}
+
+.calendar-day-future .calendar-day-text {
+    color: var(--global-text-primary);
+}
+
+.calendar-training-session-selection-ring {
+    border-color: var(--brand-theme-accent);
+    border-radius: 8px;
+}
+
+/* apple calendar: plain day numbers, only today is circled */
+.calendar-date-labels-default-future {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.calendar-date-labels-default-active {
+    background-color: var(--apple-prominent);
+}
+
+.calendar-date-labels-default-active .sitext {
+    color: var(--apple-on-prominent);
+}
+
+/* today's column was a 20% grey slab (horizon tint from a deeper sheet): a faint wash instead */
+.calendar-day-highlighted {
+    --colours-brand-tints-horizon-alpha-20: var(--colours-alpha-light-4);
+}
+
+
+/* today's header in the small week calendar: a flat graphite capsule instead of the black gradient */
+.calendar-day-current .calendar-header-gradient {
+    --start-colour: rgba(0, 0, 0, 0);
+    --end-colour: rgba(0, 0, 0, 0);
+    background-color: var(--apple-prominent);
+    border-radius: 6px;
+    margin: 2px 3px 0 3px;
+}
+
+.calendar-day-current .calendar-day-header .calendar-day-text {
+    color: var(--apple-on-prominent);
+}
+
+/* match cards in the calendar: drop the black base layer, the club colour layer stays as a calendar tint */
+.calendar-event #BottomLayer.fixture-background-border {
+    opacity: 0;
+}
+
+.calendar-event .fixture-background-border {
+    border-radius: 6px;
+}
+
+/* training sessions in the small week grid: the gradient painter faded the category tint into grey;
+   a flat soft tint like apple calendar events instead */
+.calendar-event-border.calendar-training-gradient-physical-and-recovery,
+.calendar-event-border.calendar-training-gradient-footballing-development,
+.calendar-event-border.calendar-training-gradient-tactical-understanding,
+.calendar-event-border.calendar-training-gradient-match-preparation,
+.calendar-event-border.calendar-training-gradient-extra-curricular {
+    --start-colour: rgba(0, 0, 0, 0);
+    --end-colour: rgba(0, 0, 0, 0);
+    border-radius: 6px;
+}
+
+.calendar-event-border.calendar-training-gradient-physical-and-recovery {
+    background-color: var(--colours-calendar-training-physical-and-recovery-start);
+}
+
+.calendar-event-border.calendar-training-gradient-footballing-development {
+    background-color: var(--colours-calendar-training-footballing-development-start);
+}
+
+.calendar-event-border.calendar-training-gradient-tactical-understanding {
+    background-color: var(--colours-calendar-training-tactical-understanding-start);
+}
+
+.calendar-event-border.calendar-training-gradient-match-preparation {
+    background-color: var(--colours-calendar-training-match-preparation-start);
+}
+
+.calendar-event-border.calendar-training-gradient-extra-curricular {
+    background-color: var(--colours-calendar-training-extra-curricular-start);
+}
+
+.calendar-event-border {
+    border-radius: 6px;
+}
+
+/* big training calendar: sessions were a gradient fading into grey with a faint edge; apple calendar
+   style instead, flat soft tint and a solid category bar on the left */
+.calendar-training-session-gradient-element.calendar-training-gradient-physical-and-recovery,
+.calendar-training-session-gradient-element.calendar-training-gradient-footballing-development,
+.calendar-training-session-gradient-element.calendar-training-gradient-tactical-understanding,
+.calendar-training-session-gradient-element.calendar-training-gradient-match-preparation,
+.calendar-training-session-gradient-element.calendar-training-gradient-extra-curricular {
+    --start-colour: rgba(0, 0, 0, 0);
+    --end-colour: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 3px;
+    border-radius: 6px;
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-physical-and-recovery {
+    background-color: var(--colours-calendar-training-physical-and-recovery-start);
+    border-left-color: var(--apple-cal-physical-and-recovery-bar);
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-footballing-development {
+    background-color: var(--colours-calendar-training-footballing-development-start);
+    border-left-color: var(--apple-cal-footballing-development-bar);
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-tactical-understanding {
+    background-color: var(--colours-calendar-training-tactical-understanding-start);
+    border-left-color: var(--apple-cal-tactical-understanding-bar);
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-match-preparation {
+    background-color: var(--colours-calendar-training-match-preparation-start);
+    border-left-color: var(--apple-cal-match-preparation-bar);
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-extra-curricular {
+    background-color: var(--colours-calendar-training-extra-curricular-start);
+    border-left-color: var(--apple-cal-extra-curricular-bar);
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-rest,
+.calendar-training-session-gradient-element.calendar-training-gradient-travel {
+    --start-colour: rgba(0, 0, 0, 0);
+    --end-colour: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 3px;
+    border-left-color: var(--apple-text-tertiary);
+    border-radius: 6px;
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-rest {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+.calendar-training-session-gradient-element.calendar-training-gradient-travel {
+    background-color: var(--theme-core-base-surface-soft-hover);
+}
+
+.calendar-event .fixture-background-border {
+    border-radius: 6px;
+}
+
+/* the big month calendar: the today capsule spans the whole day there, apple calendar only rings the
+   number. keep it to a small pill behind the date */
+.calendar-day-current .calendar-day-general .calendar-header-gradient {
+    width: 30px;
+    margin-left: 6px;
+    border-radius: 13px;
+}
+
+.calendar-day-current .calendar-day-general .calendar-day-header .sitext {
+    color: var(--apple-on-prominent);
+}
+
+/* "miscellaneous" training sessions: the stock class has no size (its svg had one), the symbol png
+   ended up 16x0 and the session square looked empty */
+.calendar-event-content-tile .game-concepts-miscellaneous {
+    width: 16px;
+    height: 16px;
+}
+
+/* ---- training schedule: one reading of time. the game greys three different things the same way
+   (unity's 50 % on SIEnabled): a day that is over (the day content), a session that can't be edited any
+   more (today's sessions once the day has started) and a week whose plan is locked (the focus selector).
+   only the first one is the past.
+   - a day that is over: the day number goes tertiary, its sessions stay readable at a quiet 55 %; no
+     stacked opacity on top
+   - a locked session elsewhere (today): almost full strength, it isn't finished just because it's locked
+   - a locked week plan: only the selector reads as disabled, the label and intensity bar stay normal
+   - the week text over break / holiday weeks is secondary, like the other notes in the grid */
+.calendar-training-day-standard-default-type-upcoming SIEnabled.flex-grow-class.unity-disabled {
+    opacity: 1;
+}
+
+.calendar-training-day-standard-default-type-upcoming SIEnabled.flex-grow-class.unity-disabled .calendar-date-labels-default-property .sitext {
+    color: var(--apple-text-tertiary);
+}
+
+.calendar-training-day-standard-default-type-upcoming SIEnabled.flex-grow-class.unity-disabled #Body {
+    opacity: 0.55;
+}
+
+#Training_TrainingSessionBindingExpect SIEnabled.unity-disabled {
+    opacity: 0.85;
+}
+
+.date-grid-prefix__template > ComponentElement > SIEnabled.unity-disabled {
+    opacity: 1;
+}
+
+.date-grid-prefix__template > ComponentElement > SIEnabled.unity-disabled #TrainingScheduleSelectorPopup {
+    opacity: 0.5;
+}
+
+.date-grid-week-text-label {
+    color: var(--global-text-secondary);
+}
+
+/* ---- schedule view bar (general / training / fixtures, then season, arrows, friendlies). the game builds it
+   as one button group: the segmented track (34-segmented-tabs) was drawn behind all of it, 70 px high because
+   the extra controls carry the 66 px micro tile height, and the group sat 12 px from the window edge while the
+   content grid starts at 39 (its 26 px outer margin + 13 px tile gap). here the group has no fill and lines up
+   with the grid, the three view tabs alone form the segmented control, the rest follows after a gap */
+#CalendarTool #TabButtons,
+#CalendarToolTrainingTab #TabButtons,
+#CalendarToolFixturesTab #TabButtons {
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 0;
+    padding: 0;
+    margin-left: 39px;
+    margin-top: 12px;
+}
+
+#TabButtons #ExtraTabTemplate {
+    margin-left: 16px;
+}
+
+#TabButtons #ExtraTabTemplate .calendar_microtileheight {
+    height: auto;
+}
+
+/* the view tabs: the segments themselves are the track; the chosen one (the game's active class) is an inset
+   pill */
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button {
+    background-color: var(--colours-alpha-light-8);
+    border-radius: 0;
+    border-width: 0;
+    height: 30px;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button:hover,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button:hover,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button:hover {
+    background-color: var(--colours-alpha-light-12);
+}
+
+/* the chosen view (the game's active class) keeps its track segment; the pill is drawn by the label, which
+   fills the segment minus 2 px (the gradient layer can't round its corners, it stays empty) */
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button > .sigradient,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button > .sigradient,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button > .sigradient {
+    opacity: 0;
+}
+
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button > .sitext,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button > .sitext,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button > .sitext {
+    height: 26px;
+    margin: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 6px;
+    -unity-text-align: middle-center;
+}
+
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button--active > .sitext,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button--active > .sitext,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button--active > .sitext {
+    /* a deeper sheet keeps a literal transparent fill on this label: a tinted solid image paints over it */
+    background-image: url("images/solid.png");
+    -unity-background-image-tint-color: var(--apple-segment-selected);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button .sitext,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button .sitext,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button .sitext {
+    color: var(--global-text-secondary);
+    font-size: 13px;
+}
+
+#CalendarToolGeneralGridCompositionSet > .buttongroup__button--active .sitext,
+#CalendarToolTrainingGridCompositionSet > .buttongroup__button--active .sitext,
+#CalendarToolFixturesGridCompositionSet > .buttongroup__button--active .sitext {
+    color: var(--global-text-primary);
+    -unity-font-definition: var(--apple-font-text-medium);
+    -unity-font-style-and-weight: normal;
+}

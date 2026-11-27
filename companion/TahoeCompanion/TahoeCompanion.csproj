@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- BepInEx 6 IL2CPP plugin. Needs the BepInEx core dlls and the interop assemblies generated from the game;
+       by default both are taken from the FM Exporter checkout next door (-p:BepCore=… -p:Interop=… to override). -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>TahoeCompanion</AssemblyName>
+    <RootNamespace>TahoeCompanion</RootNamespace>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>embedded</DebugType>
+    <BepCore Condition="'$(BepCore)' == ''">$(MSBuildThisFileDirectory)../../../FM Exporter/vendor/bepinex/BepInEx/core</BepCore>
+    <Interop Condition="'$(Interop)' == ''">$(MSBuildThisFileDirectory)../../../FM Exporter/vendor/interop</Interop>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../TahoeCompanion.Core/**/*.cs" Exclude="../TahoeCompanion.Core/obj/**;../TahoeCompanion.Core/bin/**" LinkBase="Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(BepCore)/BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(BepCore)/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(BepCore)/BepInEx.Unity.Common.dll" Private="false" />
+    <Reference Include="$(BepCore)/0Harmony.dll" Private="false" />
+    <Reference Include="$(BepCore)/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(BepCore)/Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(BepCore)/Il2CppInterop.HarmonySupport.dll" Private="false" />
+    <Reference Include="$(Interop)/Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.UIElementsModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.TextCoreTextEngineModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.ScreenCaptureModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.TextCoreFontEngineModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.HierarchyCoreModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.SharedInternalsModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.PropertiesModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.InputForUIModule.dll" Private="false" />
+    <Reference Include="$(Interop)/SI.Bindable.dll" Private="false" />
+    <Reference Include="$(Interop)/SI.Bindable.Reference.Core.dll" Private="false" />
+    <Reference Include="$(Interop)/SI.UI.dll" Private="false" />
+    <Reference Include="$(Interop)/SI.Core.dll" Private="false" />
+    <Reference Include="$(Interop)/SI.Lattice.dll" Private="false" />
+    <Reference Include="$(Interop)/FM.Lattice.dll" Private="false" />
+    <Reference Include="$(Interop)/FMGame.dll" Private="false" />
+    <Reference Include="$(Interop)/FM.UI.dll" Private="false" />
+    <Reference Include="$(Interop)/Unity.Addressables.dll" Private="false" />
+    <Reference Include="$(Interop)/Unity.ResourceManager.dll" Private="false" />
+  </ItemGroup>
+</Project>

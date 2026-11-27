@@ -1,0 +1,217 @@
+/* player screens and data displays */
+
+.player-database-suggested-player-active {
+    background-color: var(--data-tables-background-selected);
+}
+
+.player-property-1-1 {
+    background-color: var(--colours-ui-soft);
+}
+
+.player_position_dropdown .si-dropdown__selection-field {
+    color: var(--global-text-primary);
+}
+
+.data_display-player-report-header-squad-number-type-standard {
+    background-color: var(--colours-base-red-base);
+}
+
+.data_display-selection-button-property-default-active {
+    background-color: var(--brand-theme-primary);
+}
+
+.data_display-selection-button-property-default-active .navigation-tab-default-default-text,
+.data_display-selection-button-property-default-active .sitext {
+    color: var(--global-text-primary-alt);
+}
+
+.data_display-cell-accent-with-icon-regular-default {
+    background-color: var(--colours-alpha-light-8);
+}
+
+/* graph points */
+.data_display-graphs-tile_elements-y_axis_label {
+    color: var(--global-text-secondary);
+}
+
+.data_display-graphs-data_points-medium-circle-purple,
+.data_display-graphs-data_points-small-circle-purple {
+    background-color: var(--colours-base-blue-base);
+}
+
+.data_display-graphs-data_points-medium-circle-grey,
+.data_display-graphs-data_points-medium-circle-invisible:hover {
+    background-color: var(--colours-base-grey-base);
+}
+
+.data_display-graphs-data_points-large-type-circle-cyan {
+    background-color: var(--colours-base-green-base);
+}
+
+.data_display-graph-progress_timeline-progress_indicator {
+    background-color: var(--brand-theme-primary);
+    border-color: var(--brand-theme-primary);
+}
+
+/* profile header: the name is the window's title, so a mac large title (bold display), the role under
+   it steps back to secondary */
+#report-player-banner-max .fm-universe-20px {
+    -unity-font-definition: var(--apple-font-display-bold);
+    -unity-font-style-and-weight: normal;
+    font-size: 24px;
+    letter-spacing: 0;
+}
+
+#report-player-banner-max .regular-horizontal-container-center-all > .body-md {
+    color: var(--global-text-secondary);
+}
+
+/* the small block titles (Positions, Info) match the attribute group titles */
+#player-pos-title-text,
+#InfoTitleText {
+    -unity-font-definition: var(--apple-font-text-semibold);
+    -unity-font-style-and-weight: normal;
+    font-size: 12px;
+    color: var(--global-text-secondary);
+}
+
+/* familiarity legend dots: a black placeholder sprite was drawn over the coloured dot */
+.ui-concepts-placeholder_small.position-attribute-indicator__smaller-simple {
+    background-image: none;
+}
+
+/* medical staff header uses the white injury glyph, gone on a white card */
+#scaling-icons-condition-level-injured---white-size-medium-24px {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+/* shirt number next to the name: a fixed 24 px box, two digits in our font wrapped onto two lines in the
+   player card popup ("3" over "9"). the box grows with the number and the text never wraps */
+.data_display-player-report-header-squad-number-type-standard {
+    width: auto;
+    min-width: 24px;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-radius: 6px;
+}
+
+.data_display-player-report-header-squad-number-type-standard .sitext {
+    white-space: nowrap;
+    flex-shrink: 0;
+    /* the box inside carries an inline 3 px top padding (uxml, beats uss) that suited the stock font; with sf
+       pro the figures sat low. cancelled here, the number centres in the box */
+    margin-top: -3px;
+    -unity-text-align: middle-center;
+}
+
+/* team meeting player cards: the lower half (name, personality, mood) was a navy strip with dark text on
+   it. one card surface, hairline border; selectable / selected cells grey like list rows */
+.tiles-players-meetings-cell #player.si-radial-menu-background,
+.tiles-players-meetings-cell #player {
+    background-color: var(--layout-surfaces-cards-surface);
+}
+
+.tiles-players-meetings-cell,
+.meeting-cell-selectable .virtualised-list__item .tiles-players-meetings-cell {
+    background-color: var(--layout-surfaces-cards-surface);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.meeting-cell-selectable .virtualised-list__item--selected .tiles-players-meetings-cell,
+.meeting-cell-selectable .selectable--selected .tiles-players-meetings-cell,
+.meeting-tiles-top-panel--background-active {
+    background-color: var(--data-tables-background-selected);
+}
+
+.tiles-players-meetings-cell--active {
+    border-left-color: var(--global-text-primary);
+    border-right-color: var(--global-text-primary);
+    border-top-color: var(--global-text-primary);
+    border-bottom-color: var(--global-text-primary);
+}
+
+/* body language tags (meetings, team talks, profile): beige / navy fills with purple or lime text. a soft
+   tint of the mood, text in the label colour; the face icon already carries the colour */
+.body-language-positive-background-colour,
+.body-language-slightly-positive-background-colour {
+    background-color: var(--theme-color-lime-soft-surface);
+}
+
+.body-language-neutral-background-colour,
+.body-language-none-background-colour,
+.body-language-mixed-background-colour {
+    background-color: var(--colours-alpha-light-8);
+}
+
+.body-language-negative-background-colour,
+.body-language-slightly-negative-background-colour {
+    background-color: var(--theme-color-orange-soft-surface);
+}
+
+.body-language-very-negative-background-colour {
+    background-color: var(--colours-base-red-base-16);
+}
+
+.body-language-positive-text-colour,
+.body-language-slightly-positive-text-colour,
+.body-language-neutral-text-colour,
+.body-language-none-text-colour,
+.body-language-mixed-text-colour,
+.body-language-negative-text-colour,
+.body-language-slightly-negative-text-colour,
+.body-language-very-negative-text-colour {
+    color: var(--global-text-primary);
+}
+
+/* career stats tile (player profile, 4x2): the summary (clubs / apps / goals, label over value) and 36 px club
+   rows left room for one club. the companion gives the list every season (CareerList) and takes the
+   template's inline layout off (InlineSheets.Strip); here the summary goes on one line, label then value, and
+   the list fills the tile with 26 px rows. anchored on the grid element: the content hangs under #CareerStats,
+   not under the tile button (.anchor-careerstats) */
+#CareerStats #Frame.align-items-start,
+#CareerStats #Frame.align-items-center {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+#CareerStats #Frame .tifo-ph {
+    margin-right: 5px;
+    overflow: visible;
+    text-overflow: clip;
+}
+
+#CareerStats #Frame.row-direction-normal.align-items-start {
+    margin-bottom: 6px;
+}
+
+#CareerStats #Frame.justify-content-end > #Frame,
+#CareerStats #Frame.justify-content-end > #VisibleGoals {
+    margin-left: 14px;
+}
+
+#CareerStats TemplateContainer#layout-divider-solid-horizontal {
+    margin-bottom: 2px;
+}
+
+#CareerStats StreamedObjectList {
+    flex-grow: 1;
+}
+
+#CareerStats .virtualised-list__item .data_display-table-cell-default-default-type-0---basic-text-space-regular-accent-false-orientation-default-selected-false {
+    height: 26px;
+}
+
+#CareerStats .virtualised-list__item #ClubImage,
+#CareerStats .virtualised-list__item #ClubButton {
+    width: 18px;
+    height: 18px;
+}
+
+#CareerStats .virtualised-list__item #SeasonYear,
+#CareerStats .virtualised-list__item #Club,
+#CareerStats .virtualised-list__item #Apps,
+#CareerStats .virtualised-list__item #Goals {
+    align-self: center;
+}

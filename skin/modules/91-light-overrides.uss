@@ -1,0 +1,257 @@
+/* light theme: text that the stock sheets hard-code as white, and a few black/navy fills */
+
+.breadcrumbs-section-name,
+.breadcrumbs-section-seperation,
+.buttongroup__button-settings--active .navigation-tab-default-default-text,
+.buttongroup__button-settings--active .navigation-tab-small-default-text,
+.cascading-menu__folder,
+.close-button,
+.coaching-rating-average,
+.coaching-rating-average-text-colour,
+.coaching-rating-competent-text-colour,
+.dialog-body,
+.dialog-card-title,
+.expenditure-type-other-piechart-series,
+.fmpedia-text-cell,
+.income-type-other,
+.inputs-combobox-controls-default-type-integer-active-false-validation-default .si-combobox__button,
+.match-event-goal-text-colour,
+.match-event-penalty-text-colour,
+.match-event-shootoutpenalty-text-colour,
+.menu-tile-description-white,
+.nav-on-dark .nd-flat-black,
+.nav-on-light .nd-flat-black,
+.nd-flat-black,
+.neutral-text-colour,
+.notification-description,
+.notification-title,
+.player_position_dropdown .si-dropdown__selection-field,
+.position-picker,
+.progress-timeline-base,
+.promise-hint,
+.si-combobox__button,
+.si-combobox__input-field #unity-text-input,
+.si-combobox__preview-element,
+.si-dropdown-iphone .virtualised-list__item,
+.si-dropdown-selection-label,
+.sicharttextsmall,
+.sidropdown-iphone-card-header,
+.silabel,
+.simenubaritem,
+.sipreferencestab,
+.siscreentitle,
+.siselectedoptiontext,
+.sitexttitle,
+.sitile,
+.speakto-button-interaction-button-exit-property-1-default,
+.tab-button-group .buttongroup__button,
+.tab-button-group .tabgroup__tab,
+.tab-button-group .unity-radio-button-group__child-active .navigation-tab-default-default--active-false .heading-md,
+.tabgroup__tab-settings--active .navigation-tab-default-default-text,
+.tabgroup__tab-settings--active .navigation-tab-small-default-text,
+.tactical-tweak-player-row__name,
+.tactical-tweak-row__pill-label,
+.tactical-tweak-row__title,
+.tactical-tweaks-badge,
+.testin,
+.text-regular,
+.unity-button.grid-element__controls-button:hover,
+.unity-button.grid-element__info-button:hover {
+    color: var(--global-text-primary);
+}
+
+.card-states-welcome-pack,
+.color-field__input-alpha-container,
+.color-field__input-rgb,
+.colour-picker-element__gradient-field,
+.colour-picker-element__spectrum-slider,
+.divider-horizontal,
+.divider-vertical,
+.gradient-field,
+.manager-creation-accessory-selection-container,
+.manager-creation-eye-patch-selection-container,
+.meeting-tiles--background-inactive,
+.siscrollview--repeat-button,
+.tactics-visualiser-player-bottom-border {
+    background-color: var(--colours-ui-soft);
+}
+
+/* ability stars: the stock pictures have white outlines for a dark background, so the empty half of a half
+   star vanished on white. flat stars from tools/make_stars.py: gold ability, pale gold potential, grey empty */
+.ability-max-potential-level-fullfilled-youth-false,
+.ability-max-potential-level-fullfilled-youth-true {
+    background-image: url("images/stars/light-max-potential-level-fullfilled.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-none-youth-false,
+.ability-half-potential-level-none-youth-true {
+    background-image: url("images/stars/light-half-potential-level-none.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-half-youth-false,
+.ability-half-potential-level-half-youth-true {
+    background-image: url("images/stars/light-half-potential-level-half.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-full-youth-false,
+.ability-minimum-potential-level-full-youth-true {
+    background-image: url("images/stars/light-minimum-potential-level-full.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-half-youth-false,
+.ability-minimum-potential-level-half-youth-true {
+    background-image: url("images/stars/light-minimum-potential-level-half.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-none-youth-false,
+.ability-minimum-potential-level-none-youth-true {
+    background-image: url("images/stars/light-minimum-potential-level-none.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* start screen tiles drawn on dark artwork (shuffle draft, national team): text stays white */
+.startnewcareer_custom_bg_tile .sitext,
+.startnewcareer_custom_bg_tile .tile-title-color,
+.startnewcareer_custom_bg_tile #tile-wide-4x2-wc-start .tile-title-color {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.startnewcareer_custom_bg_tile .global-text-secondary {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* the start screen makes every tile heading white (--layout-tiles-heading-permanent); the recent career
+   tile sits on the pale club colour, so its heading goes back to the label colour */
+#LoadMostRecentSave {
+    --layout-tiles-heading: var(--global-text-primary);
+}
+
+/* match cards in the big training calendar: no black base layer on light (its opacity is set inline by
+   code, so it's taken out of the layout); dark keeps it under the club colour */
+.calendar-training-fixture-element #BottomLayer.fixture-background-border {
+    display: none;
+}
+
+/* the quick start / advanced setup tiles have pale artwork, so they keep the normal label colours */
+#QuickStartTilePanel .sitext,
+#QuickStartTilePanel .tile-title-color,
+#AdvancedSetupTilePanel .sitext,
+#AdvancedSetupTilePanel .tile-title-color {
+    color: var(--global-text-primary);
+}
+
+#QuickStartTilePanel .global-text-secondary,
+#AdvancedSetupTilePanel .global-text-secondary {
+    color: var(--global-text-secondary);
+}
+
+/* instruction tiles (team instructions and the player instructions sheet): the stock pictures are white
+   line art for dark tiles. they are redrawn in 94-light-instructions.uss (untinted, more specific); this
+   grey tint only catches a picture the game might add that isn't redrawn yet */
+#IconArea > #Icon {
+    -unity-background-image-tint-color: #6E6E73;
+}
+
+/* injury silhouettes (medical centre): a near white figure at half opacity, only the red mark showed */
+.special-icons-injury-special-injury-default {
+    -unity-background-image-tint-color: #8E8E93;
+    opacity: 0.7;
+}
+
+/* news story header (articles in messages, news pages): a club texture under a 60 % black veil, with our
+   dark title on it. light: no texture, the pastel club gradient under the same light veil as the player
+   header, so the title reads */
+#DynamicBackgroundImage_Club {
+    --unity-image-tint-color: rgba(0, 0, 0, 0);
+}
+
+#ClubBackgroundOverlay.overlay-black-60 {
+    background-color: var(--apple-entity-header-veil);
+}
+
+/* coaching ability words (coach assignments, staff profiles): a sheet attached deeper in the tree gives the
+   text a literal white / lime colour and wins over ours at the same specificity, so the class is doubled.
+   (was a companion hook on every class change before; that one made the plugin runtime collect garbage
+   all the time) */
+.coaching-rating-unsuited.coaching-rating-unsuited { color: #C93400; }
+.coaching-rating-average.coaching-rating-average,
+.coaching-rating-competent.coaching-rating-competent,
+.coaching-rating-reasonable.coaching-rating-reasonable { color: #3A3A3C; }
+.coaching-rating-good.coaching-rating-good { color: #3DA958; }
+.coaching-rating-very-good.coaching-rating-very-good { color: #22A04B; }
+.coaching-rating-outstanding.coaching-rating-outstanding { color: #0E8F3E; }
+.coaching-rating-elite.coaching-rating-elite { color: #007A33; }
+
+/* 27.1 match ui and pre-match panels paint "tiles light background", a midnight #232735, with our dark
+   label colour on it (match control bar, team news panels). white glass like the other match cards */
+:root {
+    --layout-ui-tiles-light-background: rgba(255, 255, 255, 0.94);
+}
+
+.buttons-me-menu-controls-base--position-leading .tile-title-color,
+.buttons-me-menu-controls-base--position-middle .tile-title-color,
+.buttons-me-menu-controls-base--position-trailing .tile-title-color {
+    color: var(--global-text-primary);
+}
+
+/* match control bar hover: --midnight, the window grey, read as a hole over the 3d view */
+.buttons-me-menu-controls-base--position-leading:hover,
+.buttons-me-menu-controls-base--position-middle:hover,
+.buttons-me-menu-controls-base--position-trailing:hover,
+.buttons-me-menu-controls-base:hover {
+    background-color: rgba(229, 229, 234, 0.96);
+}
+
+/* transferroom logos are white artwork: secondary label colour on light (was hand-added to the generated
+   92-light-icons.uss and lost on regeneration) */
+.transfer-room-logos-tr-long,
+.transfer-room-logos-tr-short {
+    -unity-background-image-tint-color: var(--global-text-secondary);
+}
+
+/* squad planner pitch (recruitment > planner): the stock perspective pitch is dark green for black 65 %
+   position tiles, the tiles' label colour text vanished on them. the tactics pitch grey drawn in the same
+   shape (tools/make_perspective_pitch.py), tiles as white plates, the selected one with a graphite ring */
+.data_display-pitch_perspective-thematic {
+    background-image: url("images/pitch-perspective-light.png");
+}
+
+.input-squad-planner-data-point-regular-type-ability-mode-dark-active-false,
+.input-squad-planner-data-point-regular-type-depth-mode-dark-active-false,
+.input-squad-planner-data-point-regular-type-position-mode-dark-active-false {
+    background-color: rgba(255, 255, 255, 0.86);
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0.10);
+    border-radius: 6px;
+}
+
+.input-squad-planner-data-point-regular-type-ability-mode-dark-active-false:hover,
+.input-squad-planner-data-point-regular-type-depth-mode-dark-active-false:hover,
+.input-squad-planner-data-point-regular-type-position-mode-dark-active-false:hover {
+    background-color: rgba(255, 255, 255, 1);
+    border-color: rgba(0, 0, 0, 0.22);
+}
+
+.input-squad-planner-data-point-regular-type-ability-mode-mixed-active-true,
+.input-squad-planner-data-point-regular-type-depth-mode-mixed-active-true,
+.input-squad-planner-data-point-regular-type-position-mode-mixed-active-true {
+    background-color: #FFFFFF;
+    border-width: 2px;
+    border-color: #1D1D1F;
+    border-radius: 6px;
+}
+
+.input-squad-planner-data-point-upper-frame-backgroud {
+    background-color: rgba(0, 0, 0, 0);
+}

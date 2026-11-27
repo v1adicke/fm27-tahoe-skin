@@ -1,0 +1,10 @@
+[
+  ["--global-text-primary", "--colours-ui-soft", 4.5],
+  ["--global-text-primary", "--colours-ui-base", 4.5],
+  ["--global-text-primary", "--colours-ui-strong", 4.5],
+  ["--global-text-secondary", "--colours-ui-soft", 3.0],
+  ["--global-text-secondary", "--colours-ui-base", 3.0],
+  ["--global-text-primary-alt", "--brand-theme-primary", 4.5],
+  ["--interaction-global-color-feedback-negative", "--colours-ui-soft", 3.0],
+  ["--interaction-global-color-feedback-positive", "--colours-ui-soft", 3.0]
+]

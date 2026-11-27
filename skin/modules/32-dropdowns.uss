@@ -1,0 +1,127 @@
+/* dropdowns and popup menus */
+
+.si-dropdown__selection-field,
+.inputs-combobox-default-default-base .si-dropdown__selection-field,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field {
+    border-radius: 6px;
+}
+
+/* unity's default popup list is light grey with a blue hover; make it a glass menu */
+.unity-base-dropdown__container-outer {
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+    background-color: var(--layout-surfaces-modal-surface);
+}
+
+.unity-base-dropdown__container-inner {
+    background-color: var(--layout-surfaces-modal-surface);
+    border-radius: 10px;
+    padding: 4px;
+}
+
+.unity-base-dropdown__item {
+    min-height: 28px;
+    border-radius: 6px;
+    color: var(--global-text-primary);
+}
+
+.unity-base-dropdown__item:hover,
+.unity-base-dropdown__item:hover:enabled {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+.list-popup__item {
+    color: var(--global-text-primary);
+    -unity-font-style-and-weight: normal;
+    border-radius: 6px;
+}
+
+.list-popup__item:hover {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+/* ---- mac menu: popover material, 10 px radius, inset rows with a rounded hover */
+.floating-element {
+    background-color: var(--apple-popover);
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: var(--apple-glass-border);
+    padding: 5px;
+}
+
+.fm-menu-dropdown-row {
+    height: 26px;
+}
+
+.sub-dropdown-content-container {
+    border-radius: 5px;
+}
+
+.sub-dropdown-content-container:hover:enabled {
+    background-color: var(--apple-selected-pill);
+}
+
+/* the tick of the picked item and the submenu arrows were barely visible */
+.sub-dropdown-content-container .indicator {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+/* the hovered menu item is the accent fill with white text, like any mac menu (graphite accent) */
+.sub-dropdown-content-container:hover:enabled,
+.unity-base-dropdown__item:hover:enabled,
+.list-popup__item:hover {
+    background-color: var(--apple-prominent);
+}
+
+.sub-dropdown-content-container:hover:enabled .sitext,
+.unity-base-dropdown__item:hover:enabled .unity-label,
+.list-popup__item:hover .unity-label {
+    color: var(--apple-on-prominent);
+}
+
+.sub-dropdown-content-container:hover:enabled .unity-image,
+.sub-dropdown-content-container:hover:enabled .indicator {
+    -unity-background-image-tint-color: var(--apple-on-prominent);
+}
+
+/* the big role picker arrow was white (gone on the light field) */
+.si-dropdown__down-arrow {
+    -unity-background-image-tint-color: var(--global-text-secondary);
+}
+
+/* "primary" pop-up buttons (set piece type...): a black field with the label in the dark text colour, so
+   the value disappeared. the same light capsule as every other pop-up button */
+.dropdown-primary-default .si-dropdown__selection-field {
+    background-color: var(--core-controls-surface-pc-default);
+    border-width: 0;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 8px;
+    min-width: 112px;
+}
+
+.dropdown-primary-default .si-dropdown__selection-field:hover,
+.dropdown-primary-default .si-dropdown__selection-field:active:enabled {
+    background-color: var(--core-controls-surface-pc-hover);
+}
+
+.dropdown-primary-default .si-dropdown__selection-field .sitext,
+.dropdown-primary-default .si-dropdown__selection-field .unity-label {
+    color: var(--global-text-primary);
+}
+
+.dropdown-primary-default .ui-concepts-chevron-down_small {
+    -unity-background-image-tint-color: var(--global-text-secondary);
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: 12px;
+}
+
+.dropdown-primary-default .si-dropdown__selection-field .sitext {
+    flex-grow: 1;
+    flex-shrink: 0;
+    margin-left: 2px;
+    margin-right: 4px;
+    min-width: 60px;
+}

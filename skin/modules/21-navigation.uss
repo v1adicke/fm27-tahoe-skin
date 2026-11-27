@@ -1,0 +1,301 @@
+/* top and secondary nav bars, tabs, muted club colours */
+
+/* Primary bar (#MainNav, 1 template): glass fill and bottom hairline. */
+#MainNav {
+    background-color: var(--apple-glass-surface);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--apple-glass-border);
+}
+
+/* toolbar: neutral like a mac app, the club only tints it a little */
+#MainNav .navigation-header-gradient,
+#PrimaryNavigationBarClubColours {
+    opacity: var(--apple-toolbar-club-opacity);
+}
+
+/* toolbar tabs: the companion drops the game's uppercase, so normal sf tracking */
+.portal-text {
+    font-size: 13px;
+    -unity-font-definition: var(--apple-font-text-medium);
+    -unity-font-style-and-weight: normal;
+    letter-spacing: -0.08px;
+    color: var(--global-text-secondary);
+}
+
+.navigation-tab-portal-default-active-true .portal-text {
+    color: var(--global-text-primary);
+}
+
+/* date widget: SF is wider than the stock font and the date got cut */
+.navigation-primary-nav-calendar-wiget-calendar {
+    background-color: var(--colours-alpha-light-8);
+    border-color: var(--global-border-color);
+}
+
+.navigation-primary-nav-calendar-wiget-calendar .sitext {
+    letter-spacing: 0;
+}
+
+.navigation-primary-nav-calendar-wiget-calendar .thematic-xs {
+    font-size: 12px;
+}
+
+/* the date column is sized for the stock font; give the month/day room */
+.navigation-primary-nav-calendar-wiget-calendar #DateAndFixture {
+    min-width: 128px;
+}
+
+.navigation-primary-nav-calendar-wiget-calendar #Day {
+    min-width: 96px;
+}
+
+.navigation-primary-nav-calendar-wiget-calendar #Month {
+    flex-shrink: 0;
+    flex-grow: 1;
+    max-width: none;
+}
+
+/* Club / nation colour layers: USS fallback for the pastel treatment (the companion plugin
+   does the real colour transform). ~19 SIGradient#Club, ~18 #Nation, header gradient 1. */
+SIGradient#Club,
+SIGradient#Nation,
+SIGradient#ClubGradient,
+SIGradient#NationGradient,
+SIGradient#CompGradient,
+SIGradient#PlayerGradient,
+SIGradient#FixtureGradient,
+SIGradient#NationalTeamGradient,
+SIGradient#ContinentGradien {
+    opacity: var(--apple-club-opacity);
+}
+
+/* entity pages: the line texture goes, the club gradient stays as a soft tint */
+.global-nav_secondary-texture-entity-viewer {
+    visibility: hidden;
+}
+
+#EntityGradient .sigradient {
+    opacity: var(--apple-entity-club-opacity);
+}
+
+/* secondary bar: one hairline under the full width row. the tab container and tab list inside
+   also carry .main-nav-secondary-bar, which stacked two more lines under the tabs */
+.navigation-type-competition {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--apple-glass-border);
+}
+
+/* Plain icon buttons in the bar: 6 px radius, hover fill from the base surface tokens. */
+.nonDiegeticButton,
+.nonDiegeticButton #SelectionField,
+.navigation-global-diagetic-button .sibutton,
+.main-navigation-button .sibutton {
+    border-radius: 6px;
+}
+
+.nonDiegeticButton:hover,
+.navigation-global-diagetic-button .sibutton:hover,
+.main-navigation-button .sibutton:hover {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+#NonDiegeticContainer {
+    border-radius: 8px;
+}
+
+/* Tabs: inactive = secondary label (token-driven), active = label + 2 px accent underline. */
+.navigation-tab-default-default--active-false .navigation-tab-default-default-text,
+.navigation-tab-default-default--active-false .body-md,
+.navigation-tab-small-default--active-false .navigation-tab-small-default-text {
+    color: var(--global-text-secondary);
+}
+
+.navigation-tab-default-default--active-true,
+.navigation-tab-small-default--active-true {
+    border-bottom-width: 2px;
+    border-bottom-color: var(--brand-theme-accent);
+}
+
+.navigation-tab-default-default--active-true .navigation-tab-default-default-text,
+.navigation-tab-default-default--active-true .body-md,
+.navigation-tab-small-default--active-true .navigation-tab-small-default-text {
+    color: var(--global-text-primary);
+}
+
+/* ---- tahoe toolbar: main tabs in one glass capsule, selected tab is a pill (no underline) */
+/* left aligned after the club badge (centred it left a 110 px hole next to the badge) */
+#ManagingClubButtons {
+    background-color: var(--apple-toolbar-pill);
+    border-width: 1px;
+    border-color: var(--apple-toolbar-pill-border);
+    border-radius: 17px;
+    height: 34px;
+    align-self: flex-start;
+    margin-left: 6px;
+    align-items: center;
+    padding-left: 3px;
+    padding-right: 3px;
+}
+
+#ManagingClubButtons .buttongroup__button {
+    height: 28px;
+    border-radius: 14px;
+    border-bottom-width: 0;
+}
+
+#ManagingClubButtons #MainFrame {
+    padding-left: 12px;
+    padding-right: 8px;
+}
+
+/* the white bar under the active tab, the pill replaces it */
+#ManagingClubButtons .navigation-chip {
+    opacity: 0;
+}
+
+#ManagingClubButtons .navigation-tab-portal-default-active-true {
+    background-color: var(--apple-selected-pill);
+}
+
+/* back / forward share one capsule */
+#NavHistoryBindingExpect {
+    background-color: var(--apple-toolbar-pill);
+    border-width: 1px;
+    border-color: var(--apple-toolbar-pill-border);
+    border-radius: 17px;
+    height: 34px;
+    align-self: center;
+    align-items: center;
+    padding: 2px;
+}
+
+/* stock buttons are 32x48, taller than the capsule, so the hover fill spilled out */
+#NavHistoryBindingExpect .main-navigation-button,
+#NavHistoryBindingExpect .main-navigation-button .sibutton {
+    width: 32px;
+    max-width: 32px;
+    height: 28px;
+    margin: 0;
+}
+
+#NavHistoryBindingExpect SIAspectRatioFitter,
+#NavHistoryBindingExpect SIVisible {
+    margin: 0;
+    height: 28px;
+}
+
+#BackButton,
+#ForwardButton {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    border-radius: 14px;
+}
+
+#BackButton:hover,
+#ForwardButton:hover {
+    background-color: var(--apple-selected-pill);
+}
+
+/* toolbar buttons, shortcuts, date and continue: capsules sized to their height */
+.bookmarks-button {
+    height: 24px;
+    border-radius: 12px;
+}
+
+/* shortcut labels match the toolbar tabs */
+.bookmark-label {
+    font-size: 13px;
+}
+
+.nonDiegeticButton,
+.nonDiegeticButton #SelectionField,
+.navigation-primary-nav-calendar-wiget-calendar {
+    border-radius: 12px;
+}
+
+#continue-button,
+#continue-button-background,
+.continue-button---gradient {
+    border-radius: 19px;
+}
+
+/* continue / messages: graphite prominent capsule instead of solid black (light) or white (dark) */
+#continue-button,
+#continue-button-background,
+.continue-button---gradient {
+    background-color: var(--apple-prominent);
+    border-color: rgba(0, 0, 0, 0);
+}
+
+#continue-button:hover,
+#continue-button:hover .continue-button---gradient {
+    background-color: var(--apple-prominent-hover);
+}
+
+#continue-button .sitext {
+    color: var(--apple-on-prominent);
+}
+
+#continue-button SIImage,
+#continue-button VisualElement {
+    -unity-background-image-tint-color: var(--apple-on-prominent);
+}
+
+/* secondary tabs: each tab is a column of text + underline indicator, and the text sat at the top
+   (plain tabs 2px higher than dropdown tabs). the pill replaces the underline, so the indicator goes
+   and the text is centred in a 24px capsule, same height as the shortcut capsules on the right */
+.navigation-secondary-tab-portal-default-active-true,
+.navigation-secondary-tab-portal-default-active-false {
+    display: none;
+}
+
+.secondary-navigation-padding-box {
+    height: 24px;
+    align-self: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.secondary-navigation-padding-box > VisualElement {
+    justify-content: center;
+}
+
+.secondary-navigation-tab-text {
+    padding-top: 0;
+    -unity-text-align: middle-left;
+}
+
+.secondary-navigation-tab-dropdown #DropdownArrow {
+    margin-top: 0;
+}
+
+.navigation-secondary-text-portal-default-active-true .navigation-_navigation-dropdown-menu_item_base-default {
+    background-color: var(--apple-selected-pill);
+}
+
+/* time chip in the date widget: graphite like the continue button next to it (code picks
+   nav-on-dark/light from the club colour, which made it black on black in the light theme) */
+.nav-on-dark .calendar-widget-time-container,
+.nav-on-light .calendar-widget-time-container {
+    background-color: var(--apple-prominent);
+    border-radius: 5px;
+}
+
+.nav-on-dark .calendar-widget-time-container .global-text-primary,
+.nav-on-light .calendar-widget-time-container .global-text-primary {
+    color: var(--apple-on-prominent);
+}
+
+/* toolbar glyphs (fmpedia, bookmarks...) were hardcoded white / black by club brightness: follow the theme */
+.nd-flat-black,
+.nav-on-light .nd-flat-black,
+.nav-on-dark .nd-flat-black {
+    -unity-background-image-tint-color: var(--global-text-primary);
+    color: var(--global-text-primary);
+}
+
+/* club/nation line texture behind entity headers (message header, cards) */
+#EntityTextureClub,
+#EntityTextureNation {
+    visibility: hidden;
+}

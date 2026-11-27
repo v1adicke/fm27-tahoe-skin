@@ -1,0 +1,90 @@
+/* stock rules with hard-coded brand purple/lilac that the tokens can't reach */
+
+/* #557bd5 borders on active task buttons and segmented rows */
+.mentoring-group-list .unity-radio-button-group__child-active,
+.buttons-quick-action-primary:hover,
+.buttons-quick-action-primary:active:enabled,
+.buttons-segmented-button-row-active-default-placement-leading,
+.buttons-segmented-button-row-active-default-placement-trailing,
+.buttons-task-scouting-default-active-true--type-primary,
+.buttons-task-scouting-minres-active-true--type-primary,
+.buttons-task-squad_registration-default-active-true--type-primary:hover {
+    border-color: var(--brand-theme-accent);
+}
+
+/* #6e0fd7 fills */
+.group-heading-highlighted-true,
+.inputs-hybrid-task_switch_button_alt-regular--status-none:checked,
+.ios-interactions-property-1-compact-speakto,
+.position--filled--selected .data_display-names-overview-pitch-indicator-regular-spacing-wide {
+    background-color: var(--brand-theme-primary);
+}
+
+.group-heading-highlighted-true .sitext,
+.group-heading-highlighted-true .body-md,
+.inputs-hybrid-task_switch_button_alt-regular--status-none:checked .sitext {
+    color: var(--global-text-primary-alt);
+}
+
+.inputs-squad-planner-data-point-small-type-position-mode-mixed-active-true {
+    background-color: var(--brand-theme-primary);
+    border-color: var(--brand-theme-accent-40);
+}
+
+.shuffle-draft-player-tile--you-drafted .data_display-draft-player-selection-label {
+    background-color: var(--colours-alpha-light-20);
+}
+
+.happiness-content-colour {
+    background-color: var(--colours-alpha-light-16);
+}
+
+.jump-to-top {
+    background-color: var(--brand-theme-primary);
+}
+
+/* dark scrims and surfaces that used the midnight navy */
+.floating-block-background {
+    background-color: var(--layout-surfaces-modal-surface);
+}
+
+.card-states-welcome-pack {
+    background-color: var(--colours-ui-deep);
+}
+
+.meeting-tiles--background-inactive {
+    background-color: var(--colours-ui-soft);
+}
+
+.buttons-button-base-dark,
+.tutorial-floating-continue-button-back-part,
+.tutorial-floating-continue-button-continue-part-disabled {
+    background-color: var(--theme-core-base-surface-base-default);
+    border-color: var(--theme-core-base-border-base-default);
+}
+
+.buttons-button-base-dark:hover,
+.tutorial-floating-continue-button-back-part:hover {
+    background-color: var(--theme-core-base-surface-base-hover);
+}
+
+.tutorial-floating-continue-button-continue-part {
+    border-color: var(--theme-core-base-border-base-default);
+}
+
+.ribbon__button {
+    border-color: var(--global-border-color);
+}
+
+.ribbon-button-content__selected {
+    border-color: var(--brand-theme-accent);
+}
+
+.navigation-tab-portal-default-active-false .portal-image {
+    -unity-background-image-tint-color: var(--global-text-secondary);
+}
+
+.promise-name-text,
+.manager-creation-face-sculpt-dropdown--active-false {
+    color: var(--global-text-secondary);
+}
