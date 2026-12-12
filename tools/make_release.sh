@@ -14,10 +14,12 @@ OUT="$ROOT/release/$NAME"
 # machine paths come from the environment or tools/local.env (not in git):
 #   BEPINEX_ZIP  BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793 zip from https://builds.bepinex.dev/projects/bepinex_be
 #   DOTNET       dotnet (default: the one on PATH)
+#   INTEROP      the game's BepInEx/interop to build the companion against (default: the csproj's)
 #   TEAM_MAP     the Comeback skin's clubpics/team_map.txt
 [ -f tools/local.env ] && . tools/local.env
 BEPINEX_ZIP="${BEPINEX_ZIP:-}"
 DOTNET="${DOTNET:-dotnet}"
+INTEROP="${INTEROP:-}"
 TEAM_MAP="${TEAM_MAP:-}"
 
 [ -f "$BEPINEX_ZIP" ] || { echo "missing BepInEx zip (BEPINEX_ZIP=...)" >&2; exit 1; }
@@ -32,7 +34,7 @@ python3 tools/gen_tokens.py >/dev/null
 .venv/bin/python -I tools/make_goal_icons.py >/dev/null
 for v in tahoe-light tahoe-dark; do python3 tools/build.py --variant "$v" --no-dryrun --fonts inter --out "$OUT.build" | tail -1; done
 if find "$OUT.build" -path "*/fonts/*" ! -name "Inter*" | grep -q .; then echo "a font outside the Inter set got in" >&2; exit 1; fi
-"$DOTNET" build companion/TahoeCompanion -c Release --nologo -v q 2>&1 | grep -E "Error\(s\)"
+"$DOTNET" build companion/TahoeCompanion -c Release --nologo -v q ${INTEROP:+"-p:Interop=$INTEROP"} 2>&1 | grep -E "Error\(s\)"
 "$DOTNET" build-server shutdown >/dev/null 2>&1 || true
 
 echo "== stage $OUT"
