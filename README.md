@@ -28,7 +28,7 @@ stock neon. An optional companion plugin (BepInEx) reaches what a skin file can'
 | ![Portal](docs/screenshots/01-portal-dark.jpg) | ![Squad](docs/screenshots/02-squad-light.jpg) |
 | ![Player profile, dark](docs/screenshots/03-player-profile-dark.jpg) | ![Player profile, light](docs/screenshots/03-player-profile-light.jpg) |
 | ![Tactics](docs/screenshots/04-tactics-light.jpg) | ![Training](docs/screenshots/05-training-dark.jpg) |
-| ![Club profile with stadium photo](docs/screenshots/06-club-profile-dark.jpg) | ![Team news](docs/screenshots/08-team-news-light.jpg) |
+| ![Club profile with stadium photo](docs/screenshots/06-club-profile-light.jpg) | ![Team news](docs/screenshots/08-team-news-dark.jpg) |
 | ![Match](docs/screenshots/10-match-dark.jpg) | ![Result card](docs/screenshots/11-result-card-light.jpg) |
 
 ## Install
