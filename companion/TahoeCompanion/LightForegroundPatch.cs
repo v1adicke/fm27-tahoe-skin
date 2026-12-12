@@ -59,7 +59,16 @@ namespace TahoeCompanion
 
         public static void Apply(Harmony harmony)
         {
-            var t = typeof(SIStyleSetter);
+            // 27.2 moved the setter's work into SIStyleSetterCore, shared with the new SIStyleSetterComponent
+            // (the position pitch dots, among others, come through that one and missed the element's hooks).
+            // both are hooked: the element may do the work inline, and a colour mapped twice stays the same as
+            // no mapped colour is also a key
+            Patch(harmony, typeof(SIStyleSetter));
+            Patch(harmony, typeof(SIStyleSetterCore));
+        }
+
+        private static void Patch(Harmony harmony, System.Type t)
+        {
             Hooks.Patch(harmony, AccessTools.Method(t, nameof(SIStyleSetter.BindColorToForeground), new[] { typeof(Color), typeof(bool) }),
                 prefix: new HarmonyMethod(typeof(LightForegroundPatch), nameof(Fg)));
             Hooks.Patch(harmony, AccessTools.Method(t, nameof(SIStyleSetter.BindColorToForeground32), new[] { typeof(Color32), typeof(bool) }),

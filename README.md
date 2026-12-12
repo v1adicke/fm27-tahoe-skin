@@ -15,6 +15,7 @@ stock neon. An optional companion plugin (BepInEx) reaches what a skin file can'
 - Companion plugin (optional):
   - club colours softened to pastels, colours the game sets from code follow the theme
   - normal case instead of UPPERCASE labels
+  - plain page backgrounds (27.2 paints its background art behind every page in a way a skin can't hide)
   - a result card after an instant result, in the spirit of FM24's (score, key events, shots, possession,
     corners, xG, player ratings)
   - a stadium photo card on Club Profile and Club Info with a stadium graphics pack
