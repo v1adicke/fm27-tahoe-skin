@@ -1,6 +1,6 @@
-dist/
-release/
-fonts/
+/dist/
+/release/
+/fonts/
 skin/tokens/generated/
 __pycache__/
 companion/**/bin/

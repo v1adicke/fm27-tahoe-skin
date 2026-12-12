@@ -1,0 +1,17 @@
+Third-party notices
+
+BepInEx 6.0.0-be.793 (Unity.IL2CPP-win-x64), unchanged, from https://builds.bepinex.dev/projects/bepinex_be
+Licensed under the GNU Lesser General Public License v2.1:
+https://github.com/BepInEx/BepInEx/blob/master/LICENSE
+Source: https://github.com/BepInEx/BepInEx. Its bundled dependencies (the .NET runtime in dotnet\,
+Harmony, Il2CppInterop, Cpp2IL and others) keep their own licenses.
+
+Inter (fonts in skins\tahoe-dark\fonts and skins\tahoe-light\fonts)
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Licensed under the SIL Open Font License, Version 1.1 (full text in fonts\Inter-LICENSE.txt).
+
+team_map.txt (game\BepInEx\plugins\TahoeCompanion\team_map.txt): the club -> stadium table from the
+FM27 Comeback Skin by FM Extra Time, https://fmextratime.com/downloads/comeback-skin/ . Used for the stadium
+photo card, with credit. Not covered by Tahoe's MIT licence.
+
+Football Manager is a trademark of Sports Interactive. Tahoe is not affiliated with or endorsed by it.
