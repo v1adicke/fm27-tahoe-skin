@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- game-independent logic, unit tested on plain .NET; the plugin compiles these sources in -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <RootNamespace>TahoeCompanion.Core</RootNamespace>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,163 @@
+/* club profile / club info: stadium photo card (as on fm24's club profile). with a stadium pack in the
+   graphics folder the companion (StadiumPhoto.cs) builds the card: the photo, the stadium's name and city
+   over the top, capacity / surface / condition / year built over the bottom, on its black fades. the game's
+   own name row and those four rows are hidden then (.tahoe-stadium-shown). club profile: the card stands
+   right of the kits and key people (.tahoe-stadium-card--side, its height set by the companion); club info:
+   it opens the stadium section (.tahoe-stadium-card--inline). no photo = no card, nothing changes */
+
+.tahoe-stadium-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #000000;
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.tahoe-stadium-card--side {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 44%;
+    height: 300px;
+}
+
+/* club info: the stadium section shares the bottom row with finance; the card takes the place of the game's
+   name row and four hidden rows, pitch dimensions stay under it */
+.tahoe-stadium-card--inline {
+    height: 196px;
+    margin-bottom: 8px;
+    flex-shrink: 0;
+}
+
+/* kits and key people make room for the side card; league history keeps the full width below */
+#RHS.tahoe-stadium-rhs > #KitsFrame,
+#RHS.tahoe-stadium-rhs > #HorizontalDivider1,
+#RHS.tahoe-stadium-rhs > #KeyPeopleFrame {
+    margin-right: 46%;
+}
+
+#RHS.tahoe-stadium-rhs > #HorizontalDivider2 {
+    margin-top: 20px;
+}
+
+.tahoe-stadium-shown #data_display-cell-standard-regular-3,
+.tahoe-stadium-shown > .height-32px,
+.tahoe-stadium-shown #capacity-frame,
+.tahoe-stadium-shown #surface-frame,
+.tahoe-stadium-shown #stadium-condition-frame,
+.tahoe-stadium-shown #year-built-frame {
+    display: none;
+}
+
+.tahoe-stadium-shade-top {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 120px;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.tahoe-stadium-shade-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 128px;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* name and city, centred over the top */
+.tahoe-stadium-caption {
+    position: absolute;
+    top: 16px;
+    left: 20px;
+    right: 20px;
+    align-items: center;
+}
+
+.tahoe-stadium-title {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: #FFFFFF;
+    font-size: 19px;
+    -unity-font-definition: var(--tahoe-font-display-semibold);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.tahoe-stadium-subtitle {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+    -unity-font-definition: var(--tahoe-font-text-regular);
+    -unity-text-align: middle-center;
+    margin-top: 2px;
+}
+
+/* facts: one row of cells over the bottom, label over value, a hairline between cells */
+.tahoe-stadium-strip {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+    flex-direction: row;
+}
+
+.tahoe-stadium-cell {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    align-items: center;
+    padding: 0 6px;
+    border-left-width: 1px;
+    border-left-color: rgba(255, 255, 255, 0.2);
+}
+
+.tahoe-stadium-cell--first {
+    border-left-width: 0;
+}
+
+.tahoe-stadium-cell--empty {
+    display: none;
+}
+
+.tahoe-stadium-cell-label {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 11px;
+    -unity-font-definition: var(--tahoe-font-text-regular);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+    margin: 0 0 2px 0;
+    padding: 0;
+}
+
+.tahoe-stadium-cell-value {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+    color: #FFFFFF;
+    font-size: 15px;
+    -unity-font-definition: var(--tahoe-font-text-semibold);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* club info: the stadium and finance lists were 17 px rows, the zebra stripes touching the text */
+#MainTeamStadiumDetailsFrame > .siscrollview > VisualElement,
+#finances-view > .siscrollview > VisualElement {
+    min-height: 26px;
+}
+
+/* club info, team cards: the club name and "Senior Squad" are two texts with no gap ("PafosSenior Squad") */
+SIStyleSetter.margin-right-global-gap-large.row-direction-normal > .heading-md.ios-graph-label-font {
+    margin-right: 5px;
+}

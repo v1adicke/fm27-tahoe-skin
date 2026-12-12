@@ -1,0 +1,68 @@
+{
+  ".body-md": {
+    "min": 6000
+  },
+  ".body-sm": {
+    "min": 4500
+  },
+  ".heading-md": {
+    "min": 1600
+  },
+  ".heading-lg": {
+    "min": 260
+  },
+  ".label-md": {
+    "min": 700
+  },
+  ".layout-divider-solid-horizontal": {
+    "min": 200
+  },
+  "#MainNav": {
+    "min": 1
+  },
+  ".navigation-tab-default-default--active-false .navigation-tab-default-default-text": {
+    "min": 1
+  },
+  ".figma-base-card-template-inner-frame": {
+    "min": 300
+  },
+  ".sitile": {
+    "min": 1
+  },
+  ".buttons-button-primary-default": {
+    "min": 50
+  },
+  ".buttons-button-secondary-default": {
+    "min": 20
+  },
+  ".buttons-controls-pc-default--active-false": {
+    "min": 50
+  },
+  ".sicheckbox": {
+    "min": 5
+  },
+  ".sitooltip": {
+    "min": 1
+  },
+  ".notifications-modal-dialog-default-default": {
+    "min": 1
+  },
+  ".left-right-progress-bar-track": {
+    "min": 200
+  },
+  ".filter-tags-property": {
+    "min": 1
+  },
+  ".badge-string-thematic-default": {
+    "min": 1
+  },
+  ".data_display-string-thematic-accent.min-width-28px": {
+    "min": 200
+  },
+  ".continue-button": {
+    "min": 1
+  },
+  ".manager-creation-accessory-selection-container": {
+    "min": 1
+  }
+}

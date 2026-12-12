@@ -1,0 +1,64 @@
+/* overlay style scrollbars */
+
+.unity-scroller {
+    border-width: 0;
+    background-color: var(--colours-alpha-transparent-0);
+}
+
+.unity-scroller--vertical {
+    width: 10px;
+}
+
+.unity-scroller--horizontal {
+    height: 10px;
+}
+
+/* .unity-scroller__slider so these beat the regular slider rules below (scrollers are sliders too) */
+.unity-scroller .unity-scroller__slider .unity-base-slider__tracker,
+.unity-scroller .unity-scroller__slider .unity-base-slider__tracker:hover:enabled {
+    background-color: var(--colours-alpha-transparent-0);
+    border-width: 0;
+}
+
+.unity-scroller--vertical .unity-scroller__slider .unity-base-slider__dragger {
+    width: 6px;
+    left: 2px;
+    border-radius: 3px;
+    border-width: 0;
+    background-color: var(--colours-alpha-light-24);
+}
+
+.unity-scroller--horizontal .unity-scroller__slider .unity-base-slider__dragger {
+    height: 6px;
+    top: 2px;
+    border-radius: 3px;
+    border-width: 0;
+    background-color: var(--colours-alpha-light-24);
+}
+
+.unity-scroller .unity-scroller__slider .unity-base-slider__dragger:hover:enabled {
+    background-color: var(--colours-alpha-light-40);
+}
+
+/* hide the arrow buttons at the ends */
+.unity-scroller__low-button,
+.unity-scroller__high-button {
+    display: none;
+}
+
+/* sliders */
+.unity-base-slider--horizontal .unity-base-slider__tracker {
+    height: 4px;
+    border-radius: 3px;
+    background-color: var(--colours-alpha-light-16);
+    border-width: 0;
+}
+
+.unity-base-slider--horizontal .unity-base-slider__dragger {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    background-color: #FFFFFF;
+    border-width: 1px;
+    border-color: var(--colours-alpha-dark-20);
+}

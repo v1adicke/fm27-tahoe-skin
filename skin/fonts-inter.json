@@ -1,0 +1,19 @@
+{
+  "comment": "font set for tools/build.py --fonts inter (the default and the release): each font slot the tokens name and the Inter file (fonts-inter/, SIL OFL) behind it. Inter has no narrow cut, so the compact slots use the normal widths",
+  "dir": "fonts-inter",
+  "license": "LICENSE.txt",
+  "map": {
+    "text-regular.ttf": "Inter-Regular.ttf",
+    "text-medium.ttf": "Inter-Medium.ttf",
+    "text-semibold.ttf": "Inter-SemiBold.ttf",
+    "text-bold.ttf": "Inter-Bold.ttf",
+    "text-italic.ttf": "Inter-Italic.ttf",
+    "display-regular.ttf": "InterDisplay-Regular.ttf",
+    "display-semibold.ttf": "InterDisplay-SemiBold.ttf",
+    "display-bold.ttf": "InterDisplay-Bold.ttf",
+    "compact-regular.ttf": "Inter-Regular.ttf",
+    "compact-semibold.ttf": "Inter-SemiBold.ttf",
+    "compact-display-semibold.ttf": "InterDisplay-SemiBold.ttf",
+    "compact-display-bold.ttf": "InterDisplay-Bold.ttf"
+  }
+}
