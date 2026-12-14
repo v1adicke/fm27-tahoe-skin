@@ -24,7 +24,7 @@
     font-size: 13px;
 }
 
-/* key rows get a graphite edge besides the firmer fill, so key and preferable differ in shape too.
+/* key rows get a blue edge besides the firmer fill, so key and preferable differ in shape too.
    every row reserves the 3 px so the names stay in one line */
 .attributes-row-number,
 .attributes-row-number-preference,

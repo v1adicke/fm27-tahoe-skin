@@ -29,8 +29,8 @@
     border-color: var(--brand-theme-accent);
 }
 
-/* attribute rows: key / preferred roles were teal, blue, pink, purple. monochrome fills only, like a
-   list highlight: key the stronger tint, preferred the lighter one, no coloured edge bar */
+/* attribute rows: key / preferred roles were teal, blue, pink, purple. one soft blue instead (tokens
+   --tahoe-attr-*): key the stronger tint, preferred the lighter one. the key edge is in 57-hierarchy */
 .attributes-row-number-key,
 .attributes-row-number-key-oop {
     background-color: var(--tahoe-attr-key);

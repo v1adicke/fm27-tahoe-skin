@@ -2393,25 +2393,409 @@
       "dark": "#9FD957",
       "light": "#22A04B"
     },
+    "--tahoe-accent-0-edge": {
+      "dark": "#E7508B",
+      "light": "#E34485"
+    },
+    "--tahoe-accent-0-key": {
+      "dark": "rgba(231, 80, 139, 0.18)",
+      "light": "rgba(227, 68, 133, 0.24)"
+    },
+    "--tahoe-accent-0-pref": {
+      "dark": "rgba(231, 80, 139, 0.09)",
+      "light": "rgba(227, 68, 133, 0.12)"
+    },
+    "--tahoe-accent-0-pref-dot": {
+      "dark": "rgba(231, 80, 139, 0.5)",
+      "light": "rgba(227, 68, 133, 0.4)"
+    },
+    "--tahoe-accent-1-edge": {
+      "dark": "#ED5069",
+      "light": "#EA4361"
+    },
+    "--tahoe-accent-1-key": {
+      "dark": "rgba(237, 80, 105, 0.18)",
+      "light": "rgba(234, 67, 97, 0.24)"
+    },
+    "--tahoe-accent-1-pref": {
+      "dark": "rgba(237, 80, 105, 0.09)",
+      "light": "rgba(234, 67, 97, 0.12)"
+    },
+    "--tahoe-accent-1-pref-dot": {
+      "dark": "rgba(237, 80, 105, 0.5)",
+      "light": "rgba(234, 67, 97, 0.4)"
+    },
+    "--tahoe-accent-10-edge": {
+      "dark": "#00AC4F",
+      "light": "#00A54C"
+    },
+    "--tahoe-accent-10-key": {
+      "dark": "rgba(0, 172, 79, 0.18)",
+      "light": "rgba(0, 165, 76, 0.24)"
+    },
+    "--tahoe-accent-10-pref": {
+      "dark": "rgba(0, 172, 79, 0.09)",
+      "light": "rgba(0, 165, 76, 0.12)"
+    },
+    "--tahoe-accent-10-pref-dot": {
+      "dark": "rgba(0, 172, 79, 0.5)",
+      "light": "rgba(0, 165, 76, 0.4)"
+    },
+    "--tahoe-accent-11-edge": {
+      "dark": "#00A97A",
+      "light": "#00A275"
+    },
+    "--tahoe-accent-11-key": {
+      "dark": "rgba(0, 169, 122, 0.18)",
+      "light": "rgba(0, 162, 117, 0.24)"
+    },
+    "--tahoe-accent-11-pref": {
+      "dark": "rgba(0, 169, 122, 0.09)",
+      "light": "rgba(0, 162, 117, 0.12)"
+    },
+    "--tahoe-accent-11-pref-dot": {
+      "dark": "rgba(0, 169, 122, 0.5)",
+      "light": "rgba(0, 162, 117, 0.4)"
+    },
+    "--tahoe-accent-12-edge": {
+      "dark": "#00A792",
+      "light": "#00A08C"
+    },
+    "--tahoe-accent-12-key": {
+      "dark": "rgba(0, 167, 146, 0.18)",
+      "light": "rgba(0, 160, 140, 0.24)"
+    },
+    "--tahoe-accent-12-pref": {
+      "dark": "rgba(0, 167, 146, 0.09)",
+      "light": "rgba(0, 160, 140, 0.12)"
+    },
+    "--tahoe-accent-12-pref-dot": {
+      "dark": "rgba(0, 167, 146, 0.5)",
+      "light": "rgba(0, 160, 140, 0.4)"
+    },
+    "--tahoe-accent-13-edge": {
+      "dark": "#00A4A5",
+      "light": "#009E9E"
+    },
+    "--tahoe-accent-13-key": {
+      "dark": "rgba(0, 164, 165, 0.18)",
+      "light": "rgba(0, 158, 158, 0.24)"
+    },
+    "--tahoe-accent-13-pref": {
+      "dark": "rgba(0, 164, 165, 0.09)",
+      "light": "rgba(0, 158, 158, 0.12)"
+    },
+    "--tahoe-accent-13-pref-dot": {
+      "dark": "rgba(0, 164, 165, 0.5)",
+      "light": "rgba(0, 158, 158, 0.4)"
+    },
+    "--tahoe-accent-14-edge": {
+      "dark": "#00A2B5",
+      "light": "#009BAE"
+    },
+    "--tahoe-accent-14-key": {
+      "dark": "rgba(0, 162, 181, 0.18)",
+      "light": "rgba(0, 155, 174, 0.24)"
+    },
+    "--tahoe-accent-14-pref": {
+      "dark": "rgba(0, 162, 181, 0.09)",
+      "light": "rgba(0, 155, 174, 0.12)"
+    },
+    "--tahoe-accent-14-pref-dot": {
+      "dark": "rgba(0, 162, 181, 0.5)",
+      "light": "rgba(0, 155, 174, 0.4)"
+    },
+    "--tahoe-accent-15-edge": {
+      "dark": "#009EC8",
+      "light": "#0098C0"
+    },
+    "--tahoe-accent-15-key": {
+      "dark": "rgba(0, 158, 200, 0.18)",
+      "light": "rgba(0, 152, 192, 0.24)"
+    },
+    "--tahoe-accent-15-pref": {
+      "dark": "rgba(0, 158, 200, 0.09)",
+      "light": "rgba(0, 152, 192, 0.12)"
+    },
+    "--tahoe-accent-15-pref-dot": {
+      "dark": "rgba(0, 158, 200, 0.5)",
+      "light": "rgba(0, 152, 192, 0.4)"
+    },
+    "--tahoe-accent-16-edge": {
+      "dark": "#0099E0",
+      "light": "#0093D8"
+    },
+    "--tahoe-accent-16-key": {
+      "dark": "rgba(0, 153, 224, 0.18)",
+      "light": "rgba(0, 147, 216, 0.24)"
+    },
+    "--tahoe-accent-16-pref": {
+      "dark": "rgba(0, 153, 224, 0.09)",
+      "light": "rgba(0, 147, 216, 0.12)"
+    },
+    "--tahoe-accent-16-pref-dot": {
+      "dark": "rgba(0, 153, 224, 0.5)",
+      "light": "rgba(0, 147, 216, 0.4)"
+    },
+    "--tahoe-accent-17-edge": {
+      "dark": "#2C8FFF",
+      "light": "#1387FF"
+    },
+    "--tahoe-accent-17-key": {
+      "dark": "rgba(44, 143, 255, 0.18)",
+      "light": "rgba(19, 135, 255, 0.24)"
+    },
+    "--tahoe-accent-17-pref": {
+      "dark": "rgba(44, 143, 255, 0.09)",
+      "light": "rgba(19, 135, 255, 0.12)"
+    },
+    "--tahoe-accent-17-pref-dot": {
+      "dark": "rgba(44, 143, 255, 0.5)",
+      "light": "rgba(19, 135, 255, 0.4)"
+    },
+    "--tahoe-accent-18-edge": {
+      "dark": "#6584FF",
+      "light": "#5D7CFF"
+    },
+    "--tahoe-accent-18-key": {
+      "dark": "rgba(101, 132, 255, 0.18)",
+      "light": "rgba(93, 124, 255, 0.24)"
+    },
+    "--tahoe-accent-18-pref": {
+      "dark": "rgba(101, 132, 255, 0.09)",
+      "light": "rgba(93, 124, 255, 0.12)"
+    },
+    "--tahoe-accent-18-pref-dot": {
+      "dark": "rgba(101, 132, 255, 0.5)",
+      "light": "rgba(93, 124, 255, 0.4)"
+    },
+    "--tahoe-accent-19-edge": {
+      "dark": "#8778FE",
+      "light": "#826FFC"
+    },
+    "--tahoe-accent-19-key": {
+      "dark": "rgba(135, 120, 254, 0.18)",
+      "light": "rgba(130, 111, 252, 0.24)"
+    },
+    "--tahoe-accent-19-pref": {
+      "dark": "rgba(135, 120, 254, 0.09)",
+      "light": "rgba(130, 111, 252, 0.12)"
+    },
+    "--tahoe-accent-19-pref-dot": {
+      "dark": "rgba(135, 120, 254, 0.5)",
+      "light": "rgba(130, 111, 252, 0.4)"
+    },
+    "--tahoe-accent-2-edge": {
+      "dark": "#EE5442",
+      "light": "#EB4836"
+    },
+    "--tahoe-accent-2-key": {
+      "dark": "rgba(238, 84, 66, 0.18)",
+      "light": "rgba(235, 72, 54, 0.24)"
+    },
+    "--tahoe-accent-2-pref": {
+      "dark": "rgba(238, 84, 66, 0.09)",
+      "light": "rgba(235, 72, 54, 0.12)"
+    },
+    "--tahoe-accent-2-pref-dot": {
+      "dark": "rgba(238, 84, 66, 0.5)",
+      "light": "rgba(235, 72, 54, 0.4)"
+    },
+    "--tahoe-accent-20-edge": {
+      "dark": "#A36DF1",
+      "light": "#9F64EF"
+    },
+    "--tahoe-accent-20-key": {
+      "dark": "rgba(163, 109, 241, 0.18)",
+      "light": "rgba(159, 100, 239, 0.24)"
+    },
+    "--tahoe-accent-20-pref": {
+      "dark": "rgba(163, 109, 241, 0.09)",
+      "light": "rgba(159, 100, 239, 0.12)"
+    },
+    "--tahoe-accent-20-pref-dot": {
+      "dark": "rgba(163, 109, 241, 0.5)",
+      "light": "rgba(159, 100, 239, 0.4)"
+    },
+    "--tahoe-accent-21-edge": {
+      "dark": "#BA64DE",
+      "light": "#B65ADC"
+    },
+    "--tahoe-accent-21-key": {
+      "dark": "rgba(186, 100, 222, 0.18)",
+      "light": "rgba(182, 90, 220, 0.24)"
+    },
+    "--tahoe-accent-21-pref": {
+      "dark": "rgba(186, 100, 222, 0.09)",
+      "light": "rgba(182, 90, 220, 0.12)"
+    },
+    "--tahoe-accent-21-pref-dot": {
+      "dark": "rgba(186, 100, 222, 0.5)",
+      "light": "rgba(182, 90, 220, 0.4)"
+    },
+    "--tahoe-accent-22-edge": {
+      "dark": "#CD5BC6",
+      "light": "#C951C2"
+    },
+    "--tahoe-accent-22-key": {
+      "dark": "rgba(205, 91, 198, 0.18)",
+      "light": "rgba(201, 81, 194, 0.24)"
+    },
+    "--tahoe-accent-22-pref": {
+      "dark": "rgba(205, 91, 198, 0.09)",
+      "light": "rgba(201, 81, 194, 0.12)"
+    },
+    "--tahoe-accent-22-pref-dot": {
+      "dark": "rgba(205, 91, 198, 0.5)",
+      "light": "rgba(201, 81, 194, 0.4)"
+    },
+    "--tahoe-accent-23-edge": {
+      "dark": "#DC54AA",
+      "light": "#D949A5"
+    },
+    "--tahoe-accent-23-key": {
+      "dark": "rgba(220, 84, 170, 0.18)",
+      "light": "rgba(217, 73, 165, 0.24)"
+    },
+    "--tahoe-accent-23-pref": {
+      "dark": "rgba(220, 84, 170, 0.09)",
+      "light": "rgba(217, 73, 165, 0.12)"
+    },
+    "--tahoe-accent-23-pref-dot": {
+      "dark": "rgba(220, 84, 170, 0.5)",
+      "light": "rgba(217, 73, 165, 0.4)"
+    },
+    "--tahoe-accent-3-edge": {
+      "dark": "#E76000",
+      "light": "#DE5C00"
+    },
+    "--tahoe-accent-3-key": {
+      "dark": "rgba(231, 96, 0, 0.18)",
+      "light": "rgba(222, 92, 0, 0.24)"
+    },
+    "--tahoe-accent-3-pref": {
+      "dark": "rgba(231, 96, 0, 0.09)",
+      "light": "rgba(222, 92, 0, 0.12)"
+    },
+    "--tahoe-accent-3-pref-dot": {
+      "dark": "rgba(231, 96, 0, 0.5)",
+      "light": "rgba(222, 92, 0, 0.4)"
+    },
+    "--tahoe-accent-4-edge": {
+      "dark": "#D17500",
+      "light": "#C97000"
+    },
+    "--tahoe-accent-4-key": {
+      "dark": "rgba(209, 117, 0, 0.18)",
+      "light": "rgba(201, 112, 0, 0.24)"
+    },
+    "--tahoe-accent-4-pref": {
+      "dark": "rgba(209, 117, 0, 0.09)",
+      "light": "rgba(201, 112, 0, 0.12)"
+    },
+    "--tahoe-accent-4-pref-dot": {
+      "dark": "rgba(209, 117, 0, 0.5)",
+      "light": "rgba(201, 112, 0, 0.4)"
+    },
+    "--tahoe-accent-5-edge": {
+      "dark": "#C08100",
+      "light": "#B87C00"
+    },
+    "--tahoe-accent-5-key": {
+      "dark": "rgba(192, 129, 0, 0.18)",
+      "light": "rgba(184, 124, 0, 0.24)"
+    },
+    "--tahoe-accent-5-pref": {
+      "dark": "rgba(192, 129, 0, 0.09)",
+      "light": "rgba(184, 124, 0, 0.12)"
+    },
+    "--tahoe-accent-5-pref-dot": {
+      "dark": "rgba(192, 129, 0, 0.5)",
+      "light": "rgba(184, 124, 0, 0.4)"
+    },
+    "--tahoe-accent-6-edge": {
+      "dark": "#AF8B00",
+      "light": "#A88500"
+    },
+    "--tahoe-accent-6-key": {
+      "dark": "rgba(175, 139, 0, 0.18)",
+      "light": "rgba(168, 133, 0, 0.24)"
+    },
+    "--tahoe-accent-6-pref": {
+      "dark": "rgba(175, 139, 0, 0.09)",
+      "light": "rgba(168, 133, 0, 0.12)"
+    },
+    "--tahoe-accent-6-pref-dot": {
+      "dark": "rgba(175, 139, 0, 0.5)",
+      "light": "rgba(168, 133, 0, 0.4)"
+    },
+    "--tahoe-accent-7-edge": {
+      "dark": "#9D9300",
+      "light": "#968D00"
+    },
+    "--tahoe-accent-7-key": {
+      "dark": "rgba(157, 147, 0, 0.18)",
+      "light": "rgba(150, 141, 0, 0.24)"
+    },
+    "--tahoe-accent-7-pref": {
+      "dark": "rgba(157, 147, 0, 0.09)",
+      "light": "rgba(150, 141, 0, 0.12)"
+    },
+    "--tahoe-accent-7-pref-dot": {
+      "dark": "rgba(157, 147, 0, 0.5)",
+      "light": "rgba(150, 141, 0, 0.4)"
+    },
+    "--tahoe-accent-8-edge": {
+      "dark": "#849C00",
+      "light": "#7F9600"
+    },
+    "--tahoe-accent-8-key": {
+      "dark": "rgba(132, 156, 0, 0.18)",
+      "light": "rgba(127, 150, 0, 0.24)"
+    },
+    "--tahoe-accent-8-pref": {
+      "dark": "rgba(132, 156, 0, 0.09)",
+      "light": "rgba(127, 150, 0, 0.12)"
+    },
+    "--tahoe-accent-8-pref-dot": {
+      "dark": "rgba(132, 156, 0, 0.5)",
+      "light": "rgba(127, 150, 0, 0.4)"
+    },
+    "--tahoe-accent-9-edge": {
+      "dark": "#57A700",
+      "light": "#53A000"
+    },
+    "--tahoe-accent-9-key": {
+      "dark": "rgba(87, 167, 0, 0.18)",
+      "light": "rgba(83, 160, 0, 0.24)"
+    },
+    "--tahoe-accent-9-pref": {
+      "dark": "rgba(87, 167, 0, 0.09)",
+      "light": "rgba(83, 160, 0, 0.12)"
+    },
+    "--tahoe-accent-9-pref-dot": {
+      "dark": "rgba(87, 167, 0, 0.5)",
+      "light": "rgba(83, 160, 0, 0.4)"
+    },
     "--tahoe-attr-key": {
-      "dark": "rgba(255, 255, 255, 0.12)",
-      "light": "rgba(0, 0, 0, 0.08)"
+      "dark": "rgba(255, 255, 255, 0.15)",
+      "light": "rgba(0, 0, 0, 0.09)"
     },
     "--tahoe-attr-key-dot": {
-      "dark": "#98989D",
+      "dark": "#AEAEB2",
       "light": "#8E8E93"
     },
     "--tahoe-attr-key-edge": {
-      "dark": "#98989D",
+      "dark": "#AEAEB2",
       "light": "#8E8E93"
     },
     "--tahoe-attr-pref": {
-      "dark": "rgba(255, 255, 255, 0.05)",
-      "light": "rgba(0, 0, 0, 0.035)"
+      "dark": "rgba(255, 255, 255, 0.075)",
+      "light": "rgba(0, 0, 0, 0.045)"
     },
     "--tahoe-attr-pref-dot": {
-      "dark": "#55555A",
-      "light": "#D8D8DC"
+      "dark": "rgba(255, 255, 255, 0.4)",
+      "light": "rgba(0, 0, 0, 0.3)"
     },
     "--tahoe-cal-extra-curricular-bar": {
       "dark": "#FF9230",
@@ -2669,6 +3053,10 @@
     "--tahoe-scrim": {
       "dark": "rgba(0, 0, 0, 0.22)",
       "light": "rgba(0, 0, 0, 0.06)"
+    },
+    "--tahoe-segment-empty": {
+      "dark": "#55555A",
+      "light": "#D8D8DC"
     },
     "--tahoe-segment-selected": {
       "dark": "#5A5A5E",

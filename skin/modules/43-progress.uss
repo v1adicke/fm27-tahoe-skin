@@ -70,7 +70,7 @@
     --colours-data-ratings-star-ability-orange: var(--tahoe-state-2);
     --colours-base-orange-soft: var(--tahoe-state-2);
     --colours-base-lime-soft: var(--tahoe-cal-tactical-understanding-bar);
-    --global-surface-icon-standard: var(--tahoe-attr-pref-dot);
+    --global-surface-icon-standard: var(--tahoe-segment-empty);
     --colours-alpha-light-35: rgba(0, 0, 0, 0);
 }
 

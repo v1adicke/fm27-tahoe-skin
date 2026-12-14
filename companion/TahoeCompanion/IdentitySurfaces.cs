@@ -59,7 +59,11 @@ namespace TahoeCompanion
 
             var key = g.Pointer.ToInt64();
             var (s, e) = Memo.Source(key, From(g.m_startColour), From(g.m_endColour));
-            var surf = Identity.Surface(new Rgba?[] { s, e }, Plugin.Settings.IdentityProfile(ThemeState.IsLight));
+            var sources = new Rgba?[] { s, e };
+            var profile = Plugin.Settings.IdentityProfile(ThemeState.IsLight);
+            if (role == Role.Header && Plugin.Settings.ClubAttributeHighlights)
+                MarkAccent(g, Identity.PickHue(sources, profile, out _));
+            var surf = Identity.Surface(sources, profile);
             var c = new Color(surf.R / 255f, surf.G / 255f, surf.B / 255f, 1f);
             g.m_startColour = c;
             g.m_endColour = c;
@@ -76,6 +80,21 @@ namespace TahoeCompanion
                 g.parent?.AddToClassList(HostClass);
             }
             return true;
+        }
+
+        // the report card holds the header (DynamicItem#ReportHeader) and the tiles side by side, so a class on it
+        // reaches the attribute rows of this report only: the skin maps tahoe-accent-<n> to the --tahoe-attr-* colours
+        private static void MarkAccent(VisualElement header, double? hue)
+        {
+            VisualElement? card = null;
+            var p = header.parent;
+            for (var i = 0; p != null && i < 8; i++, p = p.parent)
+                if (p.name == "ReportHeader") { card = p.parent; break; }
+            if (card == null) return;
+            var cls = ClubAccent.ClassFor(hue);
+            if (card.ClassListContains(cls)) return;
+            foreach (var c in ClubAccent.All) card.RemoveFromClassList(c);
+            card.AddToClassList(cls);
         }
     }
 }

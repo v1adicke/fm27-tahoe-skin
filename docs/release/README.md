@@ -4,9 +4,10 @@ A dark and a light skin for Football Manager 27: **Tahoe Dark** and **Tahoe Ligh
 graphite chrome, capsule controls, hairline cards, soft pastel club colours and a clean sans-serif typeface
 (Inter). Built and tested on FM27 **27.2.0** (Steam, Windows; December 2026).
 
-The skin works on its own. The optional **companion plugin** (BepInEx) adds what a skin file can't reach:
-colours the game sets from code, normal-case labels, a result card after an instant result, stadium photos
-and more (list below).
+Tahoe Dark works on its own. **Tahoe Light needs the companion plugin** (BepInEx): the game writes player and
+club names in hard-coded white, and only the companion can recolour them on a light background. The companion
+also adds what a skin file can't reach: colours the game sets from code, normal-case labels, a result card
+after an instant result, stadium photos and more (list below).
 
 ## What's inside
 
@@ -25,7 +26,7 @@ LICENSE.txt, THIRD-PARTY-NOTICES.txt
 3. Start FM27: Preferences → Interface → Skin → **Tahoe Dark** or **Tahoe Light** → Confirm, then restart the
    game (some colours only refresh after a restart).
 
-## Install the companion (optional, recommended)
+## Install the companion (needed for Tahoe Light, recommended for Dark)
 
 1. Steam → right click Football Manager 27 → Manage → Browse local files (the folder with `fm.exe`).
 2. Copy everything in `game/` into that folder, next to `fm.exe` (`BepInEx`, `dotnet`, `winhttp.dll`,
@@ -47,6 +48,8 @@ BepInEx build (link in THIRD-PARTY-NOTICES.txt).
 
 - Club colours softened to pastels; colours the game paints from code (attribute numbers, charts, match
   panels) follow the theme.
+- Key and preferable attributes of the player's role are highlighted in the club's colour (Arsenal red,
+  Brighton blue); white and black clubs, and pages without a club header, get a neutral grey.
 - Normal case instead of UPPERCASE labels.
 - Plain page backgrounds: since 27.2 the game paints its background art (thin white lines) behind every
   player, club and report page in a way a skin file can't switch off; the companion keeps the plain fill.
@@ -78,6 +81,8 @@ rename `winhttp.dll` to switch all BepInEx mods off).
 
 ## Known limits
 
+- Tahoe Light without the companion: player and club names are white on white (the game hard-codes that
+  colour). The companion runs on Windows, and on Linux through Proton; elsewhere use Tahoe Dark.
 - The skin restyles; it doesn't move tiles or panels around (that needs edits to the game's files).
 - Switching between Dark and Light while the game runs leaves a few old colours until a restart.
 - Coloured game icons (hearts, morale faces) stay as the game draws them.
