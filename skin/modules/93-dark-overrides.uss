@@ -35,45 +35,75 @@
     background-color: rgba(255, 255, 255, 0.04);
 }
 
-/* ability stars, same set as light (tools/make_stars.py), darker empty and potential tones */
-.ability-max-potential-level-fullfilled-youth-false,
-.ability-max-potential-level-fullfilled-youth-true {
+/* ability stars, same set as light (tools/make_stars.py), darker empty and potential tones. youth = silver */
+.ability-max-potential-level-fullfilled-youth-false {
     background-image: url("images/stars/dark-max-potential-level-fullfilled.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-half-potential-level-none-youth-false,
-.ability-half-potential-level-none-youth-true {
+.ability-max-potential-level-fullfilled-youth-true {
+    background-image: url("images/stars/dark-max-potential-level-fullfilled-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-none-youth-false {
     background-image: url("images/stars/dark-half-potential-level-none.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-half-potential-level-half-youth-false,
-.ability-half-potential-level-half-youth-true {
+.ability-half-potential-level-none-youth-true {
+    background-image: url("images/stars/dark-half-potential-level-none-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-half-youth-false {
     background-image: url("images/stars/dark-half-potential-level-half.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-minimum-potential-level-full-youth-false,
-.ability-minimum-potential-level-full-youth-true {
+.ability-half-potential-level-half-youth-true {
+    background-image: url("images/stars/dark-half-potential-level-half-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-full-youth-false {
     background-image: url("images/stars/dark-minimum-potential-level-full.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-minimum-potential-level-half-youth-false,
-.ability-minimum-potential-level-half-youth-true {
+.ability-minimum-potential-level-full-youth-true {
+    background-image: url("images/stars/dark-minimum-potential-level-full-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-half-youth-false {
     background-image: url("images/stars/dark-minimum-potential-level-half.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-minimum-potential-level-none-youth-false,
-.ability-minimum-potential-level-none-youth-true {
+.ability-minimum-potential-level-half-youth-true {
+    background-image: url("images/stars/dark-minimum-potential-level-half-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-none-youth-false {
     background-image: url("images/stars/dark-minimum-potential-level-none.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-none-youth-true {
+    background-image: url("images/stars/dark-minimum-potential-level-none-silver.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }

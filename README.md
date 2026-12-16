@@ -7,7 +7,7 @@ chrome, capsule controls, hairline cards, calm typography and soft pastel club c
 stock neon. A companion plugin (BepInEx) reaches what a skin file can't; Tahoe Light needs it, because the
 game writes player and club names in hard-coded white.
 
-**Download:** [Releases](../../releases) · built for FM27 27.2.0 (Steam, Windows)
+**Download:** [Releases](../../releases) · built for FM27 27.2.1 (Steam, Windows)
 
 ## What you get
 
@@ -17,7 +17,7 @@ game writes player and club names in hard-coded white.
   - club colours softened to pastels, colours the game sets from code follow the theme
   - the role's key and preferable attributes highlighted in the club's colour
   - normal case instead of UPPERCASE labels
-  - plain page backgrounds (27.2 paints its background art behind every page in a way a skin can't hide)
+  - your own attribute colours are kept when the Custom colour scheme is picked in Preferences
   - a result card after an instant result, in the spirit of FM24's (score, key events, shots, possession,
     corners, xG, player ratings)
   - a stadium photo card on Club Profile and Club Info with a stadium graphics pack

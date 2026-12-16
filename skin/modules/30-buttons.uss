@@ -223,3 +223,97 @@
     background-color: rgba(0, 0, 0, 0);
     border-width: 0;
 }
+
+/* the other primary controls (recommended reply in a conversation, quick actions, split search button, primary
+   pop-up buttons...) still had the white fill of the first drafts (near black in light) under a label of the
+   same colour: a blank white bar in contract talks. graphite with a white label, like the main primary button */
+.speakto-button-interaction-button-choices-primary,
+.speakto-optional-interaction-primary-button,
+.buttons-quick-action-primary,
+.edit-search-button,
+.edit-search-dropdown .si-dropdown__selection-field,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field,
+.si-dropdown-quick-action > .si-dropdown__selection-field,
+.messages-action-dropdown-primary > .si-dropdown__selection-field,
+.tutorial-floating-continue-button-continue-part,
+.radio-group-like-button-selected {
+    background-color: var(--tahoe-prominent);
+}
+
+.speakto-button-interaction-button-choices-primary:hover,
+.speakto-optional-interaction-primary-button:hover,
+.buttons-quick-action-primary:hover,
+.edit-search-button:hover,
+.edit-search-dropdown .si-dropdown__selection-field:hover,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field:hover,
+.si-dropdown-quick-action > .si-dropdown__selection-field:hover,
+.messages-action-dropdown-primary > .si-dropdown__selection-field:hover,
+.tutorial-floating-continue-button-continue-part:hover,
+.radio-group-like-button-selected:hover {
+    background-color: var(--tahoe-prominent-hover);
+}
+
+.speakto-button-interaction-button-choices-primary .sitext,
+.speakto-optional-interaction-primary-button .sitext,
+.buttons-quick-action-primary .sitext,
+.edit-search-button .sitext,
+.edit-search-dropdown .si-dropdown__selection-field .sitext,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field .sitext,
+.si-dropdown-quick-action > .si-dropdown__selection-field .sitext,
+.messages-action-dropdown-primary > .si-dropdown__selection-field .sitext,
+.tutorial-floating-continue-button-continue-part .sitext,
+.radio-group-like-button-selected .sitext {
+    color: var(--tahoe-on-prominent);
+}
+
+.buttons-quick-action-primary SIImage,
+.edit-search-button SIImage,
+.edit-search-dropdown .si-dropdown__selection-field SIImage,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field SIImage,
+.si-dropdown-quick-action > .si-dropdown__selection-field SIImage,
+.messages-action-dropdown-primary > .si-dropdown__selection-field SIImage,
+.tutorial-floating-continue-button-continue-part SIImage,
+.edit-search-dropdown .si-dropdown__selection-field .ui-concepts-chevron-down_small,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field .ui-concepts-chevron-down_small,
+.si-dropdown-quick-action > .si-dropdown__selection-field .ui-concepts-chevron-down_small,
+.messages-action-dropdown-primary > .si-dropdown__selection-field .ui-concepts-chevron-down_small,
+.tutorial-floating-continue-button-continue-part .ui-concepts-chevron-right_small,
+.speakto-button-interaction-button-choices-primary #Icon,
+.speakto-button-interaction-button-choices-primary .ui-concepts-chevron-left_small,
+.speakto-button-interaction-button-choices-primary .ui-concepts-chevron-right_small,
+.speakto-button-interaction-button-choices-primary .ui-concepts-tick_small,
+.speakto-button-interaction-button-choices-primary .ui-concepts-open_small,
+.speakto-button-interaction-button-choices-primary .game-concepts-scouting-magnifying-glass_small {
+    -unity-background-image-tint-color: var(--tahoe-on-prominent);
+}
+
+/* disabled ones keep the pale fill, so the label goes back to the label colour */
+.speakto-button-interaction-button-choices-primary:disabled,
+.speakto-optional-interaction-primary-button:disabled,
+.buttons-quick-action-primary:disabled,
+.edit-search-button:disabled,
+.edit-search-dropdown .si-dropdown__selection-field:disabled,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field:disabled,
+.si-dropdown-quick-action > .si-dropdown__selection-field:disabled,
+.messages-action-dropdown-primary > .si-dropdown__selection-field:disabled,
+.tutorial-floating-continue-button-continue-part:disabled,
+.radio-group-like-button-selected:disabled {
+    background-color: var(--colours-alpha-light-12);
+}
+
+.speakto-button-interaction-button-choices-primary:disabled .sitext,
+.speakto-optional-interaction-primary-button:disabled .sitext,
+.buttons-quick-action-primary:disabled .sitext,
+.edit-search-button:disabled .sitext,
+.edit-search-dropdown .si-dropdown__selection-field:disabled .sitext,
+.inputs-combobox-default-default-primary .si-dropdown__selection-field:disabled .sitext,
+.si-dropdown-quick-action > .si-dropdown__selection-field:disabled .sitext,
+.messages-action-dropdown-primary > .si-dropdown__selection-field:disabled .sitext,
+.tutorial-floating-continue-button-continue-part:disabled .sitext,
+.radio-group-like-button-selected:disabled .sitext {
+    color: var(--global-text-primary);
+}
+
+.speakto-button-interaction-button-choices-primary:disabled #Icon {
+    -unity-background-image-tint-color: var(--global-text-primary);
+}

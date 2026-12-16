@@ -394,9 +394,9 @@ def build_variables() -> dict:
     v["--internal-design-system-surface-tile"] = wb(0.04, 0.03)               # .background-color-global-lift-surface-soft
     v["--layout-ui-tiles-interaction-surface-light-default"] = wb(0.06, 0.04)  # .layout-tile-interaction-button-background
     v["--layout-surfaces-color"] = dl(*SEPARATOR)
-    v["--layout-surfaces-modal-surface"] = dl("rgba(50, 50, 50, 0.96)", "rgba(255, 255, 255, 0.96)")
-    # opaque like a sheet (0.96 let the screen behind ghost through); light uses the grouped grey so
-    # the white cards inside stand out
+    # dialogs, menus and tooltips are opaque: at 0.96 bright things behind them still ghosted through
+    v["--layout-surfaces-modal-surface"] = dl("#323232", "#FFFFFF")
+    # light uses the grouped grey so the white cards inside stand out
     v["--layout-surfaces-modules-modal"] = dl("#2C2C2E", "#F2F2F7")
     v["--layout-surfaces-report-surface-default"] = dl("#1E1E1E", "#F2F2F7")
     v["--layout-surfaces-tools-surface"] = dl("#1E1E1E", "#F2F2F7")

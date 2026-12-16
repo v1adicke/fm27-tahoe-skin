@@ -92,3 +92,13 @@
 .body-md-strong.colours-base-purple-soft {
     color: var(--global-text-primary);
 }
+
+/* contract talks: terms the agent accepted or turned down. the game fills the whole row with its teal (a dark
+   green in stock) and red; ours are system colours, so the row was neon turquoise with grey text on it */
+.contract-negotiation-status-accepted {
+    background-color: var(--colours-base-green-base-20);
+}
+
+.contract-negotiation-status-rejected {
+    background-color: var(--colours-base-red-base-20);
+}

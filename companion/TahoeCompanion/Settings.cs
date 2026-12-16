@@ -32,7 +32,7 @@ namespace TahoeCompanion
             _darkMinL = c.Bind("ClubColours", "DarkMinL", 0.38f, "");
             _darkMaxL = c.Bind("ClubColours", "DarkMaxL", 0.50f, "");
             _identity = c.Bind("IdentitySurfaces", "Enabled", true, "Big club / competition / nation backgrounds (entity headers, news media) as a flat surface from the entity colours. Off = the game's gradients as before (restart).");
-            _attrBands = c.Bind("AttributeBands", "Enabled", true, "Attribute colours by band: 1-5 low, 6-10 normal, 11-15 good, 16-20 high (restart).");
+            _attrBands = c.Bind("AttributeBands", "Enabled", true, "Attribute colours by band: 1-5 low, 6-10 normal, 11-15 good, 16-20 high. Off by itself with the Custom colour scheme in Preferences (restart).");
             _attrReps = c.Bind("AttributeBands", "Representatives", "1,8,12,16", "Stock values whose colour each band takes (low, normal, good, high), for the game's default thresholds (grey 1-6, white 7-9, yellow 10-14, green 15-20; 16 has no top-value styling).");
             _idLightL = c.Bind("IdentitySurfaces", "LightL", 0.955f, "OKLCH lightness of the surface, light theme (same for every entity).");
             _idLightC = c.Bind("IdentitySurfaces", "LightMaxChroma", 0.025f, "");

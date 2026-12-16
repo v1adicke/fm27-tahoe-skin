@@ -62,7 +62,8 @@
     background-color: var(--tahoe-selected-pill);
 }
 
-/* the tick of the picked item and the submenu arrows were barely visible */
+/* the tick of the picked item and the submenu arrows were barely visible (actions menu too: white on white) */
+.cascading-menu__folder__entry .indicator,
 .sub-dropdown-content-container .indicator {
     -unity-background-image-tint-color: var(--global-text-primary);
 }

@@ -50,9 +50,18 @@
 }
 
 /* report / card pages (player, club, staff) paint a club tinted texture image over the whole card;
-   the element has the page as children, so its image goes transparent and a plain window fill replaces it */
+   the element has the page as children, so its image goes transparent and a plain window fill replaces it.
+   27.2 added a material that paints the fill with the image tint too, so the clear tint made the whole card
+   see-through (the portal showed through an inbox message): the material goes */
 #Card-frame {
+    -unity-material: none;
     --unity-image-tint-color: rgba(0, 0, 0, 0);
+    background-color: var(--colours-ui-deep);
+}
+
+/* on profile and club pages the game sets that tint from code, which beats the rule above, so without the
+   companion the texture still framed the cards. the frame's children (they all carry this class) cover it */
+#Card-frame > .material-reset {
     background-color: var(--colours-ui-deep);
 }
 

@@ -77,45 +77,75 @@
 }
 
 /* ability stars: the stock pictures have white outlines for a dark background, so the empty half of a half
-   star vanished on white. flat stars from tools/make_stars.py: gold ability, pale gold potential, grey empty */
-.ability-max-potential-level-fullfilled-youth-false,
-.ability-max-potential-level-fullfilled-youth-true {
+   star vanished on white. flat stars from tools/make_stars.py: gold ability, pale gold potential, grey empty; youth ratings in silver like the game */
+.ability-max-potential-level-fullfilled-youth-false {
     background-image: url("images/stars/light-max-potential-level-fullfilled.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-half-potential-level-none-youth-false,
-.ability-half-potential-level-none-youth-true {
+.ability-max-potential-level-fullfilled-youth-true {
+    background-image: url("images/stars/light-max-potential-level-fullfilled-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-none-youth-false {
     background-image: url("images/stars/light-half-potential-level-none.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-half-potential-level-half-youth-false,
-.ability-half-potential-level-half-youth-true {
+.ability-half-potential-level-none-youth-true {
+    background-image: url("images/stars/light-half-potential-level-none-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-half-potential-level-half-youth-false {
     background-image: url("images/stars/light-half-potential-level-half.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-minimum-potential-level-full-youth-false,
-.ability-minimum-potential-level-full-youth-true {
+.ability-half-potential-level-half-youth-true {
+    background-image: url("images/stars/light-half-potential-level-half-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-full-youth-false {
     background-image: url("images/stars/light-minimum-potential-level-full.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-minimum-potential-level-half-youth-false,
-.ability-minimum-potential-level-half-youth-true {
+.ability-minimum-potential-level-full-youth-true {
+    background-image: url("images/stars/light-minimum-potential-level-full-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-half-youth-false {
     background-image: url("images/stars/light-minimum-potential-level-half.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
 
-.ability-minimum-potential-level-none-youth-false,
-.ability-minimum-potential-level-none-youth-true {
+.ability-minimum-potential-level-half-youth-true {
+    background-image: url("images/stars/light-minimum-potential-level-half-silver.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-none-youth-false {
     background-image: url("images/stars/light-minimum-potential-level-none.png");
+    -unity-background-image-tint-color: #FFFFFF;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ability-minimum-potential-level-none-youth-true {
+    background-image: url("images/stars/light-minimum-potential-level-none-silver.png");
     -unity-background-image-tint-color: #FFFFFF;
     -unity-background-scale-mode: scale-to-fit;
 }
@@ -197,6 +227,12 @@
    label colour on it (match control bar, team news panels). white glass like the other match cards */
 :root {
     --layout-ui-tiles-light-background: rgba(255, 255, 255, 0.94);
+}
+
+/* headings without a size class of ours ("Payroll Budget Impact" in contract talks) kept the game's white, so
+   they were invisible on a white card. tiles with dark artwork set their own (--layout-tiles-heading-permanent) */
+:root {
+    --layout-tiles-heading: var(--global-text-primary);
 }
 
 .buttons-me-menu-controls-base--position-leading .tile-title-color,

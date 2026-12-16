@@ -11,7 +11,7 @@ namespace TahoeCompanion
     {
         public const string Guid = "tahoe.skin.companion";
         public const string Name = "Tahoe Companion";
-        public const string Version = "0.3.1";
+        public const string Version = "0.3.2";
 
         internal static ManualLogSource Logger { get; private set; } = null!;
         internal static Settings Settings { get; private set; } = null!;

@@ -2,7 +2,7 @@
 
 A dark and a light skin for Football Manager 27: **Tahoe Dark** and **Tahoe Light**. Monochrome
 graphite chrome, capsule controls, hairline cards, soft pastel club colours and a clean sans-serif typeface
-(Inter). Built and tested on FM27 **27.2.0** (Steam, Windows; December 2026).
+(Inter). Built and tested on FM27 **27.2.1** (Steam, Windows; December 2026).
 
 Tahoe Dark works on its own. **Tahoe Light needs the companion plugin** (BepInEx): the game writes player and
 club names in hard-coded white, and only the companion can recolour them on a light background. The companion
@@ -51,8 +51,8 @@ BepInEx build (link in THIRD-PARTY-NOTICES.txt).
 - Key and preferable attributes of the player's role are highlighted in the club's colour (Arsenal red,
   Brighton blue); white and black clubs, and pages without a club header, get a neutral grey.
 - Normal case instead of UPPERCASE labels.
-- Plain page backgrounds: since 27.2 the game paints its background art (thin white lines) behind every
-  player, club and report page in a way a skin file can't switch off; the companion keeps the plain fill.
+- Your own attribute colours are kept: pick the Custom colour scheme in Preferences > Detailed > Display and the
+  numbers follow your colours and thresholds.
 - **Result card**: after an instant result, a result panel in the spirit of FM24's (score, key events,
   shots, possession, corners, xG, player ratings).
 - Tiles no longer scroll by themselves.
@@ -86,8 +86,6 @@ rename `winhttp.dll` to switch all BepInEx mods off).
 - The skin restyles; it doesn't move tiles or panels around (that needs edits to the game's files).
 - Switching between Dark and Light while the game runs leaves a few old colours until a restart.
 - Coloured game icons (hearts, morale faces) stay as the game draws them.
-- Without the companion, FM27 27.2 shows its background art (thin white lines) behind player, club and
-  report pages.
 - A game update can break the companion before a new version is out: rename `winhttp.dll` to play on, the
   skin itself keeps working.
 
