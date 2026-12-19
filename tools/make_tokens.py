@@ -266,6 +266,8 @@ def build_variables() -> dict:
     for hue in ("blue", "teal", "green", "pink", "orange", "purple", "red", "yellow", "indigo"):
         v[f"--tahoe-tag-{hue}-text"] = dl(mix(SYS[hue][0], WHITE, 0.38), SYS[hue][3])
         v[f"--tahoe-tag-{hue}-bg"] = dl(rgba(SYS[hue][0], 0.24), rgba(SYS[hue][1], 0.13))
+    # unread message: the whole row in a soft blue (grey would look like the selected row)
+    v["--tahoe-message-unread-bg"] = dl(rgba(SYS["blue"][0], 0.16), rgba(SYS["blue"][1], 0.09))
     # chart series (supporter mix, pies): the system colours softened, full strength was garish in big areas
     for hue in ("green", "mint", "blue", "pink", "purple", "orange", "teal", "yellow", "red"):
         v[f"--tahoe-chart-{hue}"] = dl(mix(SYS[hue][0], "#1E1E1E", 0.22), mix(SYS[hue][1], WHITE, 0.32))

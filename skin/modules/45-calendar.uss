@@ -32,6 +32,12 @@
     color: var(--tahoe-on-prominent);
 }
 
+/* date picker: the picked day had the label colour on the primary fill, white on white (black on black in
+   light). the fill stays, the number takes the opposite colour */
+.inputs-date_picker-day-default-active-true .date-selector-grid-element__active .sitext {
+    color: var(--global-text-primary-alt);
+}
+
 /* today's column was a 20% grey slab (horizon tint from a deeper sheet): a faint wash instead */
 .calendar-day-highlighted {
     --colours-brand-tints-horizon-alpha-20: var(--colours-alpha-light-4);

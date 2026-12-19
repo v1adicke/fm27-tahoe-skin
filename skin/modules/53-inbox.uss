@@ -101,6 +101,23 @@
     background-color: var(--data-tables-background-selected);
 }
 
+/* unread message: the whole row is tinted. only the sender line knows the message is unread, so its box is
+   stretched well past the row (each padding taken back by the same negative margin, nothing moves) and the
+   row button clips it to its own edges */
+.message-button {
+    overflow: hidden;
+}
+
+.portal-messages-sender-unread {
+    margin: -32px -48px -64px -48px;
+    padding: 32px 48px 64px 48px;
+    background-color: var(--tahoe-message-unread-bg);
+}
+
+.message-last-selected .portal-messages-sender-unread {
+    background-color: rgba(0, 0, 0, 0);
+}
+
 /* unread dot next to the time: white inline fill from the uxml, gone on the light theme.
    a 3 px border covers the 6 px dot completely, in the label colour */
 #MessageHeaderFrame SIVisible > #icon {

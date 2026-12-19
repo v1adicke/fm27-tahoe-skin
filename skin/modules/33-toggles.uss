@@ -13,19 +13,21 @@
     border-radius: 3px;
 }
 
-/* switch with the graphite accent: grey track when on */
+/* switch: faint track when off, graphite when on. "switch-true" / "switch-false" are parts of the stock class
+   names, not the state: the state is :checked only */
 .inputs-switch-toggle-large-default-switch-true--type-default,
-.inputs-switch-toggle-default-switch-true {
-    background-color: var(--tahoe-switch-on);
-    border-color: var(--tahoe-switch-on);
-    border-radius: 10px;
-}
-
+.inputs-switch-toggle-default-switch-true,
 .inputs-switch-toggle-default-switch-false,
 .inputs-switch-toggle-default-switch-table {
     background-color: var(--colours-alpha-light-16);
     border-color: var(--colours-alpha-light-16);
     border-radius: 10px;
+}
+
+.inputs-switch-toggle-large-default-switch-true--type-default:checked,
+.inputs-switch-toggle-default-switch-true:checked {
+    background-color: var(--tahoe-switch-on);
+    border-color: var(--tahoe-switch-on);
 }
 
 /* table row checkboxes: thin checkbox instead of a thick white square */
@@ -46,9 +48,9 @@
     border-radius: 12px;
 }
 
-/* knob sits right when on */
-.inputs-switch-toggle-large-default-switch-true--type-default .unity-toggle__input,
-.inputs-switch-toggle-default-switch-true .unity-toggle__input {
+/* knob sits right when on; off keeps the stock place on the left */
+.inputs-switch-toggle-large-default-switch-true--type-default:checked .unity-toggle__input,
+.inputs-switch-toggle-default-switch-true:checked .unity-toggle__input {
     flex-direction: row;
     justify-content: flex-end;
 }
@@ -94,6 +96,16 @@
 .inputs-switch-toggle-default-switch-table {
     --core-controls-icon-default: #FFFFFF;
     --communication-feedback-information: #FFFFFF;
+}
+
+/* the stock hover ring of the large switch takes --colours-base-neutral-white: none on the track, the knob
+   keeps white (its focus fill uses the same variable) */
+.inputs-switch-toggle-large-default-switch-true--type-default {
+    --colours-base-neutral-white: rgba(0, 0, 0, 0);
+}
+
+.inputs-switch-toggle-large-default-switch-true--type-default .unity-toggle__checkmark {
+    --colours-base-neutral-white: #FFFFFF;
 }
 
 /* the small "switch-false" variant (preferences sounds etc.) paints its checked ring and knob with
